@@ -295,11 +295,24 @@ describe("city shopping loader", () => {
 
 describe("sigd menu loader", () => {
   // TED-172 — the Sigd×city chips are gone with the event cells they linked to.
+  // The next observance is derived from the registry, not hard-coded. This
+  // test asserted the literal "2026-11-09" and went red the day Sigd 5787
+  // passed — the loader was right to roll forward, the test was wrong to
+  // pin a date that time moves past. Derive it, and fail loudly if the
+  // registry ever runs out of future dates.
   it("loads in every locale with next observance", async () => {
+    const today = new Date().toISOString().slice(0, 10);
+    const sigd = HERITAGE_EVENTS.find((e) => e.slug === "sigd");
+    const expected = sigd?.upcomingDates.find((d) => d >= today);
+    expect(
+      expected,
+      "no future Sigd date left in the registry — extend upcomingDates",
+    ).toBeDefined();
+
     for (const lang of LOCALES) {
       const data = await sigdMenuLoader(fakeArgs({ lang }));
       expect(data.html.length).toBeGreaterThan(500);
-      expect(data.next).toBe("2026-11-09");
+      expect(data.next).toBe(expected);
       expect(data).not.toHaveProperty("sigdCities");
     }
   });

@@ -26,6 +26,16 @@ export function loader({ params }: Route.LoaderArgs) {
       "Content-Type": "text/csv; charset=utf-8",
       "Content-Disposition": `attachment; filename="${csvFilenameForTopic(topic)}"`,
       "Cache-Control": "public, max-age=3600",
+      // TED-190: `/am/statistics/housing.csv` was in Google's index. A data
+      // file has no business competing as a search result — it answers no
+      // query, and it dilutes the statistics page it belongs to.
+      //
+      // noindex, not a robots.txt block. This file is deliberately the
+      // `distribution` of the page's Dataset JSON-LD (see the header comment),
+      // and robots.txt would make it uncrawlable, which breaks that signal.
+      // `X-Robots-Tag: noindex` draws exactly the line we want: still
+      // crawlable and citable, no longer a search result of its own.
+      "X-Robots-Tag": "noindex",
     },
   });
 }
