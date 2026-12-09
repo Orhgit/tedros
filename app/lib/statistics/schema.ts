@@ -44,9 +44,19 @@ export interface StatTopicJsonLdInput {
   temporalCoverage?: string;
   /** Free-form keywords (mix of HE and EN ok — Google picks up both). */
   keywords?: string[];
-  /** The organization(s) that produced the underlying figures (e.g. CBS —
-   * הלמ"ס). Falls back to Tedros itself when omitted. */
-  creatorName?: string;
+  /**
+   * The sources behind the topic's figures, in the order they appear on the
+   * page. Emitted as `citation`, each with the year its source document was
+   * published.
+   *
+   * TED-195: this replaces a `creatorName` that defaulted to "Tedros". Six of
+   * the eight topics therefore told Google Dataset Search that Tedros had
+   * produced figures from משרד הבריאות, מרכז המחקר והמידע של הכנסת, מבקר
+   * המדינה and הלמ"ס. We compile these numbers; we do not produce them, and
+   * no single body produced any one topic. `citation` says what is true and
+   * carries each figure's age with it.
+   */
+  citations?: ReadonlyArray<{ name: string; url: string; year: number }>;
   /** When true, emits a `distribution` DataDownload pointing at the
    * topic's CSV export (`/:lang/statistics/:topic.csv`). */
   includeCsvDistribution?: boolean;
@@ -61,14 +71,28 @@ export function statTopicJsonLd(ctx: SchemaContext, input: StatTopicJsonLdInput)
     url,
     name: input.name,
     description: input.description,
-    creator: {
+    // `publisher`, not `creator`. Tedros publishes the compilation; the
+    // figures are the sources' work.
+    publisher: {
       "@type": "Organization",
-      name: input.creatorName ?? "Tedros",
+      name: "Tedros",
       url: ctx.publicUrl,
     },
-    license: "https://creativecommons.org/licenses/by-sa/4.0/",
+    // No `license`. A CC-BY-SA 4.0 grant used to ship here on all 24 Dataset
+    // URLs — a reuse licence over government statistics that is not ours to
+    // give (TED-195).
     isAccessibleForFree: true,
     spatialCoverage: { "@type": "Country", name: "Israel" },
+    ...(input.citations && input.citations.length > 0
+      ? {
+          citation: input.citations.map((c) => ({
+            "@type": "CreativeWork",
+            name: c.name,
+            url: c.url,
+            datePublished: String(c.year),
+          })),
+        }
+      : {}),
     ...(input.temporalCoverage ? { temporalCoverage: input.temporalCoverage } : {}),
     ...(input.keywords && input.keywords.length > 0 ? { keywords: input.keywords } : {}),
     ...(input.includeCsvDistribution

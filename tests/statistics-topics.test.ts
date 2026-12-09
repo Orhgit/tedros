@@ -27,7 +27,6 @@ import {
   statTopicDescription,
   statTopicName,
   statTopicNarrative,
-  topicTemporalCoverage,
 } from "../app/lib/statistics/topics.server";
 import { breadcrumbJsonLd, statTopicJsonLd } from "../app/lib/statistics/schema";
 import { topicToCsv } from "../app/lib/statistics/csv.server";
@@ -422,14 +421,65 @@ describe("verified data — civic-participation (TED-99)", () => {
   });
 });
 
-describe("topicTemporalCoverage", () => {
-  it("returns a single year when all figures share one", () => {
-    expect(topicTemporalCoverage(findStatTopic("demographics")!)).toBe("2024");
+// TED-195 — the Dataset says who produced each figure, and claims nothing
+// it cannot back.
+//
+// Three assertions used to ship on all 24 Dataset URLs: `creator: Tedros`
+// over government statistics, a CC-BY-SA 4.0 `license` we have no standing
+// to grant over them, and a `temporalCoverage` built from publication years
+// rather than the period the data describes (`immigration` claimed
+// "1985/2025"). `topicTemporalCoverage` is gone with the last of those.
+//
+// These tests pin the absences as hard as the presences, because a missing
+// property is exactly the kind of thing a later refactor restores "for
+// completeness".
+describe("Dataset provenance (TED-195)", () => {
+  const sampled = statTopicJsonLd(ctx, {
+    topicSlug: "housing",
+    name: "דיור",
+    description: "נתוני דיור...",
+    citations: [
+      { name: 'הלמ"ס, סקר הוצאות משק הבית', url: "https://cbs.gov.il/x", year: 2016 },
+      { name: "משרד הבינוי והשיכון", url: "https://gov.il/y", year: 2025 },
+    ],
   });
 
-  it("returns a min/max range when figures span multiple years", () => {
-    const coverage = topicTemporalCoverage(findStatTopic("education")!);
-    expect(coverage).toBe("2024/2025");
+  it("never names Tedros as the creator of the figures", () => {
+    expect(sampled["creator"]).toBeUndefined();
+  });
+
+  it("names Tedros as the publisher, which is what it is", () => {
+    const publisher = sampled["publisher"] as Record<string, unknown>;
+    expect(publisher?.name).toBe("Tedros");
+    expect(publisher?.["@type"]).toBe("Organization");
+  });
+
+  it("grants no licence over material it does not own", () => {
+    expect(sampled["license"]).toBeUndefined();
+    expect(JSON.stringify(sampled)).not.toContain("creativecommons.org");
+  });
+
+  it("cites each source with the year it was published", () => {
+    const citation = sampled["citation"] as Array<Record<string, unknown>>;
+    expect(citation).toHaveLength(2);
+    expect(citation[0]?.["@type"]).toBe("CreativeWork");
+    expect(citation[0]?.datePublished).toBe("2016");
+    expect(citation[1]?.name).toBe("משרד הבינוי והשיכון");
+  });
+
+  it("claims no temporal coverage when none is supplied", () => {
+    expect(sampled["temporalCoverage"]).toBeUndefined();
+  });
+
+  it("every topic the route renders supplies real citations", () => {
+    for (const topic of STAT_TOPICS) {
+      const urls = new Set(topic.figures.map((f) => f.source.url));
+      expect(urls.size, `${topic.slug} has no distinct sources`).toBeGreaterThan(0);
+      for (const f of topic.figures) {
+        expect(f.source.name, `${topic.slug}/${f.id}`).toBeTruthy();
+        expect(f.publishedYear, `${topic.slug}/${f.id}`).toBeGreaterThan(1900);
+      }
+    }
   });
 });
 

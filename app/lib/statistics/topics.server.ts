@@ -1885,17 +1885,10 @@ export function pickBarChartLabel(item: StatBarChartItem, locale: Locale): strin
   return pickTranslatable(item.label, locale);
 }
 
-/**
- * ISO-8601-ish temporal coverage string for the Dataset JSON-LD, derived
- * from the topic's figures. A single year if all figures share one; a
- * "min/max" range string otherwise (e.g. education mixes 2024 and 2025
- * data years).
- */
-export function topicTemporalCoverage(entry: StatTopicEntry): string {
-  const years = Array.from(new Set(entry.figures.map((f) => f.publishedYear))).sort(
-    (a, b) => a - b,
-  );
-  if (years.length === 0) return "";
-  if (years.length === 1) return String(years[0]);
-  return `${years[0]}/${years[years.length - 1]}`;
-}
+// TED-195 removed `topicTemporalCoverage` from here. It built a Dataset's
+// `temporalCoverage` out of `publishedYear` — the year each source document
+// came out — while schema.org defines that field as the period the data
+// describes. `immigration` cites a 1985 document and a 2025 one, so it
+// claimed to cover "1985/2025". No field in StatFigure holds real coverage,
+// so the Dataset now carries `citation` with each source and its year, and
+// claims no coverage interval at all.
