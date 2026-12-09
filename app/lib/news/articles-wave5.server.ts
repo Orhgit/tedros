@@ -397,7 +397,7 @@ Estimates: **4,000-8,000 people** perished en route between 1977-1991 — mainly
 
 | שירות | גוף | טלפון |
 |-------|-----|-------|
-| קו בריאות הנפש קהילתי | טנא בריאות | 03-5162060 |
+| קו בריאות הנפש קהילתי | טנא בריאות | 04-6211891 |
 | ניצן — תמיכה בטראומה | ניצן | 1201 |
 | ERAN — ער"ן | התנדבות | 1201 |
 | קבוצות תמיכה דור שני | מאצימות | maatzimot.org.il |
@@ -423,7 +423,7 @@ Dr. Esther Goata (Haifa University, 2022) found second-generation members show a
 
 ## Support Resources
 
-Tene Briut: 03-5162060 | Nitzан trauma support: 1201 | ERAN: 1201
+Tene Briut: 04-6211891 | Nitzан trauma support: 1201 | ERAN: 1201
 
 📞 Immediate help: 1201`,
       am: `## ትውልዶች የሚተላለፍ ቁስል ምንድን ነው?
@@ -433,7 +433,7 @@ Tene Briut: 03-5162060 | Nitzан trauma support: 1201 | ERAN: 1201
 ## ምን ማድረግ ይቻላል?
 
 - ጥናት Brosse (2022): 31% ከፍ ያለ ጭንቀት
-- ቴና ብሪዩት: 03-5162060
+- ቴና ብሪዩት: 04-6211891
 - ኒዛን: 1201`,
     },
   },
@@ -463,7 +463,7 @@ Tene Briut: 03-5162060 | Nitzан trauma support: 1201 | ERAN: 1201
 
 **שירותים:**
 - 📻 **רדיו טנא**: שידורי בריאות באמהרית (Kol Yisrael Rega — תחנה עברית עם פינה בעברית+אמהרית)
-- 📞 **קו ייעוץ בריאות**: 03-5162060 — ימים א'-ה'
+- 📞 **קו ייעוץ בריאות**: 04-6211891 — ימים א'-ה'
 - 🏥 **ליווי לרופא**: מתנדבים שמלווים לפגישות רפואיות בבתי חולים גדולים
 - 📋 **חומרי הסברה**: עלונים ב-3 שפות (עברית, אמהרית, תיגרינית)
 
@@ -484,7 +484,7 @@ Tene Briut: 03-5162060 | Nitzан trauma support: 1201 | ERAN: 1201
 
 אתם זכאים לתרגום **לפני** כל טיפול. אמרו: "אני זקוק/ה למתרגם לאמהרית — Amharic interpreter please." זה זכות חוקית לפי חוק זכויות החולה.
 
-📞 טנא בריאות: 03-5162060 | קו"ל לבריאות: 1-700-500-400`,
+📞 טנא בריאות: 04-6211891 | קו"ל לבריאות: 1-700-500-400`,
       en: `## Why Medical Translation Matters
 
 Tene Briut research (2023): 47% of first-generation members misread medication instructions. 28% skipped follow-up visits due to communication difficulties. Translation saves lives.
@@ -493,7 +493,7 @@ Tene Briut research (2023): 47% of first-generation members misread medication i
 
 tene-briut.org.il — Israel's largest Ethiopian-Israeli health organisation.
 - Health radio in Amharic
-- Advice line: 03-5162060 (Sun-Thu)
+- Advice line: 04-6211891 (Sun-Thu)
 - Doctor appointment escort volunteers
 - Multilingual health leaflets
 
@@ -506,14 +506,14 @@ Ministry of Health real-time translation in 12 languages including Amharic.
 
 You are entitled to translation **before** any treatment. Say: "Amharic interpreter please." This is a legal right under the Patient Rights Law.
 
-📞 Tene Briut: 03-5162060 | Kol LaBriut: 1-700-500-400`,
+📞 Tene Briut: 04-6211891 | Kol LaBriut: 1-700-500-400`,
       am: `## ለምን ህክምናዊ ትርጉም አስፈላጊ ነው?
 
 47% የቀዳሚ ትውልድ አባሎቸ ዕፅ ማስጠንቀቂያዎቸን ያሳሳቱ።
 
 ## ዋና አገልግሎቶቸ
 
-- ቴና ብሪዩት: 03-5162060
+- ቴና ብሪዩት: 04-6211891
 - ቆል ላብሪዩት: 1-700-500-400 (24/7 ነፃ)
 
 አምቤሪክ ፈጣሪ ጠይቁ — ህጋዊ መብት ነው።`,
@@ -934,10 +934,10 @@ Divorce rate in the Ethiopian-Israeli community: ~35% (vs. 22% national average)
 ## ניווט מערכת הבריאות
 
 - **ביטוח לאומי**: ימי מיצוי זכויות ייחודיים לקשישים יוצאי אתיופיה — btl.gov.il
-- **טנא בריאות**: ליווי רפואי לקשישים — 03-5162060
+- **טנא בריאות**: ליווי רפואי לקשישים — 04-6211891
 - **JDC-Eshel**: שירותי קשיש — eshel.org.il
 
-📞 BTL: 08-6709709 | טנא בריאות: 03-5162060`,
+📞 BTL: 08-6709709 | טנא בריאות: 04-6211891`,
       en: `## Current Picture
 
 Brookdale (2023): 66% of Ethiopian-Israeli elderly cannot communicate adequately with doctors in Hebrew. 58% report severe social isolation. 72% prefer home care (not nursing homes) — but receive fewer hours.
@@ -953,10 +953,10 @@ Nursing expenses deductible up to 26,640 ILS/year. 2.5 income-tax credit points 
 ## Health System Navigation
 
 - BTL special rights days for Ethiopian-Israeli elderly: btl.gov.il
-- Tene Briut: 03-5162060
+- Tene Briut: 04-6211891
 - JDC-Eshel: eshel.org.il
 
-📞 08-6709709 | 03-5162060`,
+📞 08-6709709 | 04-6211891`,
       am: `## ዋና ቁጥሮቸ
 
 66% ከዶክተሮቸ ጋር ዕብራይስጥ በቂ ትንት ሊናገሩ አይችሉም (ብሩቅዴይል 2023)።
@@ -965,7 +965,7 @@ Nursing expenses deductible up to 26,640 ILS/year. 2.5 income-tax credit points 
 
 ቢቲኤል ናርሲንግ ቸናፈ — 08-6709709
 
-📞 03-5162060 | eshel.org.il`,
+📞 04-6211891 | eshel.org.il`,
     },
   },
   {
@@ -1497,7 +1497,7 @@ A successful claim can yield **up to 120,000 ILS** without proving actual damage
 
 | שירות | טלפון | פרטים |
 |-------|-------|-------|
-| **טנא בריאות** | 03-5162060 | עברית + אמהרית, ייעוץ נפשי |
+| **טנא בריאות** | 04-6211891 | עברית + אמהרית, ייעוץ נפשי |
 | **NATAL** | 1201 | מותאם לטראומה |
 | **מאצימות** | maatzimot.org.il | נשים בלבד |
 | **ENP — תמיכה נפשית** | 03-5368944 | צעירים |
@@ -1508,7 +1508,7 @@ A successful claim can yield **up to 120,000 ILS** without proving actual damage
 
 **אם אתם מדאיגים לגבי מישהו** — דברו איתו ישירות. שאלה ישירה על אובדנות לא "שותלת" מחשבה — היא פותחת דלת.
 
-📞 ניצן: 1201 | טנא בריאות: 03-5162060`,
+📞 ניצן: 1201 | טנא בריאות: 04-6211891`,
       en: `## The Data
 
 Ben-Gurion University (2022) research: suicide rates in the Ethiopian-Israeli community are **2.1× the national average**. Men aged 18-35 are the highest-risk group. Contributing factors: intergenerational trauma, discrimination, economic pressure, social isolation.
@@ -1525,11 +1525,11 @@ Talk of "not wanting to live" / sudden social withdrawal / giving away possessio
 
 ## Culturally Adapted Resources
 
-Tene Briut: 03-5162060 (Hebrew + Amharic) | NATAL: 1201 | Maatzimot (women): maatzimot.org.il
+Tene Briut: 04-6211891 (Hebrew + Amharic) | NATAL: 1201 | Maatzimot (women): maatzimot.org.il
 
 Asking for help is an act of courage. Asking someone directly about suicidal thoughts doesn't plant the idea — it opens a door.
 
-📞 1201 | 03-5162060`,
+📞 1201 | 04-6211891`,
       am: `## ቁጥሮቸ
 
 ራስን ማጥፋት ምጣኔ 2.1× ብሔራዊ ምጣኔ።
@@ -1593,7 +1593,7 @@ Asking for help is an act of courage. Asking someone directly about suicidal tho
 - חל איסור לסרב לטפל בחולה (בית חולים, רופא)
 - זכאות לנכות ולקצבה בנסיבות מסוימות
 
-📞 AIDS Task Force: 03-6882666 | טנא בריאות: 03-5162060`,
+📞 AIDS Task Force: 03-6882666 | טנא בריאות: 04-6211891`,
       en: `## The Data in Israel
 
 HIV prevalence in the Ethiopian-Israeli community: ~**0.7%** (vs. 0.1% nationally). Most infections occurred **before aliyah** — not in Israel. 90% of carriers in Israel receive treatment and reach undetectable viral load (= non-infectious).
@@ -1610,7 +1610,7 @@ A person on ARV therapy reaching undetectable status lives completely normally, 
 
 HMOs offer free HIV testing — ask for "anonymous HIV test". AIDS Task Force: 03-6882666 (anonymous, Hebrew + Amharic).
 
-📞 AIDS Task Force: 03-6882666 | Tene Briut: 03-5162060`,
+📞 AIDS Task Force: 03-6882666 | Tene Briut: 04-6211891`,
       am: `## HIV ያለ ሕክምና vs ያለ ሕክምና
 
 ሕክምና ወስዶ ያለ ምልክት (U=U) ሰው ሌሎቸን አያስርም።
@@ -1710,7 +1710,7 @@ Senior cabinet role (Defence, Finance, Justice) — never happened. Ethiopian-Is
 נושאים: סוכרת, לחץ דם, בריאות נפש, תזונה, זכויות בריאות, מניעת מחלות.
 
 ### 📞 קו ייעוץ בריאות
-**03-5162060** | ימים א'-ה' 9:00-16:00
+**04-6211891** | ימים א'-ה' 9:00-16:00
 - ייעוץ רפואי ראשוני בעברית ואמהרית
 - הפניות לגורמים מוסמכים
 - בירור זכויות בריאות
@@ -1719,7 +1719,7 @@ Senior cabinet role (Defence, Finance, Justice) — never happened. Ethiopian-Is
 מתנדבים מלווים חולים לפגישות רפואיות בבתי-חולים גדולים: תל-השומר, סורוקה, רמב"ם, הדסה.
 - מתרגמים מאמהרית לעברית
 - מסייעים בהבנת הוראות רפואיות
-- ניתן לבקש ליווי: 03-5162060
+- ניתן לבקש ליווי: 04-6211891
 
 ### 📋 חומרי הסברה
 עלונים ב-3 שפות (עברית, אמהרית, תיגרינית) על: HIV, סוכרת, לחץ דם, בריאות נפש, גיל המעבר, בריאות שיניים.
@@ -1735,7 +1735,7 @@ Senior cabinet role (Defence, Finance, Justice) — never happened. Ethiopian-Is
 
 ## ניצור קשר
 
-📞 **03-5162060**
+📞 **04-6211891**
 📧 info@tene-briut.org.il
 🌐 tene-briut.org.il
 📍 רחוב לוינסקי 40, תל-אביב`,
@@ -1747,15 +1747,15 @@ Senior cabinet role (Defence, Finance, Justice) — never happened. Ethiopian-Is
 
 **Tene Radio**: Weekly health programmes live in Hebrew and Amharic — on Reshet Bet and podcast. Topics: diabetes, blood pressure, mental health, nutrition, health rights.
 
-**Health advice line**: 03-5162060 (Sun-Thu 9-16). Initial medical advice in Hebrew and Amharic; referrals; rights clarification.
+**Health advice line**: 04-6211891 (Sun-Thu 9-16). Initial medical advice in Hebrew and Amharic; referrals; rights clarification.
 
-**Medical escort**: Volunteers accompany patients to appointments at major hospitals (Tel Hashomer, Soroka, Rambam, Hadassah). Translation, explanation of instructions. Request: 03-5162060.
+**Medical escort**: Volunteers accompany patients to appointments at major hospitals (Tel Hashomer, Soroka, Rambam, Hadassah). Translation, explanation of instructions. Request: 04-6211891.
 
 **Multilingual leaflets**: Hebrew, Amharic, Tigrinya — HIV, diabetes, blood pressure, mental health, menopause, dental health.
 
 **Mother and child health**: Birth preparation in Hebrew and Amharic, lactation counselling, infant nutrition.
 
-📞 03-5162060 | tene-briut.org.il`,
+📞 04-6211891 | tene-briut.org.il`,
       am: `## ቴና ብሪዩት ማን ናቸው?
 
 1988 ዓ.ም. ተቋቋሙ። ቴሌ-አቪቭ ዋና መሥሪያ ቤት ያላቸው።
@@ -1763,10 +1763,10 @@ Senior cabinet role (Defence, Finance, Justice) — never happened. Ethiopian-Is
 ## ዋና አገልግሎቶቸ
 
 - 📻 ሬዲዮ ቴና (ዕብራይስጥ + አምሃርኛ)
-- 📞 ምክር ስልክ: 03-5162060
+- 📞 ምክር ስልክ: 04-6211891
 - 🏥 ህክምና ሊቃ ምልምሎቸ
 
-📞 03-5162060 | tene-briut.org.il`,
+📞 04-6211891 | tene-briut.org.il`,
     },
   },
   {
