@@ -19,9 +19,26 @@ const DISMISS_KEY = "promo-dismissed:miami-residence";
 // was written to prevent, just on the pages nobody had enumerated yet.
 // Whole sections, not individual URLs, so a new page is covered the day it
 // ships rather than the day somebody notices.
-const SENSITIVE_SECTIONS = ["/rights", "/health", "/education", "/family"];
+//
+// TED-192 added the two sections TED-183 missed, and they were the worst two.
+// `/voice` was gated only at `racism-report`, so the guide on what to do when
+// a police officer stops you ran the ad. `/professionals` — 231 URLs — was not
+// gated at all, so a "$150,000 seaside apartment" banner sat directly above a
+// page about finding a lawyer for racism, police violence, and discrimination
+// in housing and work. Somebody reading that page is in distress; this is the
+// exact case the rule exists for.
+const SENSITIVE_SECTIONS = [
+  "/rights",
+  "/health",
+  "/education",
+  "/family",
+  "/professionals",
+  "/voice",
+];
 
-const SENSITIVE_PATHS = ["/voice/racism-report"];
+// Kept for genuinely one-off pages outside the sections above. `/voice/racism-
+// report` lived here until `/voice` as a whole was gated.
+const SENSITIVE_PATHS: string[] = [];
 
 export function isSensitivePath(pathname: string): boolean {
   return (
