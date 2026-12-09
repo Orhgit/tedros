@@ -1,8 +1,17 @@
 // /:lang/professionals/profile/:slug — directory-slot detail (RIN-444 / Wave 2b).
-// Renders one anonymous-slot information page. Person schema is INTENTIONALLY
-// NOT emitted here — these slots describe a *type* of professional, not a
-// named individual. When real profs onboard, the slot becomes a real Person
-// listing with sameAs/jobTitle/knowsLanguage at that point.
+//
+// Most of these slots are anonymous: they describe a *type* of professional in
+// a city, not a named individual, and the page says so in a visible warning.
+// Person schema is INTENTIONALLY NOT emitted for those — a `Person` for
+// somebody who does not exist contradicts the page's own copy. A slot backed
+// by a real listed professional does get a real Person.
+//
+// TED-191: that rule was stated here from the start and the code did the
+// opposite — it emitted `Person` unconditionally and used the page title as
+// the person's name when nobody was behind the slot. 90 live URLs (30
+// anonymous slots × 3 locales) each declared a fabricated individual. The
+// guard below is now the only path to a `Person`, and the tests pin both
+// halves: anonymous slots get none, real listings still get theirs.
 
 import { Link, data } from "react-router";
 
@@ -72,7 +81,7 @@ export async function loader({ params }: Route.LoaderArgs) {
 
 export const meta: Route.MetaFunction = ({ data }) => {
   if (!data) return [{ title: "Tedros" }];
-  const { locale, slot, publicUrl } = data;
+  const { locale, slot, city, publicUrl } = data;
   const description = slot.shortDescription;
   const listed = slot.listedProfessional;
   return [
@@ -86,33 +95,42 @@ export const meta: Route.MetaFunction = ({ data }) => {
     { name: "twitter:image", content: `${publicUrl}/og-default.jpg` },
     { property: "og:type", content: "article" },
     { property: "og:locale", content: locale },
-    {
-      "script:ld+json": {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        // Real listed professionals get their actual name/contact; the
-        // anonymous "what to expect" slots use the page title as a stand-in
-        // (see file header on professionals.server.ts).
-        name: listed?.name ?? slot.title,
-        jobTitle: slot.profession,
-        ...(listed?.phone ? { telephone: listed.phone } : {}),
-        ...(listed?.languages ? { knowsLanguage: listed.languages } : {}),
-        ...(listed?.licenseNumber
-          ? {
-              hasCredential: {
-                "@type": "EducationalOccupationalCredential",
-                credentialCategory: "license",
-                identifier: listed.licenseNumber,
+    // A `Person` only where there is a person. An anonymous slot gets no
+    // entity markup at all: the page describes a role, and the honest answer
+    // is silence rather than a different schema type dressed up as content.
+    ...(listed
+      ? [
+          {
+            "script:ld+json": {
+              "@context": "https://schema.org",
+              "@type": "Person",
+              name: listed.name,
+              // The English occupation slug, deliberately. The localized
+              // labels are plural section headings ("עורכי דין" = lawyers),
+              // which would be wrong as one individual's job title.
+              jobTitle: slot.profession,
+              ...(listed.phone ? { telephone: listed.phone } : {}),
+              ...(listed.languages ? { knowsLanguage: listed.languages } : {}),
+              ...(listed.licenseNumber
+                ? {
+                    hasCredential: {
+                      "@type": "EducationalOccupationalCredential",
+                      credentialCategory: "license",
+                      identifier: listed.licenseNumber,
+                    },
+                  }
+                : {}),
+              address: {
+                "@type": "PostalAddress",
+                // The city's display name, not its URL slug. "jerusalem" is
+                // not a locality anyone writes down.
+                addressLocality: city ? cityName(city, locale) : slot.citySlug,
+                addressCountry: "IL",
               },
-            }
-          : {}),
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: slot.citySlug,
-          addressCountry: "IL",
-        },
-      },
-    },
+            },
+          },
+        ]
+      : []),
   ];
 };
 
