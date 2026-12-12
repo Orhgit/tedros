@@ -7010,7 +7010,7 @@ Checked one by one: JDC-Ashalim runs no such scholarship (its remit is at-risk y
 |-----|-------------|-------|
 | **ביטוח לאומי (BTL)** | נציג דובר אמהרית | 08-6709709 |
 | **משרד הקליטה** | מרכז קליטה + קו | 3450* |
-| **משרד הבריאות** | קו"ל לבריאות | 1-700-500-400 |
+| **משרד הבריאות** | מוקד תרגום רפואי | 5144* |
 | **משרד החינוך** | שירות עולים | 02-5602222 |
 | **מכבי שירותי בריאות** | נציג אמהרית | 3555* |
 | **כללית** | מרכז שפות | 2701* |
@@ -7042,7 +7042,7 @@ Civil Rights Equality Law and Supreme Court rulings require public bodies to pro
 
 ## Government Services with Amharic
 
-NII (BTL): Amharic-speaking agent — 08-6709709. Ministry of Aliyah: absorption centre + line — *3450. Ministry of Health: Kol LaBriut — 1-700-500-400. Maccabi: Amharic agent — *3555. Clalit: language centre — *2701.
+NII (BTL): Amharic-speaking agent — 08-6709709. Ministry of Aliyah: absorption centre + line — *3450. Ministry of Health: medical interpretation centre — *5144. Maccabi: Amharic agent — *3555. Clalit: language centre — *2701.
 
 ## Unknown Rights
 
@@ -7061,7 +7061,7 @@ When calling any government body, say immediately: **"Amharic please"** — most
 
 - ቢቲኤሎ: 08-6709709
 - ቆሊያህ: 3450*
-- ቆሎ ለብሪዩት: 1-700-500-400`,
+- የጤና ሚኒስቴር የሕክምና ትርጉም ማዕከል: *5144`,
     },
   },
 

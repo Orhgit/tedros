@@ -198,7 +198,67 @@ const RETIRED_CLAIMS: readonly RetiredClaim[] = [
   {
     label: "untraceable phone numbers for Tene Briut",
     pattern: /03-5162060|03-5370253/,
-    why: "the repo carried three different numbers for one organisation. Fetching tene-briut.org.il on 2026-12-09 found 04-6211891 (main office), 04-6331877 (the Kol LaBriut interpretation line, 24/7) and 04-6323544 (the Amharic support hotline, Sun-Thu 9:00-16:00). Neither of these two appears anywhere on their site, and 03-5162060 was live on eleven pages including anxiety-depression and youth-mental-health. A wrong number on a crisis page is the one error a reader cannot route around",
+    why: "the repo carried three different numbers for one organisation. Fetching tene-briut.org.il on 2026-12-09 and again on 2026-12-12 found 04-6211891 (main office, Hadera) and 04-6331877 (the Kol LaBriut interpretation line, 24/7 — also the mediation service's night-standby number). Neither of the two banned numbers appears anywhere on their site, and 03-5162060 was live on eleven pages including anxiety-depression and youth-mental-health. A third number recorded here on 2026-12-09 for an Amharic telephone-support line could not be reproduced on 2026-12-12: the programme is named in the organisation's own navigation, but every URL for its page returns 404, so no number or hours for it are publishable. A wrong number on a crisis page is the one error a reader cannot route around",
+  },
+  // ── TED-197 (what Tene Briut actually provides) ────────────────────────
+  //
+  // TED-194 fixed the number. These ban what the reader is told they will
+  // reach by dialling it. Verified against tene-briut.org.il on 2026-12-12:
+  // eleven programmes, none of them treatment. Telephone medical
+  // interpretation ("Kol LaBriut", 04-6331877, 24/7); cultural-medical
+  // mediation inside government mental-health and addiction services, by
+  // mediators who travel to the institution by prior arrangement
+  // (04-6211891, Amharic and Tigrinya); lectures, health days, cooking and
+  // nutrition workshops, radio, educational materials, research.
+  //
+  // So: no psychologist, no youth service, no HIV, postpartum or menopause
+  // service, no chronic-disease case management. The danger here is the
+  // opposite of a dead number — the number works, and sends a reader in
+  // distress to an office that books interpreters for hospital appointments.
+  {
+    label: "a staff therapist at Tene Briut",
+    pattern: /טנא בריאות\*{0,2}: ?פסיכולוג|community psychologist in Hebrew/,
+    why: "they employ מגשרים — mediators trained in medical interpreting — and their own mediation page lists the professions they interpret *for*, psychologists among them. The claim stood under a heading promising therapy in Amharic, which is the one thing the organisation does not offer",
+  },
+  {
+    label: "a Tene Briut youth service",
+    pattern: /\*\*טנא בריאות\*\* \| נוער|Tene Briut: 04-6211891\n/,
+    why: "no youth programme appears among their eleven. The row sat in a table of youth crisis lines between ERAN and ENP BIG, so it read as one more number a frightened parent could call",
+  },
+  {
+    label: "Tene Briut case management for chronic disease",
+    pattern: /case management in Hebrew and Amharic|ליווי בעברית ובאמהרית לניהול מחלות/,
+    why: "they run cooking and nutrition workshops, community lectures and Amharic educational materials — real and relevant to diabetes — but nobody is assigned to a patient's case",
+  },
+  {
+    label: "Tene Briut as an HIV support service",
+    pattern: /תנה בריאות מציעים ליווי|and Tene Briut offer support in Hebrew and Amharic/,
+    why: "no HIV programme exists among their eleven. AMEN, named alongside them, does run one and stays on the page",
+  },
+  {
+    label: "an invented Ministry of Health interpretation line",
+    pattern: /1-700-500-400/,
+    why: "published here as a Ministry of Health 'Kol LaBriut' service in 12 languages. It appears on no source we opened, and the name collides with Tene Briut's own interpretation service — 04-6331877 — so a reader following it reached nothing while the real line sat unnamed. See docs/research/tene-briut-services.md",
+  },
+  {
+    label: "a Tene Briut hospital-escort or navigator programme",
+    pattern: /ליווי רפואי לקשישים|Doctor appointment escort|Medical escort|מתנדבים מלווים חולים|6 סניפים: רחובות/,
+    why: "the repo described volunteers escorting patients to Tel Hashomer, Soroka, Rambam and Hadassah, and 'cultural health navigators' with six branches. The real mediation service sends trained mediators, by prior arrangement, to mental-health and addiction institutions only, and the organisation lists no branches at all. See docs/research/tene-briut-services.md",
+  },
+  {
+    label: "a Tel Aviv address or 1988 founding for Tene Briut",
+    pattern: /לוינסקי 40|founded in 1988|הוקמה ב-1988|info@tene-briut\.org\.il/,
+    why: "their footer gives קומבה 10/10, חדרה 38130 and tenebriut@tene-briut.org.il. No founding year appears on the site; the only firm date is 2007, when the project became an independent association",
+  },
+  {
+    label: "Reshet Bet as the home of the Tene Briut radio programme",
+    pattern: /Reshet Bet|רדיו טנא|Tene Radio|Kol Yisrael Rega/,
+    why: "their radio page states the programme airs on רדיו רק\u05f4ע on Sundays at 14:30, live monthly and repeated fortnightly. There is no station or strand called 'Radio Tene'",
+  },
+  {
+    label: "a 24-hour Amharic crisis line at 1201",
+    pattern: /NATAL\*{0,2}: ?1201|נט\u05f4ל\*{0,2} \| 1201|1201 — 24 hours, Hebrew \+ Amharic/,
+    why: "1201 is ER\u05b0AN, which this repo's own mental-health page correctly states operates in Hebrew, Arabic and Russian and not in Amharic. NATAL's line is 1-800-363-363. The false pairing sat in the crisis box of the suicide article, where a reader is least able to absorb a correction",
   },
   {
     label: "Sun-Thu office hours for the Kol LaBriut interpretation line",
