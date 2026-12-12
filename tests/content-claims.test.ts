@@ -257,7 +257,8 @@ const RETIRED_CLAIMS: readonly RetiredClaim[] = [
   },
   {
     label: "a 24-hour Amharic crisis line at 1201",
-    pattern: /NATAL\*{0,2}: ?1201|נט\u05f4ל\*{0,2} \| 1201|1201 — 24 hours, Hebrew \+ Amharic/,
+    pattern:
+      /NATAL\*{0,2}: ?1201|נט\u05f4ל\*{0,2} ?\| ?1201|ניצן \(NATAL\)|ניצן[^|\n]{0,20}\| ?1201|ניצן 1201|1201 — 24 hours, Hebrew \+ Amharic|1201 — 24 שעות, עברית \+ אמהרית/,
     why: "1201 is ER\u05b0AN, which this repo's own mental-health page correctly states operates in Hebrew, Arabic and Russian and not in Amharic. NATAL's line is 1-800-363-363. The false pairing sat in the crisis box of the suicide article, where a reader is least able to absorb a correction",
   },
   {
