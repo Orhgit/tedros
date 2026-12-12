@@ -10,14 +10,14 @@ page rather than re-deriving it.
 
 ## Identity
 
-| Field | Value | Where from |
-| --- | --- | --- |
-| Registered name | טנא בריאות — קידום בריאות יוצאי אתיופיה | site footer |
-| Association number | 580468643 | site footer |
-| Office | קומבה 10/10, ת.ד. 3058, חדרה 38130 | site footer |
-| Phone | 04-6211891 | site footer, mediation page |
-| Email | tenebriut@tene-briut.org.il | site footer |
-| Independent since | 2007 — "בשנת 2007, לאור הצלחת הפעילות, יצאה התוכנית לעצמאות וכיום אנו עמותה עצמאית" | /about-hebrew |
+| Field              | Value                                                                               | Where from                  |
+| ------------------ | ----------------------------------------------------------------------------------- | --------------------------- |
+| Registered name    | טנא בריאות — קידום בריאות יוצאי אתיופיה                                             | site footer                 |
+| Association number | 580468643                                                                           | site footer                 |
+| Office             | קומבה 10/10, ת.ד. 3058, חדרה 38130                                                  | site footer                 |
+| Phone              | 04-6211891                                                                          | site footer, mediation page |
+| Email              | tenebriut@tene-briut.org.il                                                         | site footer                 |
+| Independent since  | 2007 — "בשנת 2007, לאור הצלחת הפעילות, יצאה התוכנית לעצמאות וכיום אנו עמותה עצמאית" | /about-hebrew               |
 
 **No founding year is stated on the site.** The about page says "מאז הקמת
 הפרויקט לפני 12 שנים" without dating the sentence. The repo's "founded in 1988"
@@ -25,7 +25,7 @@ was unsourced. The only firm date is 2007 for independence, and 2007 for the
 start of the interpretation service.
 
 **Not Tel Aviv.** The office is in Hadera. No branch list appears anywhere on
-the site; the about page claims nationwide *activity* ("הרחבנו את פעילותנו לכל
+the site; the about page claims nationwide _activity_ ("הרחבנו את פעילותנו לכל
 רחבי ישראל"), which is not the same as branches.
 
 ## The eleven programmes
@@ -44,7 +44,7 @@ As listed on /תוכניות. None of them is treatment.
    detox inpatient units, and community family-counselling centres. Delivered by
    **מגשרים** — "אנשי מקצוע בעלי ניסיון מתחום הגישור והתרגום רפואי" — who travel
    to the institution **by prior arrangement**. **Amharic and Tigrinya.** They
-   interpret *for* "פסיכיאטרים, פסיכולוגים, עובדים סוציאליים, מרפאים בעיסוק".
+   interpret _for_ "פסיכיאטרים, פסיכולוגים, עובדים סוציאליים, מרפאים בעיסוק".
    Coordination 04-6211891; emergencies and night standby 04-6331877.
 3. **הרצאות בקהילה**
 4. **הרצאות לעובדי מערכת הבריאות**
@@ -90,7 +90,7 @@ the list; the repo claimed all three.
 ## Names that get confused
 
 - **"קול לבריאות"** — Tene Briut's interpretation service, 04-6331877.
-- **"קול הבריאות"** (5400*) — the Ministry of Health information centre. A
+- **"קול הבריאות"** (5400\*) — the Ministry of Health information centre. A
   different thing, run by a different body.
 - **1-700-500-400** — published in this repo as a Ministry of Health "Kol
   LaBriut" interpretation line in 12 languages. Appears on no source we opened.

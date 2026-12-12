@@ -242,7 +242,8 @@ const RETIRED_CLAIMS: readonly RetiredClaim[] = [
   },
   {
     label: "a Tene Briut hospital-escort or navigator programme",
-    pattern: /ליווי רפואי לקשישים|Doctor appointment escort|Medical escort|מתנדבים מלווים חולים|6 סניפים: רחובות/,
+    pattern:
+      /ליווי רפואי לקשישים|Doctor appointment escort|Medical escort|מתנדבים מלווים חולים|6 סניפים: רחובות/,
     why: "the repo described volunteers escorting patients to Tel Hashomer, Soroka, Rambam and Hadassah, and 'cultural health navigators' with six branches. The real mediation service sends trained mediators, by prior arrangement, to mental-health and addiction institutions only, and the organisation lists no branches at all. See docs/research/tene-briut-services.md",
   },
   {
