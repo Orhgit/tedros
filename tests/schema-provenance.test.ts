@@ -25,6 +25,7 @@ import { describe, expect, it } from "vitest";
 import { shopItemListJsonLd } from "../app/lib/culinary/schema";
 import { supplierItemListJsonLd } from "../app/lib/heritage/schema";
 import { buildRealEstateJsonLd } from "../app/lib/listings/schema";
+import type { PublicListingDetail } from "../app/lib/db/queries/listings.server";
 
 const CTX = { publicUrl: "https://tedros.co.il", locale: "he" as const };
 
@@ -136,25 +137,25 @@ describe("real estate listing entities (TED-196)", () => {
     contactEmail: "a@example.test",
     contactPhone: "03-0000000",
   };
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const build = (price: number | null, verification: string): any =>
+  type Verification = PublicListingDetail["agency"]["verificationStatus"];
+
+  const build = (price: number | null, verification: Verification): Entity =>
     buildRealEstateJsonLd({
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
       listing: {
         ...base,
         price,
         agency: { ...agency, verificationStatus: verification },
-      } as any,
+      } as unknown as PublicListingDetail,
       locale: "he",
       publicUrl: CTX.publicUrl,
-    });
+    }) as unknown as Entity;
 
   it("treats the 0 sentinel as no price, like the city cards do", () => {
     expect(build(0, "verified").offers).toBeUndefined();
   });
 
   it("still publishes a real price", () => {
-    expect(build(1_850_000, "verified").offers.price).toBe(1_850_000);
+    expect((build(1_850_000, "verified").offers as Entity).price).toBe(1_850_000);
   });
 
   it("omits the price entirely when there is none", () => {
@@ -162,10 +163,10 @@ describe("real estate listing entities (TED-196)", () => {
   });
 
   it("declares a RealEstateAgent only for a verified agency", () => {
-    expect(build(1, "verified").provider["@type"]).toBe("RealEstateAgent");
+    expect((build(1, "verified").provider as Entity)["@type"]).toBe("RealEstateAgent");
   });
 
-  it.each(["pending", "rejected", "suspended"])(
+  it.each<Verification>(["pending", "rejected", "suspended"])(
     "does not declare a %s agency as a RealEstateAgent",
     (status) => {
       expect(build(1, status).provider).toBeUndefined();
