@@ -10,70 +10,128 @@ const PROMO_HREF = "https://merkaz-h.co.il/campaign/miami-residence";
 // reappears for users who dismissed the old one.
 const DISMISS_KEY = "promo-dismissed:miami-residence";
 
-// Where a commercial banner may run — stated positively, as the pages that
-// may carry it rather than the pages that may not (TED-198).
+// Where a commercial banner may NOT run — the pages a reader reaches while in
+// acute distress (TED-200, owner's decision 2026-12-13).
 //
-// It used to be the other way round: a `SENSITIVE_SECTIONS` deny-list, hiding
-// the banner on sections somebody had thought to name. That list was widened
-// three times, and every widening came after a person found a page it had
-// missed:
+// This file has now been both shapes, and the history is worth keeping:
 //
-//   TED-121  three named URLs.
-//   TED-183  the public-housing eligibility guide and every health condition
-//            page were serving a "$150,000 seaside apartment" ad.
-//   TED-192  `/professionals` (231 URLs, including "find a lawyer for racism
-//            and police violence") was not gated at all, and `/voice` was
-//            gated only at `racism-report`, so the what-to-do-when-a-police-
-//            officer-stops-you guide ran the ad.
-//   TED-198  `/news` ran the ad directly above the headline "mental health and
-//            suicide in the Ethiopian community", above a crisis box listing
-//            ER"AN and 101. `/orgs` ran it too.
+//   TED-121  a deny-list of three named URLs.
+//   TED-183  widened: the public-housing eligibility guide and every health
+//            condition page were serving a "$150,000 seaside apartment" ad.
+//   TED-192  widened: `/professionals` (231 URLs, including "find a lawyer for
+//            racism and police violence") was not gated at all, and `/voice`
+//            was gated only at `racism-report`, so the what-to-do-when-a-
+//            police-officer-stops-you guide ran the ad.
+//   TED-198  inverted to an allow-list, after `/news` was found running the ad
+//            directly above the headline "mental health and suicide in the
+//            Ethiopian community", above a crisis box listing ER"AN and 101.
+//   TED-200  back to a deny-list: the owner decided the allow-list cut the
+//            campaign's reach too far, and that the rule is distress, not
+//            section.
 //
-// A deny-list fails in the direction that hurts: a section nobody listed ships
-// with the ad on, and the defect is found by a visitor rather than by us. An
-// allow-list fails the other way — a new commercial section ships ad-free
-// until somebody adds one line here, which costs a click and no trust.
+// The owner's call on commercial reach is theirs to make. The engineering
+// problem it reintroduces is ours, and it is real: a deny-list fails in the
+// direction that hurts. A distress page nobody listed ships with the ad on,
+// and a visitor finds the defect instead of us. That is precisely how 121,
+// 183, 192 and 198 each happened.
 //
-// Deliberately NOT here, and why:
-//   /news /orgs /programs /statistics  community and service content; /news
-//                                      and /orgs are the TED-198 defect.
-//   /compare                           compares service organisations (Tene
-//                                      Briut vs Clalit, Tebeka vs Bituach
-//                                      Leumi), not products.
-//   /rights /health /education /family /professionals /voice /careers
-//                                      YMYL: money, health, children, legal
-//                                      aid, police, work. The original rule.
-//   /glossary /about /privacy /subscribe /lead
-//                                      no reason to carry an ad.
+// So the `/news` half of this list is not hand-typed and must not be. The
+// guard in tests/promo-banner-gate.test.ts scans every article registry for
+// acute-distress markers and asserts the flagged set equals DISTRESS_ARTICLES
+// exactly — in both directions. Publish a new article about suicide, domestic
+// violence or psychiatric hospitalisation and CI goes red until it is listed
+// here. A deny-list that cannot silently miss an entry is one we can live with.
 //
-// To bring a section back, add it to COMMERCIAL_SECTIONS and pin it in
-// tests/promo-banner-gate.test.ts. That is the owner's call, not a silent one.
-const COMMERCIAL_SECTIONS = [
-  "/listings",
-  "/urban-renewal",
-  "/cities",
-  "/calculator",
-  "/culinary",
-  "/heritage",
-  "/agency",
+// Sections where the whole section qualifies. Prefix match, so children are
+// covered: `/health/conditions/depression`, `/voice/street-stop`,
+// `/professionals/lawyer/netanya`.
+const DISTRESS_SECTIONS = [
+  "/health", // conditions, mental health, hospitalisation rights, services
+  "/voice", // police conduct, street stops, racism reports
+  "/professionals", // legal aid for racism and police violence
+  "/family/domestic-violence",
+  "/family/mourning",
+  "/family/soldiers/detention",
 ];
 
-// Escape hatch for a single page inside a section that is otherwise ad-free.
-// `/news` is a mixed section: a Sigd festival guide and an article about
-// suicide live under the same prefix, and no section-level rule can tell them
-// apart. The festival guide was explicitly allowed before TED-198 inverted the
-// gate, so it is named here rather than quietly losing the banner.
-const COMMERCIAL_PAGES = ["/news/sigd-2026-complete-guide"];
+// `/news` is a mixed section — a Sigd festival guide and an article about
+// suicide live under the same prefix, and no section-level rule tells them
+// apart. Kept in sync with the content by the marker scan, not by hand.
+//
+// Some entries look thin: a city guide that lists one mental-health service,
+// an unemployment roadmap that prints ER"AN 1201. They stay listed on purpose.
+// A reader who finds a crisis line on the page is the reader this rule exists
+// for, whatever the page is nominally about.
+export const DISTRESS_ARTICLES = [
+  "ashdod-arrest-protest-mengistu-case",
+  "ashdod-ethiopian-community-guide",
+  "bat-yam-ethiopian-community",
+  "child-allowance-guide-ethiopian-community",
+  "domestic-violence-resources-ethiopian-women",
+  "ethiopian-elderly-rights-nursing-care",
+  "hadassah-study-depression-anxiety-chronic-illness-2026",
+  "hadera-ethiopian-community-guide",
+  "health-translation-services-ethiopian",
+  "hiv-stigma-ethiopian-community",
+  "intergenerational-trauma-ethiopian-community",
+  "kiryat-gat-ethiopian-community",
+  "lod-ethiopian-community-guide",
+  "maatzimot-women-empowerment-guide",
+  "mental-health-ethiopian-community-guide",
+  "mental-health-hospitalization-and-rehab-data-2026",
+  "moh-ethiopian-health-programme-report-2026",
+  "or-yehuda-ethiopian-community",
+  "rehovot-ethiopian-community-guide",
+  "suicide-mental-health-crisis-ethiopian",
+  "tene-briut-health-organization-guide",
+  "unemployment-to-employment-roadmap",
+  "welfare-services-ethiopian-families-report-2026",
+  "womens-health-termination-committees-and-screening-2026",
+];
 
-// `/he`, `/en`, `/am` and `/` — the home page carries the campaign.
-const LOCALE_HOME = /^\/(he|en|am)?\/?$/;
+// Articles the marker scan flags that are NOT distress pages, each with the
+// reason written down. This list exists so a false positive is dismissed once,
+// in the open, instead of being handled by loosening the markers until the
+// scan stops catching the real thing too.
+//
+// Adding an entry here is a claim about a reader, not about a regex. The test
+// requires every flagged article to appear in one list or the other, so this
+// is the only way to say "flagged, and still fine" — and it leaves a record.
+export const REVIEWED_NOT_DISTRESS: Record<string, string> = {
+  "blood-affair-1996-history":
+    "HIV appears as the pretext the blood banks used in 1996 to discard " +
+    "Ethiopian-Israeli donations without testing or telling the donors. The " +
+    "article is institutional history, not a page somebody reaches while ill.",
+};
+
+// Not a content judgement — an ad on a privacy policy, a login screen or the
+// admin dashboard is noise, and on a lead form it competes with the form.
+const NON_EDITORIAL = [
+  "/privacy",
+  "/subscribe",
+  "/lead",
+  "/login",
+  "/auth",
+  "/admin",
+  "/dashboard",
+  "/design",
+];
+
+/** Strips a leading `/he`, `/en` or `/am` so one rule serves all three. */
+function withoutLocale(pathname: string): string {
+  const stripped = pathname.replace(/^\/(he|en|am)(?=\/|$)/, "");
+  return stripped === "" ? "/" : stripped;
+}
+
+const matchesPrefix = (path: string, prefixes: string[]) =>
+  prefixes.some((p) => path === p || path.startsWith(`${p}/`));
 
 export function shouldShowPromoBanner(pathname: string): boolean {
-  if (LOCALE_HOME.test(pathname)) return true;
-  if (COMMERCIAL_PAGES.some((p) => pathname.includes(p))) return true;
-  return COMMERCIAL_SECTIONS.some(
-    (s) => pathname.includes(`${s}/`) || pathname.endsWith(s),
-  );
+  const path = withoutLocale(pathname);
+  if (matchesPrefix(path, DISTRESS_SECTIONS)) return false;
+  if (matchesPrefix(path, NON_EDITORIAL)) return false;
+  if (DISTRESS_ARTICLES.some((slug) => path === `/news/${slug}`)) return false;
+  return true;
 }
 
 // Colors sampled from merkaz-h.co.il's own campaign page so the banner
