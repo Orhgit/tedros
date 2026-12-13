@@ -1606,7 +1606,9 @@ Asking for help is an act of courage. Asking someone directly about suicidal tho
 - חל איסור לסרב לטפל בחולה (בית חולים, רופא)
 - זכאות לנכות ולקצבה בנסיבות מסוימות
 
-📞 ועדת האיידס: 03-6882666 | תרגום רפואי בטלפון, "קול לבריאות": 04-6331877 (24/7)`,
+📞 **הוועד למלחמה באיידס** — [aidsisrael.org.il](https://www.aidsisrael.org.il), 03-5613300 (נבדק 13.12.2026) | תרגום רפואי בטלפון, "קול לבריאות": 04-6331877 (24/7)
+
+כאן נכתב "ועדת האיידס: 03-6882666". השם והמספר הוסרו: שם הארגון הוא הוועד למלחמה באיידס, והמספר שמופיע באתר שלו הוא 03-5613300. הוועד אינו מפרסם שירות ייעודי באמהרית.`,
       en: `## The Data in Israel
 
 HIV prevalence in the Ethiopian-Israeli community: ~**0.7%** (vs. 0.1% nationally). Most infections occurred **before aliyah** — not in Israel. 90% of carriers in Israel receive treatment and reach undetectable viral load (= non-infectious).

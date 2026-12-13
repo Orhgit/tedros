@@ -3326,7 +3326,7 @@ Counseling adapted to understand:
 
 ## שירותים זמינים
 
-- **מקלטים לנשים**: רשת WIZO/נעמת/דרכים — מקלטים עם רכזות דוברות אמהרית בנתניה ורחובות
+- **מקלטים לנשים**: ההפניה עוברת דרך **מוקד 118** של משרד הרווחה, שמתאם את הקליטה. כאן נכתב בעבר על "רשת WIZO/נעמת/דרכים" עם רכזות דוברות אמהרית בנתניה וברחובות; זה הוסר — אין לכך מקור, ומיקומי מקלטים חסויים בכוונה
 - **ליווי משפטי חינם**: דרך Tebeka — צו הגנה, גירושים, משמורת
 - **ייעוץ פסיכולוגי**: Tene Briut + מרפאות עירוניות
 - **ליווי כלכלי**: סיוע במציאת דיור, עבודה, בית ספר לילדים
@@ -4319,7 +4319,7 @@ If the committee sets too low a percentage, you have 60 days to appeal to the Me
 
 | ארגון | שירות | קשר |
 |-------|-------|-----|
-| **IEWA** (עמותה ישראלית יהודים אתיופים) | ייעוץ, מלגות, הכשרות | iewa.org.il |
+| **IEWA** | הרשומה הוסרה | פורסמה כאן כ"עמותה ישראלית יהודים אתיופים" עם ייעוץ, מלגות והכשרות, בהפניה ל-iewa.org.il. הדומיין אינו קיים (נבדק 13.12.2026) |
 | **עמותת "בצלאל"** | אמנויות, עיצוב, מדיה | צרו קשר ישיר |
 | **טבקה** | ייעוץ משפטי, תביעת זכויות | 072-2424622 |
 | **ממשיל משרד הקליטה** | רכז יוצאי אתיופיה בעיר | *2994 |
@@ -4347,7 +4347,7 @@ If the committee sets too low a percentage, you have 60 days to appeal to the Me
 
 **Housing priority:** this claim was not verified against any published criterion and should not be relied on.
 
-Contact IEWA (iewa.org.il) or TEBEKA (072-2424622) for guidance.
+Contact TEBEKA (072-2424622) for guidance. IEWA was listed here too, at iewa.org.il; that domain does not resolve (checked 13.12.2026) and the entry has been withdrawn.
 `,
       am: `## ምን ልዩ ነው?
 
@@ -4359,7 +4359,7 @@ Contact IEWA (iewa.org.il) or TEBEKA (072-2424622) for guidance.
 
 **የቤት ቅደምተከተል:** ይህ ማረጋገጫ አልተገኘም፤ በእሱ ላይ አይመኩ።
 
-IEWA (iewa.org.il) ወይም TEBEKA (072-2424622) ያነጋግሩ።
+TEBEKA (072-2424622) ያነጋግሩ። IEWA (iewa.org.il) እዚህ ተዘርዝሮ ነበር፤ ጎራው የለም (13.12.2026) እና ተወግዷል።
 `,
     },
   },
@@ -4684,8 +4684,8 @@ Tene Briut (תנא בריאות) is a Clalit program specifically for the Ethiop
 | גוף | שירות | טלפון |
 |-----|-------|-------|
 | **משרד הרווחה** | 17 מקלטים ברחבי הארץ — ההפניה עוברת דרך מוקד 118 | **118** |
-| **עמותת ל.א** | קו סיוע 24/7, ליווי ומקלטים | *6724 |
-| **נעמת** | מקלטים + ייעוץ | *9201 |
+| **עמותת ל.א** | קו סיוע, ליווי ומקלטים | [no2violence.co.il](https://no2violence.co.il) — 09-9563687. 6724* פורסם כאן ולא נמצא באתרם |
+| **נעמת** | ייעוץ לנשים | 9201* פורסם כאן ולא אומת מול [naamat.org.il](https://naamat.org.il) (13.12.2026) — להפניה למקלט: 118 |
 | **ל.א.ה (ארגון נשים אתיופיות)** | מלווה אמהרית | ירושלים, ת"א |
 
 **קו הסיוע הארצי לאלימות במשפחה**: **118** (24/7, מענה גם באמהרית). כשאי-אפשר לדבר — WhatsApp ל-050-2270118.
@@ -4869,7 +4869,7 @@ When leaving, you are entitled to emergency housing, alimony (if children are in
 
 | ארגון | שירות | קשר |
 |-------|-------|-----|
-| **IEWA (נשים יוצאות אתיופיה)** | ייעוץ, ליווי, קהילה | iewa.org.il |
+| **IEWA** | הרשומה הוסרה | הדומיין iewa.org.il אינו קיים (נבדק 13.12.2026) ולא נמצא ארגון בשם הזה |
 | **טבקה** | ייעוץ משפטי, מזונות, גירושין | 072-2424622 |
 | **ויצ"ו** | מרכזי הורים, עזרה לגננות | 03-6923717 |
 | **ביטוח לאומי** | מזונות מובטחים, קצבת ילדים | *6050 |
@@ -4903,7 +4903,7 @@ If the father is in Ethiopia or elsewhere, BTL will advance the court-ordered am
 ## Key Contacts
 
 - **BTL guaranteed alimony (Form 551):** btl.gov.il | *6050
-- **IEWA (Ethiopian women):** iewa.org.il
+- IEWA was listed here at iewa.org.il. The domain does not resolve (checked 13.12.2026) and the entry has been withdrawn.
 - **TEBEKA (legal aid):** 072-2424622
 - **Employment Service (retraining):** your nearest branch
 `,
@@ -4919,7 +4919,7 @@ If the father is in Ethiopia or elsewhere, BTL will advance the court-ordered am
 
 አንድ-ወላጅ + ኢትዮጵያዊ = ድርብ ቅደምተከተሉ ነጥቦች። Amidar ይመዝገቡ።
 
-ዋና ቁጥሮች፦ BTL *6050 | TEBEKA 072-2424622 | IEWA iewa.org.il
+ዋና ቁጥሮች፦ BTL *6050 | TEBEKA 072-2424622 — IEWA iewa.org.il ተወግዷል፤ ጎራው የለም
 `,
     },
   },
@@ -5161,7 +5161,9 @@ If rejected: appeal in writing within 30 days. TEBEKA (072-2424622) can assist w
 
 ## בית-אבות ועמותות
 
-כאשר הטיפול הביתי אינו מספיק, ניתן לבקש **סיעוד מוסדי** (בית-אבות). ביטוח לאומי משתתף בעלות. עמותת **ניצן ירוק** פועלת עם קשישים מהקהילה האתיופית בירושלים, ב"ש, ות"א.
+כאשר הטיפול הביתי אינו מספיק, ניתן לבקש **סיעוד מוסדי** (בית-אבות). ביטוח לאומי משתתף בעלות.
+
+כאן נכתב ש"עמותת ניצן ירוק" פועלת עם קשישים מהקהילה האתיופית בירושלים, בבאר שבע ובתל אביב. הטענה הוסרה: אין עמותה בשם הזה, והשם לא נמצא בשום מקור (נבדק 13.12.2026).
 
 📞 **ביטוח לאומי**: *6050 | [btl.gov.il](https://www.btl.gov.il)
 `,
@@ -5898,7 +5900,11 @@ Year 1: full amount | Year 2: 75% | Year 3: 50% | After 36 months: ends.
 2. עבור PTSD: פנו ליחידת בריאות הנפש של ביה"ח הצבאי
 3. לייעוץ מקדמי: **ותיקי צה"ל** — 03-7381111
 
-📞 אגף שיקום: 03-7381111 | ניצן — תמיכה בנפגעי טראומה: 1201`,
+📞 אגף שיקום: 03-7381111
+
+כאן נכתב "ניצן — תמיכה בנפגעי טראומה: 1201". שלוש שגיאות בשורה אחת, וכולן הוסרו: **אגודת ניצן** היא אבחון וטיפול בלקויות למידה וקשב ([nitzan-israel.org.il](https://nitzan-israel.org.il), נבדק 13.12.2026), היא אינה עוסקת בטראומה, ו-1201 הוא המספר של ער"ן.
+
+הארגון שכן מלווה נפגעי טראומה הוא **נט"ל** — 1-800-363-363 או 3362*. ער"ן, 1201, הוא קו סיוע נפשי כללי ואינו פועל באמהרית.`,
       en: `## Discharge Grant
 
 The Ministry of Defense — Rehabilitation Division grants a discharge payment based on service length:

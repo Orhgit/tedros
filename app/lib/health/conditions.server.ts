@@ -504,28 +504,34 @@ Early diagnosis saves lives. The survival rate for breast cancer diagnosed at St
       am: "ኤችአይቪ/ኤድስ",
     },
     shortDescription: {
-      he: "12% ממקרי HIV החדשים בישראל (2024); ירידה של 22%. טיפול ARV מציל חיים ומונע העברה.",
-      en: "12% of new HIV cases in Israel (2024); 22% declining trend. ARV treatment saves lives and prevents transmission.",
-      am: "12% ከአዲስ HIV ጉዳዮች (2024)፤ 22% ቅናሽ። ARV ህክምና ህይወት ያድናል።",
+      he: "12% ממקרי HIV החדשים בישראל (2024) — נתון שלא אומת מול הדוח עצמו. טיפול ARV מציל חיים ומונע העברה.",
+      en: "12% of new HIV cases in Israel (2024) — a figure we could not verify against the report itself. ARV treatment saves lives and prevents transmission.",
+      am: "12% ከአዲስ HIV ጉዳዮች (2024) — ከዋናው ሪፖርት ጋር አልተረጋገጠም። ARV ህክምና ህይወት ያድናል።",
     },
     body: {
-      he: `HIV נותר אחד מהאתגרים הבריאותיים המרכזיים בקרב קהילת יוצאי אתיופיה בישראל. נכון ל-2024, 12% מהמקרים החדשים של HIV בישראל אובחנו בקרב יוצאי אתיופיה — פרופורציה גבוהה ביחס לגודל הקהילה בתוך האוכלוסייה הכוללת. עם זאת, מדובר במגמה חיובית ובולטת: ירידה של 22% בשיעורי ההדבקה בשנים האחרונות, כתוצאה מתכניות הסברה ובדיקות שנעשו בשיתוף הקהילה.
+      he: `HIV נותר אחד מהאתגרים הבריאותיים המרכזיים בקרב קהילת יוצאי אתיופיה בישראל. נכון ל-2024, 12% מהמקרים החדשים של HIV בישראל אובחנו בקרב יוצאי אתיופיה — פרופורציה גבוהה ביחס לגודל הקהילה. הנתון מיוחס לדוח השנתי של משרד הבריאות, אבל לא הצלחנו לפתוח את הדוח עצמו (13.12.2026), ולכן הוא מוצג כאן כלא-מאומת. כאן נכתבה בעבר גם "ירידה של 22% בשיעורי ההדבקה"; היא הוסרה, כי המקור שצוין לה — דוח של ארגון "AMEN" — אינו קיים.
 
 הטיפול ב-HIV השתנה מהפכנית בעשורים האחרונים. תרופות ARV (אנטי-רטרו-ויראליות) מאפשרות לאנשים הנושאים את הנגיף לחיות חיים ארוכים, מלאים, ובריאים — ולהגיע לרמת חיים נטענת באפס נגיף (Undetectable = Untransmittable). כלומר: מי שמקבל טיפול ומדוד כ"undetectable" אינו מעביר את הנגיף לאחרים.
 
 חסמים תרבותיים מהווים עדיין מכשול קשה: הסטיגמה החברתית סביב HIV בקהילה גבוהה מאוד, ומרבים לגלות שאנשים נמנעים מבדיקה מחשש להדרה חברתית. חשוב להדגיש שהבדיקות חסויות, הטיפול חינמי דרך קופות החולים, ואין חובת גילוי לגורמים שאינם מעורבים בטיפול הרפואי.
 
-ארגון AMEN (העמותה לעזרה לנגועי AIDS) מציע ליווי לאנשים החיים עם HIV ולמשפחותיהם. גילוי מוקדם ותחילת טיפול מהירה הם הכלים הטובים ביותר להבטחת איכות חיים.`,
-      en: `HIV remains one of the central health challenges within the Ethiopian-Israeli community. As of 2024, 12% of new HIV cases in Israel were diagnosed among Ethiopian Israelis — a proportion high relative to the community's share of the total population. However, there is a notable positive trend: a 22% decline in infection rates in recent years, resulting from community-engaged outreach and testing programs.
+כאן נכתב ש"ארגון AMEN (העמותה לעזרה לנגועי AIDS)" מלווה אנשים החיים עם HIV. זו טעות שהוסרה: עמותת אמ"ן היא עמותת חולי מיאלומה נפוצה (amen.org.il), ואין לה קשר ל-HIV.
+
+הארגון שכן עוסק בזה הוא הוועד למלחמה באיידס — aidsisrael.org.il, טלפון 03-5613300 (נבדק 13.12.2026). באתר שלו יש מרכז בדיקות אנונימי ומענה לחיים עם HIV. הוא אינו מפרסם שירות ייעודי באמהרית, ולכן איננו מבטיחים כזה.`,
+      en: `HIV remains one of the central health challenges within the Ethiopian-Israeli community. As of 2024, 12% of new HIV cases in Israel were diagnosed among Ethiopian Israelis — a proportion high relative to the community's share of the population. The figure is attributed to the Ministry of Health annual report, but we could not open that report (13.12.2026), so it is presented here as unverified. A "22% decline in infection rates" was also published here; it has been withdrawn, because the source named for it — a report by an organisation called "AMEN" — does not exist.
 
 HIV treatment has undergone a revolutionary transformation over recent decades. ARV (antiretroviral) medications enable people living with HIV to live long, full, and healthy lives — and to reach an "undetectable" viral load (Undetectable = Untransmittable). This means: someone receiving treatment who is measured as "undetectable" does not transmit the virus to others.
 
 Cultural barriers remain a significant obstacle: social stigma around HIV within the community is very high, and many people avoid testing for fear of social exclusion. It is important to emphasize that tests are confidential, treatment is free through health plans, and there is no obligation to disclose to parties not involved in medical care.
 
-AMEN (Association for AIDS-Infected Persons) offers support for people living with HIV and their families. Early detection and prompt treatment initiation are the best tools for ensuring quality of life.`,
-      am: `ኤችአይቪ ለኢትዮጵያ-እስራኤል ማህበረሰብ ዋና የጤና ፈተና ሆኖ ይቀጥላል። እ.ኤ.አ. 2024 ላይ 12% ከአዲስ ኤችአይቪ ጉዳዮች ኢትዮጵያ-እስራኤላውያን ናቸው። 22% ቅናሽ ዝንባሌ ይታያል።
+This page said that "AMEN (Association for AIDS-Infected Persons)" supports people living with HIV. That was wrong and has been removed: AMEN is the Israeli multiple myeloma patients' association (amen.org.il), and has nothing to do with HIV.
 
-ARV ህክምና ሰዎች ረዥም፣ ሙሉ ሕይወት እንዲኖሩ ያስችላቸዋል። ዩኤ=ዩቲ (Undetectable=Untransmittable) — ህክምና የሚወስዱ ሰዎች ቫይረሱን አያስተላልፉም። AMEN ድጋፍ ያቀርባል።`,
+The organisation that does this work is the Israel AIDS Task Force — aidsisrael.org.il, telephone 03-5613300 (checked 13.12.2026). It runs an anonymous testing centre and support for living with HIV. It does not advertise a dedicated Amharic service, so we do not promise one.`,
+      am: `ኤችአይቪ ለኢትዮጵያ-እስራኤል ማህበረሰብ ዋና የጤና ፈተና ሆኖ ይቀጥላል። እ.ኤ.አ. 2024 ላይ 12% ከአዲስ ኤችአይቪ ጉዳዮች ኢትዮጵያ-እስራኤላውያን ናቸው — ይህ ቁጥር ከዋናው ሪፖርት ጋር አልተረጋገጠም። "22% ቅናሽ" የሚለው ተነስቷል፤ ምንጩ የለም።
+
+ARV ህክምና ሰዎች ረዥም፣ ሙሉ ሕይወት እንዲኖሩ ያስችላቸዋል። ዩኤ=ዩቲ (Undetectable=Untransmittable) — ህክምና የሚወስዱ ሰዎች ቫይረሱን አያስተላልፉም።
+
+"AMEN ድጋፍ ያቀርባል" የሚለው ተነስቷል፦ አመን የማይሎማ ሕመምተኞች ማህበር ነው። ለኤችአይቪ የሚሰራው ድርጅት የኤድስ መከላከያ ኮሚቴ ነው — aidsisrael.org.il፣ ስ.ቁ 03-5613300።`,
     },
     figures: [
       {
@@ -547,25 +553,12 @@ ARV ህክምና ሰዎች ረዥም፣ ሙሉ ሕይወት እንዲኖሩ ያ�
         },
         publishedYear: 2024,
       },
-      {
-        id: "hiv-declining-trend",
-        heading: {
-          he: "מגמת ירידה בהדבקות",
-          en: "Declining infection trend",
-          am: "ቅናሽ ዝንባሌ",
-        },
-        figure: { he: "22% ירידה", en: "22% decline", am: "22% ቅናሽ" },
-        context: {
-          he: "ירידה של 22% בשיעורי ההדבקה ב-HIV בקרב יוצאי אתיופיה בשנים האחרונות — כתוצאה ישירה מתכניות הסברה קהילתיות.",
-          en: "A 22% decline in HIV infection rates among Ethiopian Israelis in recent years — a direct result of community-based outreach programs.",
-          am: "22% ቅናሽ — ቀጥተኛ ውጤት ከማህበረሰብ-ተሳታፊ ፕሮግራሞች።",
-        },
-        source: {
-          name: "AMEN — HIV Trends in the Ethiopian-Israeli Community 2024",
-          url: "https://www.amen.org.il",
-        },
-        publishedYear: 2024,
-      },
+      // TED-201: a second figure lived here — "22% decline in HIV infection
+      // rates among Ethiopian Israelis" — sourced to "AMEN — HIV Trends in the
+      // Ethiopian-Israeli Community 2024" at amen.org.il. That report does not
+      // exist. AMEN (amen.org.il, checked 13.12.2026) is the Israeli multiple
+      // myeloma patients' association and publishes nothing about HIV. The
+      // figure was withdrawn rather than re-sourced, because no source was found.
     ],
     warnings: [
       {
@@ -2303,7 +2296,9 @@ ENP: free community nutrition counselling — 03-5368944. GP referral to dietiti
 
 ארגון מאצימות מציע תמיכה ייחודית לנשים מהקהילה: קבוצות תמיכה, ייעוץ, מנטורות.
 
-📞 maatzimot.org.il | 118 | *6724 | 072-2424622`,
+📞 maatzimot.org.il | 118 | 072-2424622
+
+פורסם כאן גם 6724*; הוא הוסר — המספר אינו מופיע באתר עמותת ל.א (no2violence.co.il, נבדק 13.12.2026), שבו מופיעים 09-9563687 ו-09-9579237.`,
       en: `## Medical Impact of Violence
 
 Domestic violence causes obvious physical harm, but long-term psychological damage is more lasting: PTSD (33% of women experiencing violence), depression (×2.5), chronic anxiety, increased substance use, harm to exposed children.
@@ -2320,7 +2315,7 @@ Shelters for women and children nationwide — addresses confidential. Police (1
 
 Protection order: obtained within 24 hours from court. Removal order: removes the abuser from the home. Free legal support: Tebeka 072-2424622.
 
-📞 118 | *6724 | 072-2424622 | maatzimot.org.il`,
+📞 118 | 072-2424622 | maatzimot.org.il — a short code, *6724, was published here and has been withdrawn: it does not appear on no2violence.co.il (checked 13.12.2026).`,
       am: `## ቤተሰብ ጥቃት ጤናን ይጎዳ
 
 33% PTSD | ×2.5 ዲፕሬሽን

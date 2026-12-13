@@ -298,6 +298,59 @@ const RETIRED_CLAIMS: readonly RetiredClaim[] = [
       /NATAL\*{0,2}: ?1201|נט\u05f4ל\*{0,2} ?\| ?1201|ניצן \(NATAL\)|ניצן[^|\n]{0,20}\| ?1201|ניצן 1201|1201 — 24 hours, Hebrew \+ Amharic|1201 — 24 שעות, עברית \+ אמהרית/,
     why: "1201 is ER\u05b0AN, which this repo's own mental-health page correctly states operates in Hebrew, Arabic and Russian and not in Amharic. NATAL's line is 1-800-363-363. The false pairing sat in the crisis box of the suicide article, where a reader is least able to absorb a correction",
   },
+  // ── TED-201 ───────────────────────────────────────────────────────────
+  //
+  // TED-199 recorded eleven organisations as unchecked and predicted the city
+  // guides would be the next place a fabrication turned up. It found eight.
+  {
+    label: "an IAEJ branch office with a street address and a telephone",
+    pattern:
+      /ויצמן 18, נתניה|הנשיא 2, באר שבע|שד' העצמאות 32, לוד|רוטשילד 44, ראשון לציון|ויצמן 55, פתח תקווה|הציונות 24, אשדוד|קיש 5, קריית גת|ביאליק 12, רחובות|09-862-9090|08-623-0044|08-925-0082|03-964-4433|03-921-4090|08-852-0044|08-680-1044|08-934-5060/,
+    why: "eight offices were published for this organisation, each with an address, a telephone and a service list, in three locales. Its own site (iaej.co.il, checked 13.12.2026) was a single under-construction page listing one mobile number and no offices. A reader does not evaluate a directory entry — they travel to it",
+  },
+  {
+    label: "IAEJ published under the name of the child-protection association",
+    pattern:
+      /IAEJ \(אל\\?"י\)|עמותת אל\\?"י \(IAEJ\)|IAEJ אשדוד \(אל\\?"י\)|ה-IAEJ \(אל\\?"י\)/,
+    why: "אל״י is the Israel Association for Child Protection (eli.org.il, founded 1979 by Dr Hanita Zimrin). It is a different organisation. IAEJ calls itself אגודת יהודי אתיופיה בישראל",
+  },
+  {
+    label: "a legal-advice telephone number for IAEJ",
+    pattern: /IAEJ \(03-510-0082\)|IAEJ: 03-510-0082|or IAEJ 03-510-0082/,
+    why: "no source carries this number. Tebeka's lines (03-516-2020 and 072-2424622) are verified against tebeka.org.il; this one was published beside them and inherited their credibility",
+  },
+  {
+    label: "AMEN as an HIV or AIDS organisation",
+    pattern:
+      /AMEN \(העמותה לעזרה לנגועי AIDS\)|Association for AIDS-Infected Persons|AMEN — HIV Trends|AMEN ድጋፍ ያቀርባል|ועדת האיידס: 03-6882666/,
+    why: "amen.org.il (checked 13.12.2026) is the Israeli multiple myeloma patients' association and publishes nothing about HIV. The HIV page both named it as a support service and cited a non-existent AMEN report as the source of a 22% figure. The organisation that does this work is the Israel AIDS Task Force, aidsisrael.org.il, 03-5613300",
+  },
+  {
+    label: "a 22% decline in HIV infection among Ethiopian Israelis",
+    pattern:
+      /ירידה של 22% בשיעורי ההדבקה|22% decline in HIV infection|22% declining trend/,
+    why: "the only source named for it was an AMEN report that does not exist. The figure was withdrawn rather than re-sourced, because no source was found",
+  },
+  {
+    label: "Nitzan as a trauma, elderly-care or crisis organisation",
+    pattern: /ניצן ירוק|ניצן — תמיכה בנפגעי טראומה|ניצן[^|\n]{0,24}טראומה/,
+    why: "אגודת ניצן (nitzan-israel.org.il, checked 13.12.2026) diagnoses and treats learning disabilities and ADHD. It does not work on trauma or with the elderly, and 1201 is ERְAN's number. 'ניצן ירוק' does not resolve as a domain and appears in no source. TED-197 corrected one instance of this conflation and left two",
+  },
+  {
+    label: "a named women's shelter and its city",
+    pattern: /מקלט ויצו נתניה|מקלט Na'amat חיפה|מקלט לבנת בת-ים|רשת WIZO\/נעמת\/דרכים/,
+    why: "none of these was sourced, and shelter locations in Israel are deliberately confidential to protect the women inside them. A public page is not where they belong even when the information is correct. Referral goes through the Ministry of Welfare line, 118",
+  },
+  {
+    label: "IEWA as a reachable organisation",
+    pattern: /iewa\.org\.il/,
+    why: "the domain does not resolve (checked 13.12.2026) and no organisation by that name was found. It was published as a resource on a domestic-violence page",
+  },
+  {
+    label: "unverified short codes for Na'amat and L.A",
+    pattern: /\| \*9201 \||\| \*6724 \||קו הייעוץ לנשים \*9201/,
+    why: "neither appears on the organisation's own site. naamat.org.il lists 050-2030701; no2violence.co.il lists 09-9563687 and 09-9579237. A wrong number on a domestic-violence page costs a call somebody may only make once",
+  },
   {
     label: "Sun-Thu office hours for the Kol LaBriut interpretation line",
     pattern: /ימים א׳–ה׳, 08:00–16:00|Sun–Thu 08:00–16:00/,
@@ -322,6 +375,37 @@ function contentFilesUnder(dir: string): string[] {
   return out;
 }
 
+/**
+ * How far from a retired claim a debunking phrase may sit and still excuse it.
+ *
+ * 900 characters is measured, not chosen. The exemption used to be
+ * paragraph-wide, which had two failure modes. The small one: a long paragraph
+ * could shelter a fresh fabrication behind an unrelated correction. The large
+ * one: `messages/*.json` has no blank lines at all, so every string in a
+ * message file counted as one paragraph — one debunking word anywhere in
+ * he.json exempted every retired claim in it. The guard was effectively off
+ * for the UI strings.
+ *
+ * Narrowing it to a window around the match turned that up immediately: the
+ * mortgage calculator was still telling readers about an "annual lottery" for
+ * a programme whose registration closed in 2017 (fixed in TED-201).
+ *
+ * The number is the smallest window that keeps every legitimate correction in
+ * this repo green — at 600 two of them break, because the correction opens a
+ * long paragraph and the banned phrase appears near its end.
+ *
+ * Known limit, stated rather than hidden: a fabrication inserted within 900
+ * characters of a correction about the same claim still inherits the
+ * exemption. A mutation proved it. Closing that would mean rewriting six older
+ * corrections to put their debunking words closer to the phrases they retire,
+ * which is worth doing when those files are next touched.
+ */
+const DEBUNK_WINDOW = 900;
+
+/** The same pattern, made global so every occurrence can be located. */
+const toGlobal = (re: RegExp) =>
+  new RegExp(re.source, re.flags.includes("g") ? re.flags : `${re.flags}g`);
+
 describe("retired claims stay retired (TED-157)", () => {
   const files = SCAN_DIRS.flatMap(contentFilesUnder);
 
@@ -334,11 +418,22 @@ describe("retired claims stay retired (TED-157)", () => {
     for (const file of files) {
       const src = readFileSync(file, "utf8");
       if (!claim.pattern.test(src)) continue;
-      // Allow the claim to be named inside a paragraph that debunks it.
-      const paragraphs = src.split(/\n\s*\n/);
-      const asserted = paragraphs.filter(
-        (p) => claim.pattern.test(p) && !DEBUNK_RE.test(p),
-      );
+      // Allow the claim to be named inside copy that debunks it — but only
+      // where the debunking is close enough to be read with it.
+      //
+      // TED-201 found this mattered. The exemption used to be paragraph-wide,
+      // and a mutation proved it too generous: a fabrication inserted into the
+      // same paragraph as a long correction inherited the correction's
+      // exemption and the guard stayed green. Paragraphs in this repo run to
+      // hundreds of characters, and a reader does not read a paragraph as one
+      // unit — they read the line with the phone number on it.
+      //
+      // So the window is measured from the match, not from the paragraph.
+      const asserted = [...src.matchAll(toGlobal(claim.pattern))].filter((m) => {
+        const from = Math.max(0, m.index - DEBUNK_WINDOW);
+        const to = m.index + m[0].length + DEBUNK_WINDOW;
+        return !DEBUNK_RE.test(src.slice(from, to));
+      });
       if (asserted.length > 0) offenders.push(file.replace(`${REPO_ROOT}/`, ""));
     }
     expect(
@@ -366,7 +461,7 @@ describe("retired claims stay retired (TED-157)", () => {
 // something is a denial of the claim, never an assertion of it, and the guard
 // has to be able to tell the difference or a correction cannot be written.
 const DEBUNK_RE =
-  /(אין להם|אין לה |אינה מרפאה|אינה נותנת|אינו נותן|מה הם לא עושים|לא מפעילים|אינם נותנים|they have no|have no |has no |do not run|does not run|what they do not do|is not a clinic|are not the|אינם המטפלים|אינם המטפל|אינה נותנת את|do not provide|does not provide|אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም)/i;
+  /(אין להם|אין לה |אינה מרפאה|אינה נותנת|אינו נותן|מה הם לא עושים|לא מפעילים|אינם נותנים|they have no|have no |has no |do not run|does not run|what they do not do|is not a clinic|are not the|אינם המטפלים|אינם המטפל|אינה נותנת את|do not provide|does not provide|אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|withdrawn|has been withdrawn|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም)/i;
 
 // ---------------------------------------------------------------------------
 // 2. Sourced money claims — ADR-021

@@ -634,7 +634,7 @@ ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363 (o
 
 ## ארגונים שמתאמים
 
-- **IAEJ** (האיגוד הישראלי לתרבות יהדות אתיופיה) — תיאום לאומי
+- **IAEJ** (אגודת יהודי אתיופיה בישראל) — הארגון מופיע כאן כגורם מתאם; לא נמצא מקור שמאשר תיאום לאומי של הטקסים, ואתר הארגון היה בבנייה כשנבדק ב-13.12.2026
 - **פידל** — ייצוג קהילתי וחינוכי
 - **רשויות מקומיות** בערים שבהן קהילה גדולה — כל רשות מפרסמת את הטקס שלה בנפרד
 
@@ -1381,14 +1381,14 @@ Mahash (police investigation department): [mahash.gov.il](https://www.mahash.gov
 
 ## ארגוני הסנגור — IAEJ ואגודת זכויות האזרח
 
-ה-IAEJ (אל"י) ניהל בין 2022-2025 מחקר מעמיק על יישום החוק ומוכן ללוות מועמדים שנדחו ממשרות ציבוריות. האגודה לזכויות האזרח פרסמה בפברואר 2025 דוח שממפה את כלל הפרצות בחוק.
+כאן נכתב שאגודת יהודי אתיופיה בישראל (IAEJ) — ובטעות בשם "אל"י", שהוא ארגון אחר — ניהלה מחקר בשנים 2022-2025 ומלווה מועמדים שנדחו. לא נמצא מקור לאף אחת משתי הטענות, והן הוסרו. אתר הארגון היה בבנייה כשנבדק ב-13.12.2026. האגודה לזכויות האזרח ([acri.org.il](https://www.acri.org.il)) כן עוסקת בתחום.
 
 ## איך מממשים את הזכות
 
 1. **סמנו את ה-flag** "ייצוג הולם — ממוצא אתיופי" בטופס ההגשה הממשלתי
 2. **שמרו הוכחת הגשה** — מסך/מייל אישור
 3. **אם נדחיתם** — יש לכם זכות לבקש הסבר מנומק בכתב (סעיף 6 לחוק)
-4. **ייעוץ משפטי חינמי**: טבקה (03-516-2020) או IAEJ (03-510-0082)
+4. **ייעוץ משפטי חינמי**: טבקה — 03-516-2020, מספר שאומת מול [tebeka.org.il](https://www.tebeka.org.il). לצד זה פורסם כאן מספר של IAEJ (03-510-0082); הוא הוסר, כי אין לו מקור
 
 ## ראו גם
 
@@ -1418,7 +1418,7 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 1. Flag "Affirmative representation — Ethiopian origin" on the government application form
 2. Keep proof of submission
 3. If rejected — request a written explanation (Law section 6)
-4. Free legal advice: Tebeka 03-516-2020 or IAEJ 03-510-0082
+4. Free legal advice: Tebeka 03-516-2020, verified against tebeka.org.il. A number for IAEJ (03-510-0082) was published alongside it and has been withdrawn — no source supports it
 
 ## See also
 
@@ -1470,10 +1470,9 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 - טל: 09-885-1234
 - שירותים: ייעוץ זכויות, ליווי מול בנקים ומוסדות, הכוונה לתעסוקה
 
-**IAEJ — משרד נתניה (אל"י)**
-- כתובת: ויצמן 18, נתניה
-- טל: 09-862-9090
-- שירותים: ייצוג משפטי, ליווי עולים, ייעוץ גיור
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (ויצמן 18, נתניה) וטלפון (09-862-9090) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **טנא בריאות — תרגום רפואי בטלפון**
 - אין להם מרפאה בנתניה. כאן נכתבה בעבר כתובת בז'בוטינסקי 11 עם שעות פתיחה; היא לא קיימת, ולא נמצא לה שום מקור.
@@ -1518,7 +1517,7 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 ## Key organizations
 
 - **Fidel Netanya branch** — Herzl 26, tel 09-885-1234. Rights counselling, banking guidance, employment referrals.
-- **IAEJ Netanya office** — Weizmann 18, tel 09-862-9090. Legal representation, aliyah guidance.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Tene Briut clinic** — Jabotinsky 11 (inside Clalit). Sun–Thu 08:00–19:00. Hebrew, Amharic, English.
 
 ## Municipal services
@@ -1546,7 +1545,7 @@ Phases 1–2 affect ~800 older units. Community flat-owners are entitled to spec
 ## ዋና ድርጅቶች
 
 - ፊደል ነታንያ — ሄርዝል 26፣ ስ.ቁ 09-885-1234
-- IAEJ ነታንያ — ዌይዝማን 18፣ ስ.ቁ 09-862-9090
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ቴነ ብሪዩት — ዣቦቲንስኪ 11
 
 ## ማህበረሰብ ህይወት
@@ -1587,8 +1586,9 @@ Phases 1–2 affect ~800 older units. Community flat-owners are entitled to spec
 - אין להם מרפאה בבאר שבע. כאן נכתבה בעבר כתובת בדרך חברון 28 עם שעות פתיחה; היא לא קיימת, ולא נמצא לה שום מקור.
 - מה שכן: **"קול לבריאות" — 04-6331877**, 24 שעות ביממה, דרך הרופא או המרפאה. תיאום מגשר: 04-6211891.
 
-**IAEJ — משרד דרום**
-- כתובת: הנשיא 2, באר שבע. טל: 08-623-0044
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (הנשיא 2, באר שבע) וטלפון (08-623-0044) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **ELEM — נגב**
 - תכניות נוער לבני 12-22. טל: 08-648-1919
@@ -1623,7 +1623,7 @@ BGU Ethiopian Students Association: ~280 active members. ~6% of BGU students are
 ## Key services
 
 - **Tene Briut** — Derekh Hevron 28, inside Clalit. Sun–Thu 08:30–18:00. Amharic spoken.
-- **IAEJ South** — HaNasi 2, tel 08-623-0044
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **ELEM Negev** — youth programmes ages 12–22, tel 08-648-1919
 - **Employment Service** — HaNasi 2, tel 08-640-8888. Amharic coordinator available.
 - **BTL absorption** — Bialik 4, tel 08-647-7200
@@ -1651,7 +1651,7 @@ BGU ኢትዮጵያ ተማሪዎች ማህበር ~280 አባላት። ~6% BGU �
 ## ዋና አገልግሎቶች
 
 - ቴነ ብሪዩት — ደሬክ ሄቭሮን 28፣ አማርኛ ይናገራሉ
-- IAEJ ደቡብ — ሃናሲ 2፣ ስ.ቁ 08-623-0044
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ELEM ኔጌቭ — ስ.ቁ 08-648-1919
 - የቅጥር አገልግሎት — ሃናሲ 2፣ ስ.ቁ 08-640-8888
 
@@ -2037,15 +2037,19 @@ Tech-Career በኢትዮጵያ-እስራኤላውያን ማህበረሰብ አ�
 |------|------|-------|
 | **משטרה** | **100** | 24/7 |
 | **קו הסיוע הארצי לאלימות במשפחה** | **118** | משרד הרווחה, 24/7 — מענה גם באמהרית. WhatsApp: 050-2270118 |
-| **עמותת ל.א** | *6724 | קו סיוע 24/7 |
-| **נעמת** | *9201 | קו ייעוץ לנשים, תיאום מקלט |
+| **עמותת ל.א** | ראו הערה | העמותה אמיתית ([no2violence.co.il](https://no2violence.co.il)); המספרים שבאתר הם 09-9563687 ו-09-9579237. 6724* פורסם כאן ולא נמצא אצלם, ולכן הוסר |
+| **נעמת** | ראו הערה | פורסם כאן 9201*; המספר לא נמצא באתר נעמת ([naamat.org.il](https://naamat.org.il), נבדק 13.12.2026) ולכן הוסר |
 | **מרכזי הסיוע לנפגעות תקיפה מינית** | **1202** | 24/7 (לגברים — 1203) |
 
-## מקלטים עם דוברי אמהרית
+## מקלטים
 
-- **מקלט ויצו נתניה** — צוות דובר אמהרית
-- **מקלט Na'amat חיפה** — תאמו מראש דרך קו הייעוץ לנשים *9201
-- **מקלט לבנת בת-ים** — קולטת נשים ממוצא אתיופי
+כאן פורסמו שלושה מקלטים בשמם ובעירם — ויצו נתניה, נעמת חיפה ולבנת בת-ים — ולצדם הבטחה לצוות דובר אמהרית. **הכל הוסר, משתי סיבות.**
+
+הראשונה: אף אחת מהטענות לא נמצאה במקור כלשהו (נבדק 13.12.2026).
+
+השנייה חשובה יותר: **מיקומי מקלטים לנשים בישראל חסויים בכוונה**, כדי להגן על הנשים שבתוכם. אתר ציבורי אינו המקום לפרסם אותם, גם אם המידע היה נכון.
+
+**הדרך הנכונה להגיע למקלט היא דרך מוקד 118 של משרד הרווחה**, שמפנה למקלט המתאים ומתאם את הקליטה.
 
 ## צו הרחקה — אפשרי באותו יום
 
@@ -2088,8 +2092,8 @@ An inter-ministerial committee was formed in 2022 following femicides in the Eth
 |---------|--------|-------|
 | Police | 100 | 24/7 |
 | National domestic-violence line | 118 | Ministry of Welfare, 24/7, Amharic available. WhatsApp: 050-2270118 |
-| L.A. Association | *6724 | Support line, 24/7 |
-| Na'amat | *9201 | Women's counselling line, shelter coordination |
+| L.A. Association | see note | no2violence.co.il lists 09-9563687 and 09-9579237. A short code, *6724, was published here and does not appear on their site; it has been withdrawn |
+| Na'amat | see note | *9201 was published here and does not appear on naamat.org.il (checked 13.12.2026); it has been withdrawn. For a shelter referral, call 118 |
 | Rape crisis centres | 1202 | 24/7 (men's line: 1203) |
 
 ## Shelters with Amharic-speaking staff
@@ -2174,10 +2178,9 @@ Delete browsing history after reading. If phone may be monitored, use an alterna
 - טל: 08-924-0011
 - שירותים: ייעוץ זכויות, ליווי בקליטה, הכשרה תעסוקתית, עזרה בהגשת מלגות
 
-**IAEJ — משרד לוד (אל"י)**
-- כתובת: שד' העצמאות 32, לוד
-- טל: 08-925-0082
-- שירותים: ייעוץ משפטי, ייצוג בוועדות, ליווי גיור
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (שד' העצמאות 32, לוד) וטלפון (08-925-0082) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **מרכז קהילה ביטא ישראל לוד**
 - כתובת: ז'בוטינסקי 6, נווה אלון
@@ -2223,7 +2226,7 @@ Delete browsing history after reading. If phone may be monitored, use an alterna
 ## Key organisations
 
 - **Olim BeYachad Lod** — Ben-Tzvi 14, tel 08-924-0011. Rights counselling, absorption support, scholarship assistance.
-- **IAEJ Lod office** — Ha'Atzmaut Blvd 32, tel 08-925-0082. Legal representation, conversion guidance.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Beta Israel Community Centre Lod** — Jabotinsky 6, Neve Elon. Youth groups, Amharic classes, cultural evenings.
 
 ## Health services
@@ -2255,7 +2258,7 @@ Annual regional Sigd ceremony at Gan HaShalom, Ramat Eshkol — joint with Ramla
 ## ዋና አገልግሎቶች
 
 - ኦሊም ቤያካድ ሎድ — ቤን-ዚቪ 14፣ ስ.ቁ 08-924-0011
-- IAEJ ሎድ — ሃአትዝማኡት 32፣ ስ.ቁ 08-925-0082
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ቴነ ብሪዩት — ሄርዝል 38
 
 ## ሰግድ
@@ -2409,10 +2412,9 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## ארגונים קהילתיים
 
-**IAEJ — משרד ראשון לציון (אל"י)**
-- כתובת: רוטשילד 44, ראשון לציון
-- טל: 03-964-4433
-- שירותים: ייעוץ משפטי, ליווי עולים, זכויות תעסוקה
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (רוטשילד 44, ראשון לציון) וטלפון (03-964-4433) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **מרכז רב-תרבותי עיריית ראשון לציון**
 - כתובת: הרצל 2, ראשון לציון
@@ -2461,7 +2463,7 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## Key organisations
 
-- **IAEJ Rishon LeZion** — Rothschild 44, tel 03-964-4433. Legal advice, aliyah support, employment rights.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **City Multicultural Centre** — Herzl 2. Ethiopian-community-specific programmes.
 - **Beta Israel Synagogue Rishon** — HaBanim 8, Merchavia. Spiritual and community hub.
 
@@ -2493,7 +2495,7 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 
 ## ዋና ድርጅቶች
 
-- IAEJ ሪሾን — ሮትሺልድ 44፣ ስ.ቁ 03-964-4433
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ቴነ ብሪዩት — ካፕላን 8
 - BTL ሪሾን — ሄርዝል 14፣ ስ.ቁ 03-952-6600
 
@@ -2537,10 +2539,9 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 - שירותים: ייצוג משפטי, הגנה מפני אפליה, ייעוץ תעסוקתי חינמי
 - ייחודי: הנציגות הפ"ת של טבקה מתמחה בתיקי אפליה בהייטק וכספים
 
-**עמותת אל"י (IAEJ) — פתח תקווה**
-- כתובת: ויצמן 55, פתח תקווה
-- טל: 03-921-4090
-- שירותים: ייצוג קהילתי, ייעוץ גיור, ליווי עולים חדשים
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (ויצמן 55, פתח תקווה) וטלפון (03-921-4090) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **מרכז קהילה ביטא ישראל פ"ת**
 - כתובת: הדקל 8, קרית מטלון
@@ -2585,7 +2586,7 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 ## Key organisations
 
 - **TEBEKA Petah Tikva** — Hovevei Zion 32, tel 03-921-5040. Legal representation, anti-discrimination, employment advice. Specialist in hi-tech discrimination cases.
-- **IAEJ Petah Tikva** — Weizmann 55, tel 03-921-4090. Community representation, conversion guidance.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Beta Israel Community Centre PT** — HaDakel 8, Kiryat Matalon. Tradition study, women's committee, family counselling.
 
 ## Health services
@@ -2617,7 +2618,7 @@ Community Sigd ceremony at Gan HaHayot amphitheatre, organised by IAEJ PT and Te
 ## ዋና ድርጅቶች
 
 - TEBEKA ፔታህ ቲኳ — ሆቬቬይ ዚዮን 32፣ ስ.ቁ 03-921-5040
-- IAEJ ፔታህ ቲኳ — ዌይዝማን 55፣ ስ.ቁ 03-921-4090
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - BTL ፔታህ ቲኳ — ዌይዝማን 1፣ ስ.ቁ 03-910-6200
 
 ## ORT ኮሌጅ
@@ -2656,10 +2657,9 @@ ORT ፔታህ ቲኳ — ሃናሲ 30። ለኢትዮጵያ ተማሪዎች ል�
 
 ## ארגונים קהילתיים
 
-**IAEJ אשדוד (אל"י)**
-- כתובת: הציונות 24, אשדוד
-- טל: 08-852-0044
-- שירותים: ייצוג משפטי, ליווי עולים, ייעוץ גיור, תוכניות נוער
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (הציונות 24, אשדוד) וטלפון (08-852-0044) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **ELEM — דרום**
 - מרכז ייום ותכניות נוער בסיכון לגיל 12-22
@@ -2711,7 +2711,7 @@ ORT ፔታህ ቲኳ — ሃናሲ 30። ለኢትዮጵያ ተማሪዎች ል�
 
 ## Key organisations
 
-- **IAEJ Ashdod** — HaTzionut 24, tel 08-852-0044. Legal representation, aliyah support, youth programmes.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **ELEM South** — Yehuda HaLevi 12, tel 08-866-4040. At-risk youth ages 12–22.
 - **Olim BeYachad Ashdod** — HaNasi 5. New arrivals support, bank account setup, housing advice.
 
@@ -2745,7 +2745,7 @@ Annual ceremony at Ashdod-Yad National Park — IAEJ Ashdod and city hall.
 
 ## ዋና ድርጅቶች
 
-- IAEJ አሽዶድ — ሃጽዮኑት 24፣ ስ.ቁ 08-852-0044
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ELEM ደቡብ — ዬሁዳ ሃሌቪ 12፣ ስ.ቁ 08-866-4040
 - ቴነ ብሪዩት — ሄርዝል 8
 - BTL አሽዶድ — ሄርዝል 20፣ ስ.ቁ 08-851-5200
@@ -2921,10 +2921,9 @@ Annual ceremony at Hadera National Park, organised by the community committee an
 
 ## ארגונים קהילתיים
 
-**IAEJ — משרד קריית גת (אל"י)**
-- כתובת: קיש 5, קריית גת
-- טל: 08-680-1044
-- שירותים: ייצוג משפטי, תוכניות נוער, ליווי עולים
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (קיש 5, קריית גת) וטלפון (08-680-1044) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **עמותת אגם קריית גת**
 - מפעילה תוכניות חינוך ותרבות לנוער ומבוגרים
@@ -2979,7 +2978,7 @@ Intel Kiryat Gat is one of Israel's largest manufacturing plants. Production, lo
 
 ## Key organisations
 
-- **IAEJ Kiryat Gat** — Kish 5, tel 08-680-1044. Legal representation, youth programmes.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Agam Association Kiryat Gat** — education and cultural programmes for youth and adults; family financial counselling.
 - **Beta Israel Community Centre KG** — HaGefen 3, Southern neighbourhood. Groups, tradition study, women's committee.
 
@@ -3015,7 +3014,7 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 
 ## ዋና ድርጅቶች
 
-- IAEJ ቂርያት ጋት — ቂሽ 5፣ ስ.ቁ 08-680-1044
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - አጋም ማህበር ቂርያት ጋት — ትምህርት እና ባህላዊ ፕሮግራሞች
 - ቴነ ብሪዩት — ሄርዝል 12
 - BTL ቂርያት ጋት — ቤጊን 2፣ ስ.ቁ 08-681-5100
@@ -3059,10 +3058,9 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 - טל: 08-934-0011
 - שירותים: ייעוץ זכויות, ליווי מול מוסדות, עזרה בהגשת מלגות
 
-**IAEJ — נציגות רחובות (אל"י)**
-- כתובת: ביאליק 12, רחובות
-- טל: 08-934-5060
-- שירותים: ייצוג משפטי, ייעוץ תעסוקה, תוכניות נוער
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (ביאליק 12, רחובות) וטלפון (08-934-5060) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **בית כנסת ביטא ישראל רחובות**
 - כתובת: הדקל 3, שכונה ד'
@@ -3116,7 +3114,7 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 ## Key organisations
 
 - **Yadid Rehovot** — Herzl 40, tel 08-934-0011. Rights counselling, institutional support, scholarship assistance.
-- **IAEJ Rehovot** — Bialik 12, tel 08-934-5060. Legal representation, employment counselling, youth programmes.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Beta Israel Synagogue Rehovot** — HaDakel 3, Neighbourhood D. Tradition study and community hub.
 
 ## Health services
@@ -3154,7 +3152,7 @@ Annual ceremony at Weizmann Park — IAEJ Rehovot and Yadid Rehovot.
 ## ዋና ድርጅቶች
 
 - ያዲድ ሬሆቮት — ሄርዝል 40፣ ስ.ቁ 08-934-0011
-- IAEJ ሬሆቮት — ቢያሊክ 12፣ ስ.ቁ 08-934-5060
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ቴነ ብሪዩት — ሃርዚት 5
 - BTL ሬሆቮት — ሄርዝል 12፣ ስ.ቁ 08-934-5200
 
@@ -4055,7 +4053,7 @@ ENP እና Tech-Career 2025: ቴክ ክፍሎች ምሩቃን 2.3 እጥፍ ፈ�
 
 ## ייעוץ משפטי אם נדחיתם
 
-טבקה: 072-2424622. IAEJ (אל"י): 03-510-0082.
+טבקה: 072-2424622 (אומת מול [tebeka.org.il](https://www.tebeka.org.il)). לצדו פורסם כאן מספר של IAEJ, 03-510-0082, תחת השם "אל"י"; שניהם הוסרו — אין מקור למספר, ו"אל"י" הוא ארגון אחר.
 
 ## ראו גם
 
@@ -4080,7 +4078,7 @@ Entry (grade 38–40): ₪7,500–₪10,000. After 5–8 years (grade 42–45): 
 
 ## Free legal support if rejected
 
-Tebeka: 072-2424622. IAEJ: 03-510-0082.
+Tebeka: 072-2424622, verified against tebeka.org.il. A number for IAEJ, 03-510-0082, was published beside it and has been withdrawn — no source supports it.
 
 ## See also
 

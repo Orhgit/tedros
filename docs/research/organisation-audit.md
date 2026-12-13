@@ -55,28 +55,58 @@ verified language service is the **Ministry of Health interpretation centre,
 
 ---
 
-## Not checked at all
+## The second sweep (TED-201, 13.12.2026)
 
-These are named in the repo and **nobody has compared what we say about them
-with what they say about themselves.** Listing them here is not a statement
-that they are wrong; it is a statement that we do not know.
+All eleven were checked. `curl` against each organisation's own site, user
+agent `tedros-site-checker`.
 
-- **ניצן (Nitzan)** — and note that TED-197 found ניצן and נט"ל conflated into
-  one organisation on a suicide page, so this one has already failed once.
-- **JDC / ג'וינט–אשלים**
-- **מעצימות (Maatzimot)**
-- **AMEN**
-- **האגודה למלחמה באיידס**
-- **IAEJ** — two city guides publish street addresses, phone numbers and
-  opening hours for its Netanya and Be'er Sheva offices. Those sit in exactly
-  the paragraphs where the Tene Briut clinics were invented, and were written
-  in the same pass.
-- **WIZO and נעמת** — a claim that their regional branches have Amharic-speaking
-  coordinators was removed in TED-199 as unverified, rather than checked.
-- **ISEF**, **עולים ביחד (Olim Beyahad)**, **פרח (PERACH)** — named as
-  scholarship and mentoring routes in the careers pages.
+### Checked, and the repo was wrong
+
+| Organisation      | What we published                                                                                                                                                                                                                    | Source                     | Result                                                                                                                                                                                                                              |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **IAEJ**          | Eight branch offices with street address, telephone and service list — Netanya, Be'er Sheva, Lod, Rishon LeZion, Petah Tikva, Ashdod, Kiryat Gat, Rehovot. Also a legal-advice line, 03-510-0082, and a 2022–2025 research programme | iaej.co.il                 | **Withdrawn.** Their site is a single under-construction page carrying one mobile number, 052-3252706. It publishes no offices, no programmes and no landline. Twenty-four directory entries removed across three locales           |
+| **IAEJ, again**   | Six of those offices were labelled **אל"י**                                                                                                                                                                                          | eli.org.il                 | **Withdrawn.** אל"י is the Israel Association for Child Protection, founded 1979. A third expansion, "האיגוד הישראלי לתרבות יהדות אתיופיה", also appeared. The organisation calls itself **אגודת יהודי אתיופיה בישראל**             |
+| **AMEN / אמ"ן**   | "העמותה לעזרה לנגועי AIDS", named on the HIV page as a support service, and cited as the source of a 22% decline in infections                                                                                                       | amen.org.il                | **Withdrawn.** AMEN is the Israeli **multiple myeloma** patients' association. The cited report does not exist. The real body is **הוועד למלחמה באיידס** — aidsisrael.org.il, 03-5613300                                            |
+| **ניצן**          | "ניצן — תמיכה בנפגעי טראומה: 1201" on the soldiers' PTSD page, and "עמותת ניצן ירוק" working with Ethiopian elderly in three cities                                                                                                  | nitzan-israel.org.il       | **Withdrawn.** אגודת ניצן diagnoses and treats learning disabilities and ADHD. 1201 is ER"AN. "ניצן ירוק" does not resolve as a domain and appears in no source. **TED-197 corrected one instance of this conflation and left two** |
+| **IEWA**          | Listed five times as a reachable organisation at iewa.org.il, including on a domestic-violence page                                                                                                                                  | —                          | **Withdrawn.** The domain does not resolve                                                                                                                                                                                          |
+| **WIZO / נעמת**   | Three named women's shelters with their cities, and a "WIZO/נעמת/דרכים network" with Amharic-speaking coordinators in Netanya and Rehovot                                                                                            | wizo.org.il, naamat.org.il | **Withdrawn.** None was sourced — and shelter locations in Israel are deliberately confidential. Referral goes through the Ministry of Welfare line, 118                                                                            |
+| **נעמת, numbers** | `*9201`                                                                                                                                                                                                                              | naamat.org.il              | **Withdrawn.** Their site lists 050-2030701                                                                                                                                                                                         |
+| **עמותת ל.א**     | `*6724`                                                                                                                                                                                                                              | no2violence.co.il          | **Withdrawn.** Their site lists 09-9563687 and 09-9579237                                                                                                                                                                           |
+| **ועדת האיידס**   | 03-6882666                                                                                                                                                                                                                           | aidsisrael.org.il          | **Corrected** to 03-5613300, and to the organisation's real name                                                                                                                                                                    |
+
+### Checked, and the repo was right
+
+| Organisation   | What we publish                                    | Source              | Result                                                                                                                                                     |
+| -------------- | -------------------------------------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ויצ"ו**      | 03-6923717                                         | wizo.org.il         | **Confirmed** — the number is on their own site                                                                                                            |
+| **ISEF**       | isef.org.il, no phone published                    | isef.org.il         | **Confirmed live.** Their own numbers are 03-562-4448 and 08-623-8350; we publish neither, which is the safe side                                          |
+| **עולים ביחד** | olim-beyahad.org.il, no address or phone published | olim-beyahad.org.il | **Confirmed live.** Their real details — המלאכה 6, לוד, 077-5060840 — are not published here, so nothing to correct                                        |
+| **פרח**        | perach.org.il, scholarship route                   | perach.org.il       | **Confirmed live**                                                                                                                                         |
+| **מעצימות**    | Founded 2017, activity in five cities              | maatzimot.org.il    | **Organisation confirmed** ("נשים אתיופיות מעצימות"). The founding year and the city list are **not** on their site — recorded as unverified, not as wrong |
+
+### Checked, inconclusive
+
+| Organisation                          | Why                                                                                                               |
+| ------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| **ג'וינט–אשלים**                      | jdc.org.il/ashalim is behind a Cloudflare challenge that refuses automated requests. Not checkable by this method |
+| **משרד הבריאות — the 12% HIV figure** | gov.il returns 403 to automated requests. The figure is now published as unverified rather than as fact           |
 
 ---
+
+## Still not checked
+
+Found during the TED-201 sweep and left for a later pass, named rather than
+left ambiguous:
+
+- **35% of Ethiopian-Israeli teenagers report moderate-severe anxiety (vs 22%)**
+  and **22% cannabis use among young men (vs 14%)** — both in
+  `health/conditions.server.ts`, both attributed to Ministry of Health and
+  JDC-Ashalim research that has not been opened.
+- **03-7381111**, published as both "אגף שיקום" and "ותיקי צה"ל" — two
+  different bodies, one number. mod.gov.il refused the check.
+- The event-organiser claims that survive in the city guides: "organised by
+  IAEJ Rishon and city hall", and the equivalents for Petah Tikva, Ashdod and
+  Rehovot.
 
 ## What this suggests about the next sweep
 
