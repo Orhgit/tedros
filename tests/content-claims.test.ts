@@ -55,6 +55,42 @@ interface RetiredClaim {
 }
 
 const RETIRED_CLAIMS: readonly RetiredClaim[] = [
+  // ── TED-199 ───────────────────────────────────────────────────────────
+  //
+  // TED-197 rewrote the Tene Briut pages that a phone-number ticket happened
+  // to touch. The rights seed was not among them, and the same fabrication
+  // template was still living there: a hotline, a family unit, a prevention
+  // programme with dietetic consultations and a walking group — all on one
+  // phone number that is not theirs.
+  {
+    label: "a Tene Briut clinic, branch list or walk-in address",
+    pattern:
+      /טנא בריאות — מרפא|מרפאת באר שבע|ז'בוטינסקי 11, נתניה|דרך חברון 28, באר שבע|6 סניפים|6 main branches|מטה טנא בריאות|Tene Briut's HQ/,
+    why: "they have one office, in Hadera, and no clinics anywhere. Two city guides published street addresses and opening hours for walk-in clinics in Netanya and Be'er Sheva, inside Clalit facilities, that do not exist",
+  },
+  {
+    label: "a Tene Briut training programme or job placement",
+    pattern:
+      /הכשרה פנים-ארגונית של טנא|in-house training.{0,30}Tene Briut|Tene Briut's in-house training|מתאם-בריאות תרבותי \(Tene Briut\)|Cultural Health Navigator \(Tene Briut\)|הצוות הגדול בארץ של Cultural Health Navigators|largest Cultural Health Navigator team/,
+    why: "they run no training programme, no placements and no navigator team. A success story told the reader to apply to them for a paid three-month course leading to a hospital role, which would send somebody to ask for a job that does not exist",
+  },
+  {
+    label: "a Tene Briut hotline or family unit on 03-7383937",
+    pattern: /03-7383937/,
+    why: "the number appears nowhere on tene-briut.org.il and nowhere in a search that names them; their published numbers are 04-6211891 (office and mediation) and 04-6331877 (Kol LaBriut, 24/7). It was published nine times across three locales, with invented opening hours of Sun-Thu 9:00-17:00",
+  },
+  {
+    label: "a Tene Briut family counselling unit",
+    pattern:
+      /מחלקת משפחה|Tene Briut family unit|የጤና ብርሃት የቤተሰብ ክፍል|ליווי משפחות[^|\n]{0,40}סוף החיים/,
+    why: "their eleven programmes contain no family counselling and no bereavement service. Family counselling is delivered by community centres and welfare offices; Tene Briut sends a mediator to interpret at one, which is not the same service",
+  },
+  {
+    label: "Tene Briut screening tests, dietetic consultations or a walking group",
+    pattern:
+      /בדיקות סקר[^|\n]{0,30}חינם|ייעוץ דיאטטי אישי|תכנית הליכה קהילתית|personal dietetic|community walking programme|ליווי דיאטטי|מדריכי ספורט/,
+    why: "their chronic-disease work is lectures, regional health days, cooking and nutrition workshops, teaching materials and research. They run no testing, no individual dietetics, no exercise programme and no patient follow-up",
+  },
   {
     label: "the 150% enhanced discharge grant for Ethiopian-Israeli soldiers",
     pattern: /מענק שחרור מוגדל|150% ממענק הבסיס|enhanced discharge grant/,
@@ -323,8 +359,14 @@ describe("retired claims stay retired (TED-157)", () => {
  * failed the build. The three retired-claim bans added in TED-168 each land on
  * copy that exists in all three locales, so the gap surfaced immediately.
  */
+// TED-199 widened this again. The corrections written for the Tene Briut
+// sweep are built out of plain negation — "they have no psychologist", "אין
+// להם בדיקות סקר", "מה הם לא עושים" — rather than the removal vocabulary the
+// earlier waves used. A paragraph that says an organisation does not provide
+// something is a denial of the claim, never an assertion of it, and the guard
+// has to be able to tell the difference or a correction cannot be written.
 const DEBUNK_RE =
-  /(אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም)/i;
+  /(אין להם|אין לה |אינה מרפאה|אינה נותנת|אינו נותן|מה הם לא עושים|לא מפעילים|אינם נותנים|they have no|have no |has no |do not run|does not run|what they do not do|is not a clinic|are not the|אינם המטפלים|אינם המטפל|אינה נותנת את|do not provide|does not provide|אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም)/i;
 
 // ---------------------------------------------------------------------------
 // 2. Sourced money claims — ADR-021

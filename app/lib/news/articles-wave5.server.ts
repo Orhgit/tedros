@@ -398,11 +398,11 @@ Estimates: **4,000-8,000 people** perished en route between 1977-1991 — mainly
 | שירות | גוף | טלפון |
 |-------|-----|-------|
 | גישור ותרגום בבריאות הנפש (לא טיפול) | טנא בריאות | 04-6211891 |
-| נט"ל — תמיכה בטראומה | נט"ל | 1-800-363-363 |
+| נט"ל — תמיכה בטראומה | נט"ל | 1-800-363-363 (או 3362*) |
 | ERAN — ער"ן | התנדבות | 1201 |
 | קבוצות תמיכה דור שני | מאצימות | maatzimot.org.il |
 
-📞 לעזרה מיידית: ער"ן 1201 | נט"ל 1-800-363-363`,
+📞 לעזרה מיידית: ער"ן 1201 | נט"ל 1-800-363-363 (או 3362*)`,
       en: `## What is Intergenerational Trauma?
 
 The phenomenon whereby children and grandchildren of trauma survivors show psychological symptoms — even without direct experience of the original trauma.
@@ -423,7 +423,7 @@ Dr. Esther Goata (Haifa University, 2022) found second-generation members show a
 
 ## Support Resources
 
-Tene Briut mental-health mediation and interpretation, not treatment: 04-6211891 | ERAN: 1201 | NATAL trauma support: 1-800-363-363
+Tene Briut mental-health mediation and interpretation, not treatment: 04-6211891 | ERAN: 1201 | NATAL trauma support: 1-800-363-363 (or *3362)
 
 📞 Immediate help: 1201`,
       am: `## ትውልዶች የሚተላለፍ ቁስል ምንድን ነው?
@@ -434,7 +434,7 @@ Tene Briut mental-health mediation and interpretation, not treatment: 04-6211891
 
 - ጥናት Brosse (2022): 31% ከፍ ያለ ጭንቀት
 - ቴኔ ብሩት (ትርጉም እና አስማሚነት፣ ሕክምና አይደለም): 04-6211891
-- ER"AN: 1201 | NATAL: 1-800-363-363`,
+- ER"AN: 1201 | NATAL: 1-800-363-363 (or *3362)`,
     },
   },
   {
@@ -1490,7 +1490,7 @@ A successful claim can yield **up to 120,000 ILS** without proving actual damage
 ## מה לעשות כשמישהו במשבר — עכשיו
 
 📞 **ער"ן**: 1201 — קו סיוע נפשי, 24 שעות ביממה. עברית, ערבית ורוסית — **לא אמהרית**
-📞 **נט"ל**: 1-800-363-363 — מותאם לטראומה
+📞 **נט"ל**: 1-800-363-363 (או 3362*) — מותאם לטראומה
 📞 **משטרה / מד"א**: 100 / 101
 
 אין בישראל קו חירום נפשי באמהרית. אם נוח לכם יותר בעברית עם מתורגמן, אפשר לבקש מהמטפל או מהמוסד להשתמש ב"קול לבריאות" (04-6331877, 24/7) — אבל בסכנה מיידית מתקשרים ל-101 או ל-1201 מיד, גם בלי מתורגמן.
@@ -1507,7 +1507,7 @@ A successful claim can yield **up to 120,000 ILS** without proving actual damage
 | שירות | טלפון | פרטים |
 |-------|-------|-------|
 | **ער"ן** | 1201 | 24/7. עברית, ערבית ורוסית — **לא אמהרית** |
-| **נט"ל** | 1-800-363-363 | מותאם לטראומה |
+| **נט"ל** | 1-800-363-363 (או 3362*) | מותאם לטראומה |
 | **מאצימות** | maatzimot.org.il | נשים בלבד |
 | **ENP — תמיכה נפשית** | 03-5368944 | צעירים |
 
@@ -1519,7 +1519,7 @@ A successful claim can yield **up to 120,000 ILS** without proving actual damage
 
 **אם אתם מדאיגים לגבי מישהו** — דברו איתו ישירות. שאלה ישירה על אובדנות לא "שותלת" מחשבה — היא פותחת דלת.
 
-📞 ער"ן: 1201 | מד"א: 101 | נט"ל: 1-800-363-363`,
+📞 ער"ן: 1201 | מד"א: 101 | נט"ל: 1-800-363-363 (או 3362*)`,
       en: `## The Data
 
 Ben-Gurion University (2022) research: suicide rates in the Ethiopian-Israeli community are **2.1× the national average**. Men aged 18-35 are the highest-risk group. Contributing factors: intergenerational trauma, discrimination, economic pressure, social isolation.
@@ -1527,7 +1527,7 @@ Ben-Gurion University (2022) research: suicide rates in the Ethiopian-Israeli co
 ## What To Do in a Crisis — Now
 
 📞 **ERAN**: 1201 — 24/7. Hebrew, Arabic and Russian — **not Amharic**
-📞 **NATAL**: 1-800-363-363 — trauma-adapted support
+📞 **NATAL**: 1-800-363-363 (or *3362) — trauma-adapted support
 📞 **Police / MDA**: 100 / 101
 
 ## Warning Signs
@@ -1536,13 +1536,13 @@ Talk of "not wanting to live" / sudden social withdrawal / giving away possessio
 
 ## Culturally Adapted Resources
 
-NATAL: 1-800-363-363 | Maatzimot (women): maatzimot.org.il | ENP youth support: 03-5368944
+NATAL: 1-800-363-363 (or *3362) | Maatzimot (women): maatzimot.org.il | ENP youth support: 03-5368944
 
 Israel has no Amharic-language mental-health crisis line, and we will not pretend otherwise. Tene Briut is not a crisis line and gives no psychological counselling: its medical interpretation service, "Kol LaBriut", runs 24 hours a day on 04-6331877 and can interpret in an appointment or an institution — but in immediate danger you call 101 or 1201, even if that means speaking Hebrew.
 
 Asking for help is an act of courage. Asking someone directly about suicidal thoughts doesn't plant the idea — it opens a door.
 
-📞 1201 | 101 | NATAL: 1-800-363-363`,
+📞 1201 | 101 | NATAL: 1-800-363-363 (or *3362)`,
       am: `## ቁጥሮቸ
 
 ራስን ማጥፋት ምጣኔ 2.1× ብሔራዊ ምጣኔ።

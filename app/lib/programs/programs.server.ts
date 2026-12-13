@@ -135,9 +135,12 @@ export const PROGRAMS: ProgramEntry[] = [
     orgSlug: "tene-briut",
     track: "health",
     title: {
-      he: "מתאמי-בריאות תרבותיים — טנא בריאות",
-      en: "Cultural Health Navigators — Tene Briut",
-      am: "የቴኔ ብሩት የሕክምና አስማሚነት አገልግሎት",
+      // Not "navigators": the service is mediation and interpreting inside
+      // an institution, by prior arrangement. Nobody is assigned to
+      // accompany a patient through the system (TED-199).
+      he: "שירות גישור רפואי — טנא בריאות",
+      en: "Medical Mediation Service — Tene Briut",
+      am: "የሕክምና ሽምግልና አገልግሎት — ጤና ብርሃት",
     },
     shortDescription: {
       he: "גישור ותרגום במוסדות בריאות הנפש והגמילה — בתיאום מראש, באמהרית ובטיגרינית.",

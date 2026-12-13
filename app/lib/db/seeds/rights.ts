@@ -1778,12 +1778,22 @@ The new pilot (2026) shifts to **direct housing absorption** — a subsidized ap
     },
   },
 
-  // 12 — Tene Briut (mental health, anchor partner)
+  // 12 — Tene Briut. Rewritten in TED-199 against tene-briut.org.il.
+  //
+  // What stood here was the fabrication template TED-197 found elsewhere in
+  // the repo, surviving in the rights seed: "Amharic-speaking psychological
+  // counselling", crisis accompaniment, trauma response, family support
+  // through end-of-life and bereavement, regional branches, a WhatsApp
+  // mental-health coordinator, and a hotline on 03-7383937, Sun–Thu 9:00–
+  // 17:00. The number is not theirs — it appears nowhere on their site and
+  // nowhere in a search that names them — and it was published nine times
+  // across three locales. They run no counselling of any kind, so all of it
+  // was removed; no source supported any of it.
   {
     title: {
-      he: "סיוע נפשי דובר אמהרית — טנא בריאות",
-      en: "Amharic-Speaking Mental Health Support — Tene Briut",
-      am: "የአማርኛ ተናጋሪ የአእምሮ ጤና ድጋፍ — ጤና ብርሃት",
+      he: "תרגום וגישור רפואי באמהרית — טנא בריאות",
+      en: "Amharic Medical Interpretation and Mediation — Tene Briut",
+      am: "የአማርኛ የሕክምና ትርጉምና ሽምግልና — ጤና ብርሃት",
     },
     slug: {
       he: "tene-briut-mental-health",
@@ -1792,77 +1802,80 @@ The new pilot (2026) shifts to **direct housing absorption** — a subsidized ap
     },
     govUrl: "https://tene-briut.org.il",
     eligibilitySummary: {
-      he: "טנא בריאות — עמותה ארצית של אנשי מקצוע מהקהילה. שירות בריאות הנפש דובר אמהרית, מניעת מחלות כרוניות, ומגשרי תרבות. שותף-עוגן לפילר הבריאות.",
-      en: "Tene Briut — national NGO of community health professionals. Amharic-speaking mental health services, chronic-disease prevention, cultural mediators. Anchor partner for the Health pillar.",
-      am: "ጤና ብርሃት — የማህበረሰብ የጤና ባለሙያዎች ብሔራዊ ድርጅት። የአማርኛ የአእምሮ ጤና አገልግሎቶች፣ ሥር የሰደደ በሽታ መከላከል፣ የባህል አስታራቂዎች።",
+      he: "טנא בריאות היא עמותה לקידום בריאות יוצאי אתיופיה. היא אינה נותנת טיפול — היא נותנת תרגום רפואי בטלפון 24/7 וגישור תרבותי בתוך מוסדות רפואיים, וגם הרצאות, ימי בריאות וסדנאות.",
+      en: "Tene Briut promotes health among Israelis of Ethiopian origin. It does not provide treatment — it provides 24/7 telephone medical interpretation and cultural mediation inside medical institutions, plus lectures, health days and workshops.",
+      am: "ጤና ብርሃት የኢትዮጵያ ተወላጆችን ጤና ለማሻሻል የሚሠራ ድርጅት ነው። ሕክምና አይሰጥም — በስልክ የሕክምና ትርጉም እና በሕክምና ተቋማት ውስጥ የባህል ሽምግልና ይሰጣል።",
     },
     tags: ["mental_health", "anchor_partner", "health"],
     bodies: {
-      he: `## מה הם מציעים?
+      he: `## מה הם באמת עושים
 
-- **בריאות הנפש**: ייעוץ פסיכולוגי דובר-אמהרית, ליווי במצבי משבר, התמודדות עם טראומה (אקטואלי במיוחד אחרי ה-7.10).
-- **מניעת מחלות כרוניות**: סוכרת, יתר לחץ דם — תכנים בעברית/אמהרית, סדנאות קהילתיות.
-- **מגשרי תרבות**: בקופות חולים ובבתי חולים, מסייעים בתקשורת בין מטופלים לרופאים.
-- **ליווי משפחות**: עם מחלות כרוניות, סוף החיים, אבל.
+טנא בריאות **אינה מרפאה ואינה נותנת טיפול נפשי**. אין להם פסיכולוג, אין קו ייעוץ ואין מחלקת משפחה. מה שיש להם, ושימושי מאוד:
 
-## איך פונים?
+- **"קול לבריאות" — תרגום רפואי בטלפון**: 04-6331877, **24 שעות ביממה, כל השבוע**. המתורגמנים מוכשרים לתרגום רפואי. השירות פועל דרך המטפל או המוסד: "אנו נותנים שירות לכל מטפל המעוניין בכך".
+- **שירות גישור רפואי**: מגשרים דוברי **אמהרית וטיגרינית** שמגיעים **בתיאום מראש** לבתי חולים פסיכיאטריים (מרפאות ומחלקות אשפוז), למחלקות ומרפאות פסיכיאטריות בבתי חולים כלליים, לאשפוזיות גמילה ולמרכזים קהילתיים לייעוץ למשפחה. הם מתרגמים **עבור** הפסיכיאטר, הפסיכולוג או העובד הסוציאלי — הם אינם המטפלים.
+- **הרצאות בקהילה ולעובדי מערכת הבריאות**, ימי בריאות אזוריים, סדנאות בישול ותזונה, תוכנית רדיו ברדיו רק"ע, חומרי הדרכה ומחקר.
 
-1. **קו חם**: 03-7383937 (ראשון-חמישי 9:00-17:00, אמהרית/עברית)
-2. **אתר**: [tene-briut.org.il](https://tene-briut.org.il) — פרטי קשר לסניפים אזוריים
-3. **WhatsApp**: ישירות עם רכז.ת בריאות הנפש (מספר באתר)
-4. **דרך קופ"ח**: בקש "מתורגמן/מגשר תרבות לאמהרית" — טנא בריאות מספקים את השירות
+## איך פונים
 
-## למי מיועד?
+1. **תרגום בזמן טיפול**: בקשו מהמטפל או מהמוסד להתקשר ל**04-6331877**. זה לא קו למטופלים — הוא מופעל דרך איש המקצוע.
+2. **לתאם מגשר למוסד רפואי**: **04-6211891**.
+3. **המשרד**: קומבה 10/10, חדרה. טלפון 04-6211891, דוא"ל tenebriut@tene-briut.org.il. **אין סניפים אזוריים.**
+4. **לטיפול עצמו**: דרך קופת החולים. בקשו "מטפל דובר אמהרית", ואם אין — בקשו מתורגמן לפגישה.
 
-- כל בן/ת קהילה — הילדים, הורים, סבים. אין הגבלת גיל.
-- מצבי משבר אקוטיים מטופלים בעדיפות.
-- שירות חינמי או בעלות סמלית.
+## אם אתם צריכים עזרה נפשית עכשיו
 
-🚨 **במקרה משבר חריף**: ERAN 1201 (24/7), או חדר מיון בית חולים סמוך.
+- **ער"ן 1201** — 24 שעות ביממה. עברית, ערבית ורוסית — **לא אמהרית**.
+- **נט"ל 1-800-363-363 (או 3362*)** — מותאם לטראומה.
+- **מד"א 101** / **משטרה 100** — בסכנה מיידית, מתקשרים מיד, גם בלי מתורגמן.
+
+*(פירוט השירותים נבדק באתר טנא בריאות, tene-briut.org.il, בדצמבר 2026.)*
 `,
-      en: `## What they offer
+      en: `## What they actually do
 
-- **Mental health**: Amharic-speaking psychological counseling, crisis support, trauma response (especially relevant post-Oct 7).
-- **Chronic-disease prevention**: diabetes, hypertension — Hebrew/Amharic content, community workshops.
-- **Cultural mediators**: at HMOs and hospitals, help patients communicate with doctors.
-- **Family support**: chronic illness, end-of-life, bereavement.
+Tene Briut is **not a clinic and does not provide mental health treatment**. They have no psychologist, no advice line and no family unit. What they do have, and it is genuinely useful:
 
-## How to reach Tene Briut
+- **"Kol LaBriut" — telephone medical interpretation**: 04-6331877, **24 hours a day, all week**. Interpreters are trained for medical interpreting. The service is reached through the clinician or institution: "we provide the service to any clinician who wants it".
+- **Medical mediation service**: mediators speaking **Amharic and Tigrinya** who travel **by prior arrangement** to psychiatric hospitals (clinics and inpatient wards), psychiatric departments and clinics in general hospitals, detox inpatient units, and community family-counselling centres. They interpret **for** the psychiatrist, psychologist or social worker — they are not the clinician.
+- **Lectures** in the community and for health-system staff, regional health days, cooking and nutrition workshops, a radio programme on Radio REKA, teaching materials and research.
 
-1. **Hotline**: 03-7383937 (Sun-Thu 9:00-17:00, Amharic/Hebrew)
-2. **Web**: [tene-briut.org.il](https://tene-briut.org.il) — regional branch contact info
-3. **WhatsApp**: directly with mental-health coordinator (number on website)
-4. **Via HMO**: ask for "Amharic translator/cultural mediator" — Tene Briut staffs the service
+## How to reach them
 
-## Who is eligible?
+1. **Interpretation during care**: ask your clinician or the institution to call **04-6331877**. It is not a patient helpline — it is reached through the professional.
+2. **To arrange a mediator at a medical institution**: **04-6211891**.
+3. **The office**: Komba 10/10, Hadera. Phone 04-6211891, email tenebriut@tene-briut.org.il. **There are no regional branches.**
+4. **For treatment itself**: through your health fund. Ask for an Amharic-speaking therapist; if there is none, ask for an interpreter for the session.
 
-- Any community member — children, parents, grandparents. No age restriction.
-- Acute crises prioritized.
-- Free or symbolic cost.
+## If you need mental health help now
 
-🚨 **In acute crisis**: ERAN 1201 (24/7), or nearest hospital ER.
+- **ER"AN 1201** — 24 hours. Hebrew, Arabic and Russian — **not Amharic**.
+- **NATAL 1-800-363-363 (or *3362)** — trauma-informed.
+- **MDA 101** / **Police 100** — in immediate danger, call at once, interpreter or not.
+
+*(Services checked on the Tene Briut site, tene-briut.org.il, December 2026.)*
 `,
-      am: `## የሚያቀርቡት
+      am: `## በእርግጥ የሚያደርጉት
 
-- **የአእምሮ ጤና**: የአማርኛ ሳይኮሎጂካል ምክር፣ የችግር ጊዜ ድጋፍ፣ የጤና ቁስል ምላሽ (ከ10/7 በኋላ በተለይ ጠቃሚ)።
-- **ሥር የሰደደ በሽታ መከላከል**: ስኳር በሽታ፣ የደም ግፊት — የዕብራይስጥ/አማርኛ ይዘት፣ የማህበረሰብ ወርክሾፖች።
-- **የባህል አስታራቂዎች**: በሕክምና ድርጅቶች እና ሆስፒታሎች፣ ታካሚዎች ከሐኪሞች ጋር እንዲገናኙ ይረዳሉ።
-- **የቤተሰብ ድጋፍ**: ሥር የሰደደ ሕመም፣ የሕይወት መጨረሻ፣ ሐዘን።
+ጤና ብርሃት **ክሊኒክ አይደለም የአእምሮ ሕክምናም አይሰጥም**። ሳይኮሎጂስት፣ የምክር መስመር ወይም የቤተሰብ ክፍል የላቸውም። ያላቸው ግን በጣም ጠቃሚ ነው፦
 
-## ጤና ብርሃትን እንዴት መድረስ ይቻላል
+- **"ቆል ለብሪዩት" — በስልክ የሕክምና ትርጉም**: 04-6331877፣ **በቀን 24 ሰዓት፣ ሳምንቱን ሙሉ**። ተርጓሚዎቹ ለሕክምና ትርጉም የሰለጠኑ ናቸው። አገልግሎቱ በሐኪሙ ወይም በተቋሙ በኩል ይገኛል።
+- **የሕክምና ሽምግልና አገልግሎት**: **አማርኛና ትግርኛ** የሚናገሩ አስታራቂዎች፣ **በቅድሚያ በመቀናጀት** ወደ የአእምሮ ሕክምና ሆስፒታሎች፣ በአጠቃላይ ሆስፒታሎች ውስጥ ወዳሉ የአእምሮ ሕክምና ክፍሎች፣ ወደ ሱስ ማገገሚያ ክፍሎች እና ወደ ማህበረሰብ የቤተሰብ ምክር ማዕከላት ይመጣሉ። ለሳይካትሪስቱ፣ ለሳይኮሎጂስቱ ወይም ለማህበራዊ ሠራተኛው **ይተረጉማሉ** — እነሱ ሐኪሞቹ አይደሉም።
+- **ንግግሮች** በማህበረሰቡ ውስጥና ለጤና ሠራተኞች፣ አካባቢያዊ የጤና ቀናት፣ የምግብ ማብሰያና የአመጋገብ ወርክሾፖች፣ በሬዲዮ ሬካ ላይ የሬዲዮ ፕሮግራም፣ የማስተማሪያ ቁሳቁሶችና ምርምር።
 
-1. **የስልክ መስመር**: 03-7383937 (እሁድ-ሐሙስ 9:00-17:00፣ አማርኛ/ዕብራይስጥ)
-2. **ድረ-ገጽ**: [tene-briut.org.il](https://tene-briut.org.il)
-3. **WhatsApp**: በቀጥታ ከአእምሮ ጤና አስተባባሪ ጋር (ቁጥር በድረ-ገጹ)
-4. **በሕክምና ድርጅት በኩል**: "የአማርኛ ተርጓሚ/የባህል አስታራቂ" ይጠይቁ
+## እንዴት እንደሚገኙ
 
-## ለማን ይሆናል?
+1. **በሕክምና ጊዜ ትርጉም**: ሐኪምዎ ወይም ተቋሙ **04-6331877** እንዲደውል ይጠይቁ። ይህ ለታካሚዎች የቀጥታ መስመር አይደለም።
+2. **አስታራቂ ለማቀናጀት**: **04-6211891**።
+3. **ቢሮው**: ኮምባ 10/10፣ ሐደራ። ስልክ 04-6211891፣ ኢሜይል tenebriut@tene-briut.org.il። **አካባቢያዊ ቅርንጫፎች የሉም።**
+4. **ለሕክምናው ራሱ**: በጤና ፈንድዎ በኩል። አማርኛ የሚናገር ቴራፒስት ይጠይቁ፤ ከሌለ ለስብሰባው ተርጓሚ ይጠይቁ።
 
-- ማንኛውም የማህበረሰብ አባል — ልጆች፣ ወላጆች፣ አያቶች
-- ከባድ ችግሮች ቅድሚያ ያገኛሉ
-- ነፃ ወይም በምልክት ወጪ
+## አሁን የአእምሮ እርዳታ ከፈለጉ
 
-🚨 **በከባድ ችግር ጊዜ**: ERAN 1201 (24/7)፣ ወይም በቅርብ ሆስፒታል ER።
+- **ኤራን 1201** — በቀን 24 ሰዓት። ዕብራይስጥ፣ ዓረብኛና ሩስኛ — **አማርኛ አይደለም**።
+- **ናታል 1-800-363-363 (or *3362)**።
+- **ማገን ዳዊት 101** / **ፖሊስ 100** — በአስቸኳይ አደጋ ወዲያውኑ ይደውሉ።
+
+*(አገልግሎቶቹ በጤና ብርሃት ድረ-ገጽ ላይ በታህሳስ 2026 ተረጋግጠዋል።)*
 `,
     },
   },
@@ -2811,7 +2824,18 @@ Residents of Dora (=Ramat Yadin), Neot Shaked, and Kiryat Nordau in Netanya. Net
     },
   },
 
-  // 23 — Chronic disease prevention (Tene Briut)
+  // 23 — Chronic disease prevention. Rewritten in TED-199 against
+  // tene-briut.org.il.
+  //
+  // The entry promised a personal dietetic consultation, a community
+  // walking programme three times a week, free community screening tests,
+  // support groups for chronic patients, branches in Netanya, Rehovot,
+  // Rishon LeZion and Be'er Sheva, and a price list of ₪5–30 a workshop —
+  // on a phone number (03-7383937) that is not theirs. None of it appears
+  // on their site, no source supported it, and it was removed. What they
+  // run is lectures, regional health days, cooking and nutrition
+  // workshops, teaching materials, and research into diabetes prevalence
+  // and cardiovascular risk factors.
   {
     title: {
       he: "מניעת מחלות כרוניות — טנא בריאות",
@@ -2825,80 +2849,80 @@ Residents of Dora (=Ramat Yadin), Neot Shaked, and Kiryat Nordau in Netanya. Net
     },
     govUrl: "https://tene-briut.org.il",
     eligibilitySummary: {
-      he: "תכניות מניעה לסוכרת, יתר לחץ דם, ומחלות לב — מותאמות תרבותית לקהילה. סדנאות בעברית/אמהרית, ליווי דיאטטי, ומדריכי ספורט. דרך טנא בריאות.",
-      en: "Prevention programs for diabetes, hypertension, and heart disease — culturally adapted for the community. Hebrew/Amharic workshops, dietary guidance, exercise instructors. Via Tene Briut.",
-      am: "ለስኳር በሽታ፣ ለደም ግፊት እና ለልብ በሽታ የመከላከያ ፕሮግራሞች — ለማህበረሰቡ በተስማማ ሁኔታ።",
+      he: "טנא בריאות מפעילה הרצאות בקהילה, ימי בריאות אזוריים וסדנאות בישול ותזונה, ומפיקה חומרי הדרכה באמהרית. היא אינה נותנת טיפול, בדיקות או מעקב רפואי — אלה מגיעים מקופת החולים.",
+      en: "Tene Briut runs community lectures, regional health days and cooking-and-nutrition workshops, and produces teaching materials in Amharic. It does not provide treatment, testing or medical follow-up — those come from your health fund.",
+      am: "ጤና ብርሃት በማህበረሰቡ ውስጥ ንግግሮችን፣ አካባቢያዊ የጤና ቀናትንና የምግብ ማብሰያ ወርክሾፖችን ያካሂዳል። ሕክምና ወይም ምርመራ አይሰጥም።",
     },
     tags: ["chronic_disease", "health", "anchor_partner"],
     bodies: {
-      he: `## למי מיועד?
+      he: `## מה טנא בריאות באמת מפעילה
 
-- בני קהילה בני 40+ עם גורמי סיכון (משפחה, BMI, אורח חיים)
-- חולים סוכרת או יתר לחץ דם — ליווי קבוע
-- בני נוער במשפחות עם היסטוריה מחלתית
+- **הרצאות בקהילה** ולעובדי מערכת הבריאות, באמהרית ובעברית.
+- **ימי בריאות אזוריים**.
+- **סדנאות בישול ותזונה** — עם מאכלי הקהילה, לא במקומם.
+- **חומרי הדרכה**: מצגות, חומר מודפס וּוידאו באמהרית.
+- **מחקר ואיסוף מידע** — בין השאר על שכיחות סוכרת ועל גורמי סיכון קרדיו-וסקולריים בקהילה.
+- **תוכנית רדיו** ברדיו רק"ע, בימי ראשון ב-14:30.
 
-## מה כולל?
+**מה הם לא עושים:** אין להם בדיקות סקר, אין ייעוץ דיאטטי אישי, אין תוכנית הליכה, אין קבוצות תמיכה ואין מעקב אחרי חולים. הם גם לא מפעילים סניפים — יש משרד אחד, בחדרה.
 
-- **סדנאות תזונה**: דובר אמהרית, דגש על מאכלי קהילה (אינג'רה, ברברה, מתבחה)
-- **תכנית הליכה קהילתית**: 3 פעמים שבוע, חינם
-- **בדיקות סקר**: שטח קהילתי, חינם
-- **ייעוץ דיאטטי אישי**: לחולים מאובחנים
-- **קבוצות תמיכה**: לחולים במחלות כרוניות
+## איפה כן מקבלים טיפול ומעקב
 
-## איך מצטרפים?
+1. **קופת החולים** — בדיקות סוכר, לחץ דם וכולסטרול, מרפאת סוכרת, דיאטנית ומעקב. זו הכתובת לטיפול.
+2. **אם השפה מקשה**: בקשו מהרופא או מהמרפאה להתקשר ל**"קול לבריאות" — 04-6331877**, תרגום רפואי בטלפון, 24 שעות ביממה. השירות מופעל דרך איש המקצוע, לא על ידי המטופל.
+3. **מרכז התרגום של משרד הבריאות**: **5144*** — אמהרית, טיגרינית, ערבית, רוסית וצרפתית.
 
-1. **טלפון**: 03-7383937 (אמהרית/עברית)
-2. **דרך קופ"ח**: בקש "תכנית מניעה דובר אמהרית" — Tene Briut מספקת
-3. **דרך מרפאה ביישוב**: בקש פנייה (סניפים בנתניה, רחובות, ראשון, ב"ש)
-4. **באתר**: [tene-briut.org.il](https://tene-briut.org.il)
+## ליצור קשר עם טנא בריאות
 
-**עלות**: חינם או סמלי (5-30 ₪ לסדנה).
+קומבה 10/10, חדרה · 04-6211891 · tenebriut@tene-briut.org.il · [tene-briut.org.il](https://tene-briut.org.il)
+
+*(פירוט השירותים נבדק באתר טנא בריאות, tene-briut.org.il, בדצמבר 2026.)*
 `,
-      en: `## Who is eligible?
+      en: `## What Tene Briut actually runs
 
-- Community members 40+ with risk factors (family, BMI, lifestyle)
-- Patients with diabetes or hypertension — ongoing support
-- Youth in families with disease history
+- **Lectures** in the community and for health-system staff, in Amharic and Hebrew.
+- **Regional health days**.
+- **Cooking and nutrition workshops** — with the community's own foods, not instead of them.
+- **Teaching materials**: presentations, print, and video in Amharic.
+- **Research**, including diabetes prevalence and cardiovascular risk factors in the community.
+- **A radio programme** on Radio REKA, Sundays at 14:30.
 
-## What's included?
+**What they do not do:** no screening tests, no personal dietetic consultation, no walking programme, no support groups, no patient follow-up. They also run no branches — there is one office, in Hadera.
 
-- **Nutrition workshops**: Amharic-speaking, focused on community foods (injera, berbere, mitmita)
-- **Community walking program**: 3x/week, free
-- **Screening tests**: in community settings, free
-- **Personal dietary counseling**: for diagnosed patients
-- **Support groups**: for those with chronic conditions
+## Where treatment and follow-up actually come from
 
-## How to join
+1. **Your health fund** — glucose, blood pressure and cholesterol testing, diabetes clinic, dietitian and follow-up. That is the address for care.
+2. **If language is the obstacle**: ask your doctor or the clinic to call **"Kol LaBriut" — 04-6331877**, telephone medical interpretation, 24 hours a day. It is reached through the professional, not by the patient.
+3. **Ministry of Health interpretation centre**: ***5144** — Amharic, Tigrinya, Arabic, Russian and French.
 
-1. **Phone**: 03-7383937 (Amharic/Hebrew)
-2. **Via HMO**: ask for "Amharic-speaking prevention program" — Tene Briut provides
-3. **Via local clinic**: branches in Netanya, Rehovot, Rishon, Be'er Sheva
-4. **Online**: [tene-briut.org.il](https://tene-briut.org.il)
+## Contacting Tene Briut
 
-**Cost**: free or symbolic (₪5-30 per workshop).
+Komba 10/10, Hadera · 04-6211891 · tenebriut@tene-briut.org.il · [tene-briut.org.il](https://tene-briut.org.il)
+
+*(Services checked on the Tene Briut site, tene-briut.org.il, December 2026.)*
 `,
-      am: `## ለማን ይሆናል?
+      am: `## ጤና ብርሃት በእርግጥ የሚያካሂደው
 
-- 40+ ዕድሜ ያላቸው የማህበረሰብ አባላት
-- የስኳር በሽታ ወይም የደም ግፊት ታካሚዎች
-- የበሽታ ታሪክ ባለ ቤተሰቦች ውስጥ ያሉ ወጣቶች
+- በማህበረሰቡ ውስጥና ለጤና ሠራተኞች **ንግግሮች**፣ በአማርኛና በዕብራይስጥ።
+- **አካባቢያዊ የጤና ቀናት**።
+- **የምግብ ማብሰያና የአመጋገብ ወርክሾፖች**።
+- **የማስተማሪያ ቁሳቁሶች**: ማቅረቢያዎች፣ የታተመ ጽሑፍና በአማርኛ ቪዲዮ።
+- **ምርምር** — የስኳር በሽታ ስርጭትና የልብና የደም ሥር አደጋ ምክንያቶችን ጨምሮ።
+- በሬዲዮ ሬካ ላይ **የሬዲዮ ፕሮግራም**፣ እሁድ 14:30።
 
-## ምን ይካተታል?
+**የማያደርጉት:** የምርመራ ፍተሻዎች፣ የግል የአመጋገብ ምክር፣ የእግር ጉዞ ፕሮግራም፣ የድጋፍ ቡድኖች ወይም የታካሚ ክትትል የላቸውም። ቅርንጫፎችም የላቸውም — በሐደራ አንድ ቢሮ ብቻ።
 
-- **የአመጋገብ ወርክሾፖች**: በአማርኛ
-- **የማህበረሰብ የእግር ጉዞ ፕሮግራም**: በሳምንት 3 ጊዜ
-- **የመጥላት ምርመራዎች**: በማህበረሰብ ቦታዎች፣ ነፃ
-- **የግል የአመጋገብ ምክር**
-- **የድጋፍ ቡድኖች**
+## ሕክምናና ክትትል በእርግጥ ከየት እንደሚመጣ
 
-## እንዴት መቀላቀል ይቻላል
+1. **የጤና ፈንድዎ** — የስኳር፣ የደም ግፊትና የኮሌስትሮል ምርመራ፣ የስኳር ክሊኒክ፣ የአመጋገብ ባለሙያና ክትትል።
+2. **ቋንቋ እንቅፋት ከሆነ**: ሐኪምዎ ወይም ክሊኒኩ **04-6331877** ("ቆል ለብሪዩት") እንዲደውል ይጠይቁ — በቀን 24 ሰዓት በስልክ የሕክምና ትርጉም።
+3. **የጤና ሚኒስቴር የትርጉም ማዕከል**: **5144*** — አማርኛ፣ ትግርኛ፣ ዓረብኛ፣ ሩስኛና ፈረንሳይኛ።
 
-1. **ስልክ**: 03-7383937 (አማርኛ/ዕብራይስጥ)
-2. **በሕክምና ድርጅት በኩል**: "የአማርኛ ተናጋሪ የመከላከያ ፕሮግራም" ይጠይቁ
-3. **በአካባቢ ክሊኒክ በኩል**: ቅርንጫፎች ያሉበት
-4. **በመስመር**: [tene-briut.org.il](https://tene-briut.org.il)
+## ጤና ብርሃትን ማግኘት
 
-**ወጪ**: ነፃ ወይም ምልክት ('ሺ"ል 5-30 በወርክሾፕ).
+ኮምባ 10/10፣ ሐደራ · 04-6211891 · tenebriut@tene-briut.org.il
+
+*(አገልግሎቶቹ በጤና ብርሃት ድረ-ገጽ ላይ በታህሳስ 2026 ተረጋግጠዋል።)*
 `,
     },
   },
@@ -3186,8 +3210,8 @@ A Beta Israel holiday on 29 Cheshvan (~50 days after Yom Kippur). Marks renewing
     slug: { he: "family-counseling", en: "family-counseling", am: "family-counseling" },
     govUrl: "https://tene-briut.org.il",
     eligibilitySummary: {
-      he: "ייעוץ לזוגות ומשפחות עם רגישות תרבותית — להתמודדות עם פערי דורות, התאמת תפקידים משפחתיים, ומשברי זוגיות. דרך טנא בריאות + עובדות סוציאליות בקהילה.",
-      en: "Couples and family counseling with cultural sensitivity — addressing generational gaps, evolving family roles, and relationship crises. Via Tene Briut + community social workers.",
+      he: "ייעוץ לזוגות ומשפחות עם רגישות תרבותית — פערי דורות, שינוי בתפקידים משפחתיים ומשברי זוגיות. הייעוץ ניתן במרכזים קהילתיים ובלשכות הרווחה; טנא בריאות מספקת מגשר לשפה, לא את הייעוץ.",
+      en: "Couples and family counselling with cultural sensitivity — generational gaps, changing family roles, relationship crises. The counselling is delivered by community centres and welfare offices; Tene Briut supplies a language mediator, not the counselling.",
       am: "ለጥንዶች እና ቤተሰቦች በባህል ስሜታዊነት ምክር — የትውልድ ክፍተቶችን፣ የቤተሰብ ሚና ለውጥን ለመፍታት።",
     },
     tags: ["family", "mental_health", "anchor_partner"],
@@ -3209,12 +3233,12 @@ A Beta Israel holiday on 29 Cheshvan (~50 days after Yom Kippur). Marks renewing
 
 ## איך פונים?
 
-1. **טנא בריאות — מחלקת משפחה**: 03-7383937 → "ייעוץ משפחה"
-2. **עובדת סוציאלית בקהילה**: דרך לשכת רווחה ביישוב — בקשו "מתמחה בקהילה אתיופית"
-3. **WIZO + נעמת**: סניפים אזוריים עם רכזות דוברות אמהרית
-4. **בקופ"ח**: שירותי הנפש — בקשו "מטפל אמהרית" או "תרגום"
+1. **מרכז קהילתי לייעוץ למשפחה** ביישוב שלכם — אלה המרכזים שנותנים את הייעוץ עצמו. דרך לשכת הרווחה או המועצה.
+2. **עובדת סוציאלית בלשכת הרווחה**: בקשו עובדת שמכירה את הקהילה.
+3. **קופת החולים**: שירותי בריאות הנפש. בקשו "מטפל דובר אמהרית", ואם אין — בקשו מתורגמן לפגישה.
+4. **אם השפה מקשה בפגישה**: בקשו מהמרכז או מהמטפל לתאם **מגשר מטנא בריאות** — 04-6211891. מגשרים דוברי אמהרית וטיגרינית מגיעים בתיאום מראש גם למרכזים קהילתיים לייעוץ למשפחה. הם מתרגמים עבור המטפל; **הם אינם נותנים את הייעוץ**.
 
-**עלות**: סבסוד עירוני, לרוב סמלי או חינם.
+**עלות**: במרכזים הציבוריים הייעוץ מסובסד. בררו את הסכום במרכז עצמו — הוא משתנה בין רשויות.
 `,
       en: `## Who is eligible?
 
@@ -3233,12 +3257,12 @@ Counseling adapted to understand:
 
 ## How to reach out
 
-1. **Tene Briut family unit**: 03-7383937 → "family counseling"
-2. **Community social worker**: via local welfare office — ask for "specialist in Ethiopian community"
-3. **WIZO + Na'amat**: regional branches with Amharic-speaking coordinators
-4. **At HMO**: mental health services — ask for "Amharic therapist" or "translation"
+1. **A community family-counselling centre** in your town — these are where the counselling itself happens. Via the welfare office or the municipality.
+2. **A social worker at the welfare office**: ask for one who knows the community.
+3. **Your health fund**: mental health services. Ask for an Amharic-speaking therapist; if there is none, ask for an interpreter for the session.
+4. **If language is the obstacle in session**: ask the centre or the therapist to arrange a **Tene Briut mediator** — 04-6211891. Amharic- and Tigrinya-speaking mediators travel by prior arrangement to community family-counselling centres among other institutions. They interpret for the therapist; **they do not provide the counselling**.
 
-**Cost**: municipally subsidized, usually symbolic or free.
+**Cost**: counselling at public centres is subsidised. Ask the centre itself — the amount varies between municipalities.
 `,
       am: `## ለማን ይሆናል?
 
@@ -3257,10 +3281,10 @@ Counseling adapted to understand:
 
 ## እንዴት ማግኘት ይቻላል
 
-1. **የጤና ብርሃት የቤተሰብ ክፍል**: 03-7383937
-2. **የማህበረሰብ ሶሻል ሰራተኛ**
-3. **WIZO + Na'amat**
-4. **በሕክምና ድርጅት**
+1. **በከተማዎ ያለ የማህበረሰብ የቤተሰብ ምክር ማዕከል** — ምክሩ የሚሰጠው እዚያ ነው።
+2. **በበጎ አድራጎት ቢሮ ያለ ሶሻል ሰራተኛ**
+3. **የጤና ፈንድዎ**: አማርኛ የሚናገር ቴራፒስት ይጠይቁ፤ ከሌለ ተርጓሚ ይጠይቁ።
+4. **ቋንቋ እንቅፋት ከሆነ**: ማዕከሉ ከጤና ብርሃት **አስታራቂ** እንዲያቀናጅ ይጠይቁ — 04-6211891። አስታራቂዎቹ ለቴራፒስቱ ይተረጉማሉ፤ **ምክሩን አይሰጡም**።
 
 **ወጪ**: ብዙውን ጊዜ ምልክት ወይም ነፃ።
 `,
@@ -4570,7 +4594,9 @@ BTL፦ *6050 | btl.gov.il | TEBEKA፦ 072-2424622
 3. ביקורת ראשונה ניתן לקבוע מיד
 4. ילדים: הירשמו גם אותם — ייתכן שצריך רישום נפרד
 
-📞 **כללית**: 03-7472010 | **מכבי**: *3555 | **מאוחדת**: *3833 | **לאומית**: *507
+📞 **כללית**: 03-7472010 | **מכבי**: 3555* | **לאומית**: 507*
+
+אלה קווי שירות לקוחות כלליים. אם צריך אמהרית — בקשו מתורגמן, או השתמשו במרכז התרגום של משרד הבריאות, **5144***.
 `,
       en: `## Coverage From Day One
 
@@ -7042,7 +7068,11 @@ Civil Rights Equality Law and Supreme Court rulings require public bodies to pro
 
 ## Government Services with Amharic
 
-NII (BTL): Amharic-speaking agent — 08-6709709. Ministry of Aliyah: absorption centre + line — *3450. Ministry of Health: medical interpretation centre — *5144. Maccabi: Amharic agent — *3555. Clalit: language centre — *2701.
+Ministry of Health medical interpretation centre: **5144*** — Amharic, Tigrinya, Arabic, Russian and French. This is the one line verified as a language service.
+
+General customer service, where you can ask for an interpreter rather than assume one answers: National Insurance 08-6709709, Ministry of Aliyah 3450*, Maccabi 3555*, Leumit 507*.
+
+The descriptions "Amharic-speaking agent" and "language centre" were removed in TED-199: the numbers are real general-service lines, but no source supported the claim that an Amharic speaker answers them.
 
 ## Unknown Rights
 

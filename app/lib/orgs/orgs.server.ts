@@ -1029,7 +1029,7 @@ Ashalim ("Children and Youth at Risk in Israel") is a division of JDC-Israel (Am
 ## איך פונים?
 
 - אתר: [friendsbynature.org](https://www.friendsbynature.org)
-- הארגון אינו מפרסם קו חירום. במצוקה מיידית: ער"ן 1201, נט"ל 1-800-363-363, משטרה 100, מד"א 101
+- הארגון אינו מפרסם קו חירום. במצוקה מיידית: ער"ן 1201, נט"ל 1-800-363-363 (או 3362*), משטרה 100, מד"א 101
 - מטה: ירושלים. בתי-נוער: בכל מרכזי הקהילה.
 
 ## ראו גם
@@ -1059,7 +1059,7 @@ Friends by Nature was founded in 1996 in response to rising dropout rates and yo
 ## How to reach out
 
 - Website: [friendsbynature.org](https://www.friendsbynature.org)
-- The organisation publishes no crisis line. In immediate distress: ERAN 1201, NATAL 1-800-363-363, police 100, MDA 101
+- The organisation publishes no crisis line. In immediate distress: ERAN 1201, NATAL 1-800-363-363 (or *3362), police 100, MDA 101
 - HQ: Jerusalem. Youth centers: in every community center.
 
 ## See also

@@ -508,7 +508,7 @@ Alongside the Jerusalem ceremony, municipal ceremonies are held in cities with a
 ארגון שמפעיל מרפאות קהילתיות ייעודיות לקהילות מהגרים, כולל מאות מרפאות בערי מגורים עיקריות (ירושלים, נתניה, רחובות, ראשון-לציון, חיפה, באר-שבע). צוות רב-לשוני הכולל עובדות סוציאליות ומדריכות בריאות דוברות אמהרית.
 
 ### מרכז נט"ל — טראומה ועמידות לישראל
-נט"ל מתמחה בטראומה, PTSD ופצעי מלחמה. בשנים האחרונות הרחיב את השירות לקהילות עם רקע של טראומה הגירתית. אין צורך בהפנייה — ניתן לפנות ישירות: **1-800-363-363**.
+נט"ל מתמחה בטראומה, PTSD ופצעי מלחמה. בשנים האחרונות הרחיב את השירות לקהילות עם רקע של טראומה הגירתית. אין צורך בהפנייה — ניתן לפנות ישירות: **1-800-363-363 (או 3362*)**.
 
 ### ELEM — נוער במצוקה
 מתמחה בבני נוער 12–22 במצבי סיכון, כולל ילדים ונוער יוצאי אתיופיה עם קשיי הסתגלות, נשירה בית-ספרית, ומצבי אלימות במשפחה.
@@ -557,7 +557,7 @@ Three main factors explain the gap: language barriers causing misdiagnosis in em
 
 ## Key programs and centers
 
-**Tene Briut** runs community clinics with Amharic-speaking staff across Netanya, Rehovot, Rishon LeZion, Haifa, and Beersheba. **NATAL** (1-800-363-363) specializes in trauma and PTSD with no referral needed. **ELEM** focuses on at-risk youth aged 12–22. Community Mifgash centers in Netanya, Lod, Jerusalem, Ramla, and Beersheba offer facilitated support groups, some in Amharic.
+**Tene Briut** runs community clinics with Amharic-speaking staff across Netanya, Rehovot, Rishon LeZion, Haifa, and Beersheba. **NATAL** (1-800-363-363 (or *3362)) specializes in trauma and PTSD with no referral needed. **ELEM** focuses on at-risk youth aged 12–22. Community Mifgash centers in Netanya, Lod, Jerusalem, Ramla, and Beersheba offer facilitated support groups, some in Amharic.
 
 ## Accessing the mental health basket (free sessions)
 
@@ -565,7 +565,7 @@ Since 2015, every Israeli resident is entitled to 8 free therapy sessions per ye
 
 ## Crisis hotlines
 
-ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363** (24/7). Rape crisis centres: **1202** for women, **1203** for men (24/7). SAHAR runs a 24/7 chat at [sahar.org.il](https://sahar.org.il/).
+ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363 (or *3362)** (24/7). Rape crisis centres: **1202** for women, **1203** for men (24/7). SAHAR runs a 24/7 chat at [sahar.org.il](https://sahar.org.il/).
 
 ## See also
 
@@ -573,7 +573,7 @@ ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363** 
 - [Finding a therapist — health services](/en/health/services)`,
       am: `## ዋና ፕሮግራሞች
 
-**ቴኔ ብሩት** አማርኛ ተናጋሪ ሠራተኞች ያሉት የማህበረሰብ ክሊኒኮች ያካሂዳል። **ናታል** (1-800-363-363) ምንም ሪፈራል ሳያስፈልግ ትራውማ ያክማል። **ኢሌም** ለ12-22 ዓመት ወጣቶች ልዩ ትኩረት ይሰጣል።
+**ቴኔ ብሩት** አማርኛ ተናጋሪ ሠራተኞች ያሉት የማህበረሰብ ክሊኒኮች ያካሂዳል። **ናታል** (1-800-363-363 (or *3362)) ምንም ሪፈራል ሳያስፈልግ ትራውማ ያክማል። **ኢሌም** ለ12-22 ዓመት ወጣቶች ልዩ ትኩረት ይሰጣል።
 
 ## ነጻ ሕክምና ማግኘት
 
@@ -581,7 +581,7 @@ ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363** 
 
 ## የአደጋ ጊዜ ስልኮች
 
-ኤራን: **1201** (24/7) | ናታል: **1-800-363-363** | የሴቶች መስመር: **1202** (ለወንዶች **1203**)`,
+ኤራን: **1201** (24/7) | ናታል: **1-800-363-363 (or *3362)** | የሴቶች መስመር: **1202** (ለወንዶች **1203**)`,
     },
   },
   {
@@ -1475,10 +1475,10 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 - טל: 09-862-9090
 - שירותים: ייצוג משפטי, ליווי עולים, ייעוץ גיור
 
-**טנא בריאות — מרפאה בנתניה**
-- כתובת: ז'בוטינסקי 11, נתניה (בשיתוף קופ"ח כללית)
-- שעות: ימי א-ה 08:00-19:00
-- שפות: עברית, אמהרית, אנגלית
+**טנא בריאות — תרגום רפואי בטלפון**
+- אין להם מרפאה בנתניה. כאן נכתבה בעבר כתובת בז'בוטינסקי 11 עם שעות פתיחה; היא לא קיימת, ולא נמצא לה שום מקור.
+- מה שכן: **"קול לבריאות" — 04-6331877**, תרגום רפואי בטלפון, 24 שעות ביממה. מבקשים מהרופא או מהמרפאה להתקשר.
+- לתיאום מגשר למוסד רפואי: 04-6211891. המשרד בחדרה.
 
 ## שירותי עירייה ורווחה
 
@@ -1583,9 +1583,9 @@ Phases 1–2 affect ~800 older units. Community flat-owners are entitled to spec
 
 ## ארגונים ושירותים
 
-**טנא בריאות — מרפאת באר שבע**
-- כתובת: דרך חברון 28, באר שבע (בתוך מרכז רפואי כללית)
-- שעות: א-ה 08:30-18:00. שפות: עברית, אמהרית
+**טנא בריאות — תרגום רפואי בטלפון**
+- אין להם מרפאה בבאר שבע. כאן נכתבה בעבר כתובת בדרך חברון 28 עם שעות פתיחה; היא לא קיימת, ולא נמצא לה שום מקור.
+- מה שכן: **"קול לבריאות" — 04-6331877**, 24 שעות ביממה, דרך הרופא או המרפאה. תיאום מגשר: 04-6211891.
 
 **IAEJ — משרד דרום**
 - כתובת: הנשיא 2, באר שבע. טל: 08-623-0044

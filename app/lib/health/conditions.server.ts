@@ -862,7 +862,7 @@ Risk factors unique to the community include: feelings of loneliness and alienat
 Depression symptoms include: low mood for most of the day, loss of interest and pleasure, changes in sleep and appetite, fatigue, concentration difficulties, and sometimes — thoughts of self-harm. Evidence-based treatments include psychotherapy (especially CBT), antidepressant medications, and sometimes a combination. Full, early treatment leads to recovery in 80%+ of patients.`,
       am: `ዲፕሬሽን ቀጣይ ሀዘን፣ ባዶነት፣ እና ቀደም ደስ ያሉ ነገሮች ፍላጎት ማጣት የሚያስከትል የሥነ-አዕምሮ ዓይነት ነው። ቋንቋ ማኅለቅ ምርምራ ዝቅ ያደርጋሉ።
 
-የቤተሰብ ተፋቅ፣ ጭቆና፣ ኢኮኖሚ ግፊት — እነዚህ ሁሉ አደጋዎች ናቸው። CBT እና መድሃኒቶች 80%+ ሕክምና ይሰጣሉ። ዕርዳታ መጠየቅ ጥንካሬ ነው። NATAL ድጋፍ ያቀርባል (1-800-363-363)። ቴኔ ብሩት ሕክምና አይሰጥም፤ የሕክምና የስልክ ትርጉም ያቀርባል (04-6331877፣ በቀን 24 ሰዓት)።`,
+የቤተሰብ ተፋቅ፣ ጭቆና፣ ኢኮኖሚ ግፊት — እነዚህ ሁሉ አደጋዎች ናቸው። CBT እና መድሃኒቶች 80%+ ሕክምና ይሰጣሉ። ዕርዳታ መጠየቅ ጥንካሬ ነው። NATAL ድጋፍ ያቀርባል (1-800-363-363 (or *3362))። ቴኔ ብሩት ሕክምና አይሰጥም፤ የሕክምና የስልክ ትርጉም ያቀርባል (04-6331877፣ በቀን 24 ሰዓት)።`,
     },
     figures: [
       {
@@ -1547,16 +1547,19 @@ Sudden blurred vision, severe eye pain, flashes of light. Rainbow halo around li
     },
     shortDescription: {
       he: "דיכאון לאחר לידה ותת-תזונה שכיחים יותר בנשים מהקהילה. מדריך לתמיכה ושירותים.",
-      en: "Postpartum depression and nutritional deficiencies are more common in community women. Guide to support and services.",
-      am: "ከወሊድ ያለ ጭንቀት እና አኒሚያ ለኢትዮጵያ-እስራኤሎቸ ሴቶቸ ብዙ ነው።",
+      en: "Postpartum depression and nutritional deficiencies — symptoms, support and services.",
+      am: "ከወሊድ በኋላ ዲፕሬሽንና አኒሚያ — ምልክቶች፣ ድጋፍና አገልግሎቶች።",
     },
     body: {
       he: `## בריאות אם לאחר לידה
 
-נשים מהקהילה האתיופית מציגות שיעורים גבוהים של:
-- **דיכאון לאחר לידה (PPD)**: 28% לעומת 15% ממוצע ארצי
-- **אנמיה לאחר לידה**: קשורה לתת-תזונה ולחסר ברזל
-- **חרדה**: קשורה לניתוק מהרשת המשפחתית המסורתית
+דיכאון לאחר לידה נפוץ בכל האוכלוסיות, והוא ניתן לטיפול. **אין לנו מספר אמין לשיעור שלו בקרב נשים יוצאות אתיופיה בישראל.** כאן התפרסם בעבר "28% לעומת 15% ממוצע ארצי", מיוחס ל"מחקר טנא בריאות" עם קישור לעמוד הבית בלבד — הנתון הוסר ב-TED-199 כי לא נמצא לו שום מקור, וטנא בריאות אינה חוקרת את התחום הזה.
+
+מה שכן ידוע: מחקר ישראלי מ-2021 שעקב אחרי כ-970 יולדות מצא שיולדות יוצאות אתיופיה ויוצאות ברית המועצות לשעבר דיווחו יותר על **תסמינים גופניים**, ושמוצא אתיופי היה קשור ל**פחות** חרדה. זה לא אותו דבר כמו דיכאון, וזה לא נותן שיעור.
+
+מה שכן רלוונטי בלי מספר:
+- **אנמיה לאחר לידה** — קשורה לחסר ברזל, ונבדקת בבדיקת דם פשוטה.
+- **ניתוק מרשת תמיכה משפחתית** — מצב שמקשה על כל יולדת.
 
 ## דיכאון לאחר לידה — תסמינים
 
@@ -1574,7 +1577,7 @@ Sudden blurred vision, severe eye pain, flashes of light. Rainbow halo around li
 |-------|-----|-------|
 | אחות בריאות המשפחה | קופת חולים | סניף |
 | מרכז לבריאות האם | בי"ח מקומי | שאלו |
-| נט"ל — תמיכה | 1-800-363-363 | 24/7 |
+| נט"ל — תמיכה | 1-800-363-363 (או 3362*) | 24/7 |
 | תרגום רפואי בטלפון — "קול לבריאות" | טנא בריאות | 04-6331877 |
 
 טנא בריאות אינה מפעילה שירות לדיכאון אחרי לידה. "קול לבריאות" הוא מתורגמן רפואי בטלפון, 24 שעות ביממה כל השבוע, ואפשר להיעזר בו בפגישה עם האחות או הרופאה.
@@ -1589,10 +1592,10 @@ Sudden blurred vision, severe eye pain, flashes of light. Rainbow halo around li
 
 ה**"ሁለቱ ወር"** (שני חודשי מנוחה לאחר לידה) — מסורת ביתא ישראל — מוכרת כמדע מודרני כמועילה. שוחחו עם הרופאה על שילוב המסורת עם בדיקות רפואיות שגרתיות.
 
-📞 נט"ל: 1-800-363-363 | תרגום רפואי, קול לבריאות: 04-6331877`,
+📞 נט"ל: 1-800-363-363 (או 3362*) | תרגום רפואי, קול לבריאות: 04-6331877`,
       en: `## Postpartum Maternal Health
 
-Ethiopian-Israeli women show higher rates of: postpartum depression (PPD) 28% vs 15% national; postpartum anaemia; anxiety from disconnection from traditional family networks.
+Postpartum depression is common in every population and is treatable. We have no reliable figure for its rate among Ethiopian-Israeli women. A "28% vs 15% national" figure was published here, attributed to "Tene Briut Research" with only their homepage as its source; it was withdrawn in TED-199 because no source supported it and they do not research this area. A 2021 Israeli study of around 970 mothers found that Ethiopian- and FSU-origin mothers reported more somatic symptoms, and that Ethiopian origin was associated with less anxiety — which is neither depression nor a rate. Postpartum anaemia, linked to iron deficiency, is detected by a simple blood test.
 
 ## PPD Symptoms
 
@@ -1600,7 +1603,7 @@ Persistent sadness, difficulty bonding with baby, "bad mother" feelings, health 
 
 ## Support Available
 
-Family health nurse (health fund). NATAL support: 1-800-363-363 (24/7). Tene Briut runs no postpartum service; its "Kol LaBriut" line, 04-6331877, is telephone medical interpretation, 24 hours a day, all week, and can be used in an appointment with the nurse or doctor.
+Family health nurse (health fund). NATAL support: 1-800-363-363 (or *3362) (24/7). Tene Briut runs no postpartum service; its "Kol LaBriut" line, 04-6331877, is telephone medical interpretation, 24 hours a day, all week, and can be used in an appointment with the nurse or doctor.
 
 ## Nutrition After Birth
 
@@ -1610,38 +1613,28 @@ Iron: chicken liver, lentils, spinach. Calcium: yoghurt, cheese, sesame. Vitamin
 
 The "two months' rest" tradition (Beta Israel) is now validated by modern science. Discuss combining tradition with routine check-ups.
 
-📞 NATAL: 1-800-363-363 | Medical interpretation, Kol LaBriut: 04-6331877`,
+📞 NATAL: 1-800-363-363 (or *3362) | Medical interpretation, Kol LaBriut: 04-6331877`,
       am: `## ከወሊድ ያለ ጤና
 
-28% PPD ምጣኔ ከ15% ብሔራዊ ጋር ሲነፃፀር።
+ከወሊድ በኋላ ዲፕሬሽን በሁሉም ሕዝቦች የተለመደ ሲሆን ሊታከም ይችላል። በእስራኤል ለኢትዮጵያ ተወላጅ ሴቶች አስተማማኝ ምጣኔ የለንም። እዚህ ቀደም ሲል የታተመው "28%" ምንም ምንጭ ስላልነበረው ተወግዷል።
 
 PPD ድክመት አይደለም — ሕክምና ይቻላል።
 
-📞 NATAL: 1-800-363-363 | የሕክምና ትርጉም (ቃል ለጤና): 04-6331877`,
+📞 NATAL: 1-800-363-363 (or *3362) | የሕክምና ትርጉም (ቃል ለጤና): 04-6331877`,
     },
-    figures: [
-      {
-        id: "ppd-rate",
-        heading: {
-          he: "דיכאון לאחר לידה",
-          en: "Postpartum Depression Rate",
-          am: "ከወሊድ ያለ ዲፕሬሽን",
-        },
-        figure: { he: "28%", en: "28%", am: "28%" },
-        context: {
-          he: "שיעור PPD בנשים מהקהילה לעומת 15% ממוצע",
-          en: "PPD rate in community women vs 15% national average",
-          am: "ከ15% ብሔራዊ ምጣኔ ጋር ሲነፃፀር",
-        },
-        source: { name: "Tene Briut Research", url: "https://tene-briut.org.il/" },
-        publishedYear: 2023,
-      },
-    ],
+    // No `figures` here any more. The only one was a 28% postpartum-
+    // depression rate attributed to "Tene Briut Research" with the
+    // organisation's homepage as its URL. It was withdrawn in TED-199: no
+    // source supported it, no study reports it, and Tene Briut's research
+    // programme covers diabetes prevalence and cardiovascular risk, not
+    // postpartum depression. A page with no figure is more use than a page
+    // with an invented one.
+    figures: [],
     warnings: [
       {
         he: "מידע זה אינו תחליף לייעוץ רפואי. פנו לרופאה או לאחות בריאות המשפחה.",
         en: "Not medical advice. Contact your doctor or family health nurse.",
-        am: "ሐኪምዎን ያናግሩ። NATAL: 1-800-363-363",
+        am: "ሐኪምዎን ያናግሩ። NATAL: 1-800-363-363 (or *3362)",
       },
     ],
     lastReviewed: "2026-06-03",
@@ -1804,7 +1797,7 @@ Tene Briut runs no youth service and employs no therapists, so do not look there
 
 71% מהגברים המתמכרים בקהילה לא פונים לטיפול מחשש לסטיגמה. **פנייה לטיפול = אומץ**, לא חולשה.
 
-📞 נט"ל: 1-800-363-363 | אנוש: 02-5002180`,
+📞 נט"ל: 1-800-363-363 (או 3362*) | אנוש: 02-5002180`,
       en: `## Addiction in the Community
 
 JDC-Ashalim and ENP research: alcohol use rates 40% higher in men aged 18-30. Cannabis: 22% of young community men use (vs 14% average). Causes: trauma, unemployment, lack of belonging, untreated emotional pain.
@@ -2003,7 +1996,7 @@ Cook at home at least 4 days/week. Walk 30 minutes daily (reduces diabetes risk 
 - **קופת החולים**: בקשו "מטפל דובר אמהרית". אם אין — בקשו מתורגמן לפגישה. הקופות מחויבות בהנגשה לשונית.
 - **טנא בריאות, "קול לבריאות"**: תרגום רפואי בטלפון — 04-6331877, 24 שעות ביממה כל השבוע. זה לא טיפול; זה המתורגמן שמאפשר לכם ולמטפל להבין אחד את השני. אפשר להפנות את המטפל לשירות.
 - **טנא בריאות, שירות גישור רפואי**: מגשרים דוברי אמהרית וטיגרית שמגיעים בתיאום מראש למרפאות ומחלקות פסיכיאטריות ולאשפוזיות גמילה. לתיאום — 04-6211891.
-- **NATAL**: תמיכה וקישור לטיפול — 1-800-363-363.
+- **NATAL**: תמיכה וקישור לטיפול — 1-800-363-363 (או 3362*).
 
 *(פירוט השירותים נבדק באתר טנא בריאות, tene-briut.org.il, בדצמבר 2026.)*
 
@@ -2029,7 +2022,7 @@ No single number in Israel puts you through to an Amharic-speaking psychologist.
 - **Your health fund**: request an "Amharic-speaking therapist". If there is none, request an interpreter for the session — health funds are obliged to provide language access.
 - **Tene Briut, "Kol LaBriut"**: telephone medical interpretation — 04-6331877, 24 hours a day, all week. Not treatment; the interpreter who lets you and your therapist understand each other. Your therapist can be referred to the service.
 - **Tene Briut, medical mediation service**: Amharic- and Tigrinya-speaking mediators who come, by prior arrangement, to psychiatric clinics and departments and to detox units. To arrange — 04-6211891.
-- **NATAL**: support and referral to treatment — 1-800-363-363.
+- **NATAL**: support and referral to treatment — 1-800-363-363 (or *3362).
 
 *(Service details checked on the Tene Briut site, tene-briut.org.il, December 2026.)*
 
@@ -3268,7 +3261,7 @@ Language barriers make it difficult to discuss private symptoms with a doctor. S
 
 **לחץ, אשמה, בושה** — נפוצים בזוגות שמתמודדים עם אי-פוריות. **טיפול זוגי** עוזר — וכלול בסל.
 
-📞 מרפאת פוריות: שאלו ברופא המשפחה | נט"ל: 1-800-363-363`,
+📞 מרפאת פוריות: שאלו ברופא המשפחה | נט"ל: 1-800-363-363 (או 3362*)`,
       en: `## Fertility in Israel — World-Leading
 
 Israel has the **highest per-capita IVF rate in the world** with generous government funding. A major opportunity for community couples.
