@@ -10,40 +10,69 @@ const PROMO_HREF = "https://merkaz-h.co.il/campaign/miami-residence";
 // reappears for users who dismissed the old one.
 const DISMISS_KEY = "promo-dismissed:miami-residence";
 
-// Never show an investment ad above crisis content — it undermines trust at
-// the exact moment a visitor needs the site most (TED-121).
+// Where a commercial banner may run — stated positively, as the pages that
+// may carry it rather than the pages that may not (TED-198).
 //
-// TED-183 widened this from three named pages to whole verticals. The old
-// list let a "$150,000 seaside apartment" banner run above the public-housing
-// eligibility guide and the health pages — the same trust problem the rule
-// was written to prevent, just on the pages nobody had enumerated yet.
-// Whole sections, not individual URLs, so a new page is covered the day it
-// ships rather than the day somebody notices.
+// It used to be the other way round: a `SENSITIVE_SECTIONS` deny-list, hiding
+// the banner on sections somebody had thought to name. That list was widened
+// three times, and every widening came after a person found a page it had
+// missed:
 //
-// TED-192 added the two sections TED-183 missed, and they were the worst two.
-// `/voice` was gated only at `racism-report`, so the guide on what to do when
-// a police officer stops you ran the ad. `/professionals` — 231 URLs — was not
-// gated at all, so a "$150,000 seaside apartment" banner sat directly above a
-// page about finding a lawyer for racism, police violence, and discrimination
-// in housing and work. Somebody reading that page is in distress; this is the
-// exact case the rule exists for.
-const SENSITIVE_SECTIONS = [
-  "/rights",
-  "/health",
-  "/education",
-  "/family",
-  "/professionals",
-  "/voice",
+//   TED-121  three named URLs.
+//   TED-183  the public-housing eligibility guide and every health condition
+//            page were serving a "$150,000 seaside apartment" ad.
+//   TED-192  `/professionals` (231 URLs, including "find a lawyer for racism
+//            and police violence") was not gated at all, and `/voice` was
+//            gated only at `racism-report`, so the what-to-do-when-a-police-
+//            officer-stops-you guide ran the ad.
+//   TED-198  `/news` ran the ad directly above the headline "mental health and
+//            suicide in the Ethiopian community", above a crisis box listing
+//            ER"AN and 101. `/orgs` ran it too.
+//
+// A deny-list fails in the direction that hurts: a section nobody listed ships
+// with the ad on, and the defect is found by a visitor rather than by us. An
+// allow-list fails the other way — a new commercial section ships ad-free
+// until somebody adds one line here, which costs a click and no trust.
+//
+// Deliberately NOT here, and why:
+//   /news /orgs /programs /statistics  community and service content; /news
+//                                      and /orgs are the TED-198 defect.
+//   /compare                           compares service organisations (Tene
+//                                      Briut vs Clalit, Tebeka vs Bituach
+//                                      Leumi), not products.
+//   /rights /health /education /family /professionals /voice /careers
+//                                      YMYL: money, health, children, legal
+//                                      aid, police, work. The original rule.
+//   /glossary /about /privacy /subscribe /lead
+//                                      no reason to carry an ad.
+//
+// To bring a section back, add it to COMMERCIAL_SECTIONS and pin it in
+// tests/promo-banner-gate.test.ts. That is the owner's call, not a silent one.
+const COMMERCIAL_SECTIONS = [
+  "/listings",
+  "/urban-renewal",
+  "/cities",
+  "/calculator",
+  "/culinary",
+  "/heritage",
+  "/agency",
 ];
 
-// Kept for genuinely one-off pages outside the sections above. `/voice/racism-
-// report` lived here until `/voice` as a whole was gated.
-const SENSITIVE_PATHS: string[] = [];
+// Escape hatch for a single page inside a section that is otherwise ad-free.
+// `/news` is a mixed section: a Sigd festival guide and an article about
+// suicide live under the same prefix, and no section-level rule can tell them
+// apart. The festival guide was explicitly allowed before TED-198 inverted the
+// gate, so it is named here rather than quietly losing the banner.
+const COMMERCIAL_PAGES = ["/news/sigd-2026-complete-guide"];
 
-export function isSensitivePath(pathname: string): boolean {
-  return (
-    SENSITIVE_SECTIONS.some((s) => pathname.includes(`${s}/`) || pathname.endsWith(s)) ||
-    SENSITIVE_PATHS.some((p) => pathname.includes(p))
+// `/he`, `/en`, `/am` and `/` — the home page carries the campaign.
+const LOCALE_HOME = /^\/(he|en|am)?\/?$/;
+
+export function shouldShowPromoBanner(pathname: string): boolean {
+  if (LOCALE_HOME.test(pathname)) return true;
+  if (COMMERCIAL_PAGES.some((p) => pathname.includes(p))) return true;
+  return COMMERCIAL_SECTIONS.some(
+    (s) => pathname.includes(`${s}/`) || pathname.endsWith(s),
   );
 }
 
@@ -64,7 +93,7 @@ export function PromoBanner({ locale }: { locale: Locale }) {
   }, []);
 
   if (dismissed) return null;
-  if (isSensitivePath(pathname)) return null;
+  if (!shouldShowPromoBanner(pathname)) return null;
 
   const dismiss = () => {
     setDismissed(true);
