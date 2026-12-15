@@ -38,10 +38,38 @@ describe("orgs seed integrity", () => {
     }
   });
 
-  it("every org has a foundedYear in a sane range", () => {
+  // TED-197 made `foundedYear` optional. It used to be required, and a
+  // required year is an invitation to invent one: Tene Briut carried 1999,
+  // which appears nowhere on their site, and it shipped as `foundingDate` in
+  // the page's Organization JSON-LD. A year that is present must still be
+  // sane; a year that is absent must stay absent.
+  it("a foundedYear, where given, is in a sane range", () => {
     for (const e of ORGS) {
+      if (e.foundedYear === undefined) continue;
       expect(e.foundedYear).toBeGreaterThanOrEqual(1900);
       expect(e.foundedYear).toBeLessThanOrEqual(new Date().getFullYear());
+    }
+  });
+
+  it("still has orgs that do carry a year, so the rule above means something", () => {
+    expect(ORGS.filter((e) => e.foundedYear !== undefined).length).toBeGreaterThan(0);
+  });
+
+  it("claims no founding year for Tene Briut, because no source states one", () => {
+    const tene = ORGS.find((e) => e.slug === "tene-briut");
+    expect(tene).toBeDefined();
+    expect(tene!.foundedYear).toBeUndefined();
+    // And the body says in words what is actually sourced.
+    expect(tene!.bodies.he).toContain("2007");
+  });
+
+  it("places Tene Briut in Hadera, where its office is", () => {
+    const tene = ORGS.find((e) => e.slug === "tene-briut");
+    expect(tene!.headquartersCity.he).toBe("חדרה");
+    expect(tene!.headquartersCity.en).toBe("Hadera");
+    for (const body of Object.values(tene!.bodies)) {
+      expect(body).not.toContain("Rehovot");
+      expect(body).not.toContain("רחובות");
     }
   });
 

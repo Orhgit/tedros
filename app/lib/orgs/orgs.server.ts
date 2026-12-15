@@ -19,8 +19,17 @@ export interface OrgEntry {
   category: OrgCategory;
   name: Translatable;
   shortDescription: Translatable;
-  /** Year the organization was founded. */
-  foundedYear: number;
+  /**
+   * Year the organization was founded — omitted where no source states one.
+   *
+   * TED-197: this was required, and a required year forces an invention for
+   * every org whose founding is not published. Tene Briut carried 1999, which
+   * appears nowhere on their site, and it shipped as `foundingDate` in the
+   * page's Organization JSON-LD and as a visible label. An absent year is the
+   * honest output; both render sites and the JSON-LD now omit the field
+   * rather than print a guess.
+   */
+  foundedYear?: number;
   /** Official website (used for `sameAs` in JSON-LD). */
   websiteUrl: string;
   /** Headquarters city (used in body + Organization.address). */
@@ -43,42 +52,52 @@ export const ORGS: OrgEntry[] = [
     category: "health",
     name: { he: "טנא בריאות", en: "Tene Briut", am: "ቴኔ ብሪዩት" },
     shortDescription: {
-      he: "ארגון בריאות הקהילה היחיד בישראל המתמקד ביוצאי אתיופיה — מתאמי בריאות, תרגום רפואי, ומניעת מחלות.",
-      en: "Israel's only community-health NGO focused on Ethiopian-Israelis — health navigators, medical translation, and disease prevention.",
-      am: "በኢትዮጵያ-እስራኤላውያን ላይ ያተኮረች በእስራኤል ብቸኛዋ የማህበረሰብ ጤና ድርጅት — የጤና አማካሪዎች፣ የህክምና ትርጉም እና የበሽታ መከላከል።",
+      he: "עמותה לקידום בריאות יוצאי אתיופיה — תרגום רפואי בטלפון 24/7, גישור בבריאות הנפש, הרצאות וסדנאות. לא מרפאה.",
+      en: "An association promoting Ethiopian-Israeli health — round-the-clock telephone medical interpretation, mental-health mediation, lectures and workshops. Not a clinic.",
+      am: "የኢትዮጵያ-እስራኤላውያንን ጤና ለማሳደግ የተቋቋመ ማህበር — የሕክምና የስልክ ትርጉም (24/7)፣ በአዕምሮ ጤና ውስጥ አስማሚነት፣ ትምህርቶች። ክሊኒክ አይደለም።",
     },
-    foundedYear: 1999,
+    // No `foundedYear`: no founding year appears on their site. The record
+    // carried 1999, which is unsourced, and it shipped as `foundingDate` in
+    // the page's Organization JSON-LD (TED-197). The only firm date is 2007,
+    // when the project became an independent association — which the body says
+    // in words rather than asserting it as a founding year.
     websiteUrl: "https://www.tene-briut.org.il",
-    headquartersCity: { he: "רחובות", en: "Rehovot", am: "ሬሆቮት" },
-    contactEmail: "info@tene-briut.org.il",
+    headquartersCity: { he: "חדרה", en: "Hadera", am: "ሐዴራ" },
+    contactEmail: "tenebriut@tene-briut.org.il",
     relatedRights: ["chronic-disease-prevention", "medical-translation"],
     relatedTerms: ["tene-briut", "beta-israel"],
     relatedOrgs: ["jdc-ashalim", "enp"],
     bodies: {
       he: `## על הארגון
 
-טנא בריאות הוא ארגון לא-ממשלתי המוקדש לקידום הבריאות של הקהילה האתיופית-ישראלית. הוא מפעיל את צוות ה-Cultural Health Navigators היחיד בישראל בקנה-מידה זה — אנשי מקצוע דוברי אמהרית/תיגרינית הפועלים בכמעט כל קופות החולים, בתי החולים, וקופות סל-בריאות בארץ.
+טנא בריאות היא עמותה לקידום בריאות יוצאי אתיופיה, שמשרדה בחדרה. בלשון האתר שלה: "עמותה ייחודית המקדמת פעילויות הסברה הולמות למניעה, לאיתור ולטיפול במחלות כרוניות באמצעות מומחי בריאות יוצאי אתיופיה ובשיתוף הקהילה". היא התחילה כפרויקט, ובשנת 2007 "יצאה לעצמאות" כעמותה.
 
-## תכניות עיקריות
+**מה שחשוב לדעת לפני שמתקשרים: זו לא מרפאה.** אין בה רופאים או פסיכולוגים שמטפלים בפונים, ואין בה קו ייעוץ רפואי. היא עושה את מה שחסר מסביב לטיפול — מנגישה אותו לשפה שאתם מדברים.
 
-- **מתאמי בריאות תרבותיים** — ליווי מטופלים בקופות חולים ובבתי חולים, תיווך תרבותי-לשוני
-- **שירות תרגום רפואי** — אמהרית/תיגרינית/עברית בזמן אמת בפגישות ובדיקות מורכבות
-- **מניעת מחלות כרוניות** — סוכרת, יתר לחץ דם, השמנת יתר — אבחון מוקדם בקהילה
-- **בריאות נפש** — ייעוץ קהילתי, הכשרה למקצועות סיוע
-- **בריאות נשים** — פוריות, הריון, מניעת אלימות במשפחה
+## תוכניות עיקריות
+
+- **"קול לבריאות"** — תרגום רפואי בטלפון, **04-6331877, 24 שעות ביממה כל השבוע**. פועל מאז 2007, הראשון מסוגו בישראל. מוטמע דרך המטפל או המוסד, והצוות מקבל הדרכה כיצד לעבוד עם מתורגמן
+- **שירות גישור רפואי** — מגשרים דוברי אמהרית וטיגרינית שמגיעים **בתיאום מראש** למוסדות בריאות הנפש הממשלתיים ולמסגרות הגמילה: מרפאות ומחלקות אשפוז פסיכיאטריות, מחלקות פסיכיאטריות בבתי חולים כלליים, אשפוזיות גמילה ומרכזי ייעוץ למשפחות. לתיאום: 04-6211891
+- **הרצאות וימי בריאות** — בקהילה, ולעובדי מערכת הבריאות; ימי בריאות אזוריים
+- **סדנאות בישול ותזונה** — סביב השינוי בתזונה אחרי העלייה
+- **תוכנית רדיו** — ברדיו רק"ע, ימי ראשון ב-14:30; פרס אגודת העיתונאים 2009
+- **חומרי הדרכה ומחקר** — מצגות, חומר מודפס וסרטונים באמהרית; שותפות במחקרים על שכיחות סוכרת וגורמי סיכון קרדיווסקולריים
 
 ## למי מיועד?
 
-- כל אדם יוצא אתיופיה (כולל דור 2 ו-3) הזקוק לליווי בריאותי
-- בני משפחה המלווים מטופל
-- אנשי מקצוע מערכת הבריאות הזקוקים לתיווך תרבותי
+- כל אדם יוצא אתיופיה שנזקק למתורגמן בפגישה רפואית — או המטפל שלו
+- מטופלים ומתמודדים במוסדות בריאות הנפש והגמילה, ומשפחותיהם
+- אנשי מקצוע ומוסדות שרוצים להטמיע את שירות התרגום
 
 ## איך פונים?
 
+- **תרגום רפואי, 24/7**: 04-6331877
+- **משרד וגישור** (חדרה): 04-6211891
+- אימייל: tenebriut@tene-briut.org.il
 - אתר: [tene-briut.org.il](https://www.tene-briut.org.il)
-- אימייל: info@tene-briut.org.il
-- סניפים פעילים: רחובות (מטה), ירושלים, נתניה, ראשון לציון, באר שבע, חיפה
-- שיחת-טלפון ראשונה ללא עלות; הליווי חינמי לזכאים
+- כתובת: קומבה 10/10, ת.ד. 3058, חדרה 38130
+
+*(כל הפרטים נבדקו מול אתר העמותה בדצמבר 2026. בתפריט האתר מופיע גם מוקד תמיכה טלפוני באמהרית, אך עמוד התוכנית אינו נגיש, ולכן איננו מפרסמים לו מספר או שעות.)*
 
 ## ראו גם
 
@@ -89,28 +108,34 @@ export const ORGS: OrgEntry[] = [
 `,
       en: `## About
 
-Tene Briut is an NGO dedicated to advancing the health of the Ethiopian-Israeli community. It runs Israel's only Cultural Health Navigators team at this scale — Amharic/Tigrinya-speaking professionals operating across nearly every HMO, hospital, and community-health basket in the country.
+Tene Briut is an association promoting the health of Ethiopian Israelis, with its office in Hadera. In its own words, it promotes "culturally appropriate outreach for the prevention, detection and treatment of chronic disease, through Ethiopian-Israeli health professionals and together with the community". It began as a project and became an independent association in 2007.
 
-## Main programs
+**What to know before you call: this is not a clinic.** It has no doctors or psychologists who treat callers, and no medical advice line. It does the thing that is missing around the treatment — it makes that treatment available in the language you speak.
 
-- **Cultural Health Navigators** — patient accompaniment in HMOs and hospitals, cultural-linguistic mediation
-- **Medical translation service** — real-time Amharic/Tigrinya/Hebrew at appointments and complex procedures
-- **Chronic disease prevention** — diabetes, hypertension, obesity — community-level early detection
-- **Mental health** — community counseling, training for helping professions
-- **Women's health** — fertility, pregnancy, family-violence prevention
+## Main programmes
+
+- **"Kol LaBriut"** — telephone medical interpretation, **04-6331877, 24 hours a day, all week**. Running since 2007, the first of its kind in Israel. Embedded through the clinician or institution, whose staff are trained in working with an interpreter
+- **Medical mediation service** — Amharic- and Tigrinya-speaking mediators who come **by prior arrangement** to government mental-health institutions and Ministry of Health addiction settings: psychiatric clinics and inpatient wards, psychiatric departments in general hospitals, detox inpatient units, and family-counselling centres. To arrange: 04-6211891
+- **Lectures and health days** — in the community and for health-system staff; regional health days
+- **Cooking and nutrition workshops** — built around the dietary change that followed immigration
+- **Radio programme** — on Radio REKA, Sundays at 14:30; Israeli Journalists Association prize, 2009
+- **Educational materials and research** — presentations, print and Amharic video; participation in research on diabetes prevalence and cardiovascular risk factors
 
 ## Who is it for?
 
-- Any Ethiopian-Israeli (including 2nd and 3rd generations) needing health navigation
-- Family members accompanying a patient
-- Healthcare professionals needing cultural mediation
+- Any Ethiopian Israeli who needs an interpreter at a medical appointment — or their clinician
+- Patients in mental-health and addiction settings, and their families
+- Professionals and institutions who want to adopt the interpretation service
 
 ## How to reach out
 
+- **Medical interpretation, 24/7**: 04-6331877
+- **Office and mediation** (Hadera): 04-6211891
+- Email: tenebriut@tene-briut.org.il
 - Website: [tene-briut.org.il](https://www.tene-briut.org.il)
-- Email: info@tene-briut.org.il
-- Active branches: Rehovot (HQ), Jerusalem, Netanya, Rishon LeZion, Beersheba, Haifa
-- First consultation is free; navigation is free for eligible community members
+- Address: Kumba 10/10, PO Box 3058, Hadera 38130
+
+*(All details checked against the association's site in December 2026. Their navigation also names an Amharic telephone support line, but its page is unreachable, so we publish no number or hours for it.)*
 
 ## See also
 
@@ -121,28 +146,33 @@ Tene Briut is an NGO dedicated to advancing the health of the Ethiopian-Israeli 
 `,
       am: `## ስለ ድርጅቱ
 
-ቴኔ ብሪዩት የኢትዮጵያ-እስራኤል ማህበረሰብ ጤናን ለማራመድ የተወሰነ መንግስታዊ ያልሆነ ድርጅት ነው። በዚህ ስፋት ብቻ የእስራኤል የባህል ጤና አማካሪዎች ቡድን ያለው ብቸኛ ድርጅት ነው — በሁሉም የኤች.ኤም.ኦ፣ ሆስፒታሎችና የማህበረሰብ ጤና ቅርጫቶች የሚሰሩ አማርኛ/ትግርኛ ተናጋሪ ባለሙያዎች።
+ቴኔ ብሩት የኢትዮጵያ-እስራኤላውያንን ጤና ለማሳደግ የተቋቋመ ማህበር ሲሆን ጽሕፈት ቤቱ በሐዴራ ነው። በ2007 ራሱን የቻለ ማህበር ሆነ።
+
+**ከመደወል በፊት የሚታወቅ፦ ይህ ክሊኒክ አይደለም።** ለደዋዮች የሚያክሙ ሐኪሞች ወይም ሳይኮሎጂስቶች የሉትም፣ የሕክምና ምክር ስልክም የለውም። የሚያደርገው በሕክምናው ዙሪያ የሚጎድለውን ነገር ነው — ሕክምናውን በሚናገሩት ቋንቋ ያቀርባል።
 
 ## ዋና ፕሮግራሞች
 
-- **የባህል ጤና አማካሪዎች** — በኤች.ኤም.ኦና በሆስፒታሎች ታካሚዎችን ማጀብ፣ የባህል-ቋንቋ ድልድይ መሆን
-- **የህክምና ትርጉም አገልግሎት** — በምክክሮችና በውስብስብ ሂደቶች ላይ በቅጽበት አማርኛ/ትግርኛ/ዕብራይስጥ
-- **ሥር-ሰደድ በሽታ መከላከል** — ስኳር በሽታ፣ የደም ግፊት፣ ውፍረት — በማህበረሰብ ደረጃ ቀደም ብሎ መለየት
-- **የአዕምሮ ጤና** — የማህበረሰብ ምክክርና ለድጋፍ ሙያዎች ሥልጠና
-- **የሴቶች ጤና** — የመውለድ፣ እርግዝና፣ የቤተሰብ ብጥብጥ መከላከል
+- **"ቃል ለጤና"** — የሕክምና የስልክ ትርጉም፣ **04-6331877፣ በቀን 24 ሰዓት በሳምንቱ ሁሉ**። ከ2007 ጀምሮ ይሰራል
+- **የሕክምና አስማሚነት አገልግሎት** — የአማርኛ እና የትግርኛ አስማሚዎች **በቅድሚያ በመቀጠር** ወደ መንግሥታዊ የአዕምሮ ጤና ተቋማት እና የሱስ ሕክምና ክፍሎች ይመጣሉ። ለመቀጠር: 04-6211891
+- **ትምህርቶች እና የጤና ቀኖች** — በማህበረሰቡ ውስጥ እና ለጤና ሠራተኞች
+- **የምግብ ሥራ እና የአመጋገብ ወርክሾፖች**
+- **የሬዲዮ ፕሮግራም** — በሬዲዮ ሬቃ፣ እሑድ 14:30
+- **የማስተማሪያ ቁሳቁሶች እና ምርምር** — በአማርኛ ማቅረቢያዎች፣ ህትመት እና ቪዲዮ
 
 ## ለማን ነው?
 
-- ማንኛውም የኢትዮጵያ-እስራኤላዊ (ዘር 2 እና 3 ጨምሮ) የጤና አጃቢ የሚያስፈልገው
-- ታካሚን የሚያጅቡ የቤተሰብ አባላት
-- የባህል ድልድይ የሚያስፈልጋቸው የጤና ባለሙያዎች
+- በሕክምና ቀጠሮ አስተርጓሚ የሚያስፈልገው ማንኛውም የኢትዮጵያ-እስራኤላዊ — ወይም ሐኪሙ
+- በአዕምሮ ጤና እና በሱስ ሕክምና ተቋማት ውስጥ ያሉ ታካሚዎች እና ቤተሰቦቻቸው
 
 ## እንዴት እንደሚደርሱ
 
+- **የሕክምና ትርጉም፣ 24/7**: 04-6331877
+- **ጽሕፈት ቤት እና አስማሚነት** (ሐዴራ): 04-6211891
+- ኢሜይል፦ tenebriut@tene-briut.org.il
 - ድረ-ገጽ፦ [tene-briut.org.il](https://www.tene-briut.org.il)
-- ኢሜይል፦ info@tene-briut.org.il
-- ንቁ ቅርንጫፎች፦ ሬሆቮት (ዋና መሥሪያ ቤት)፣ ኢየሩሳሌም፣ ነታንያ፣ ሪሾን ለጽዮን፣ ቤርሼባ፣ ሐይፋ
-- የመጀመሪያ ምክክር ነጻ ነው፤ አጃቢነት ለብቁዎች ነጻ ነው
+- አድራሻ፦ ኩምባ 10/10፣ ፖ.ሳ.ቁ. 3058፣ ሐዴራ 38130
+
+*(ሁሉም ዝርዝሮች በታኅሣሥ 2026 ተረጋግጠዋል።)*
 
 ## ይህንንም ይመልከቱ
 
