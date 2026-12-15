@@ -5898,9 +5898,11 @@ Year 1: full amount | Year 2: 75% | Year 3: 50% | After 36 months: ends.
 
 1. פנו ל-**אגף שיקום** (משרד הביטחון) תוך 90 יום מהשחרור: rehab.mod.gov.il
 2. עבור PTSD: פנו ליחידת בריאות הנפש של ביה"ח הצבאי
-3. לייעוץ מקדמי: **ותיקי צה"ל** — 03-7381111
+3. לייעוץ מקדמי: **ותיקי צה"ל**
 
-📞 אגף שיקום: 03-7381111
+📞 אגף שיקום: 03-7776777
+
+> **תיקון:** כאן נכתב המספר 03-7776777, ומיוחס גם ל"אגף שיקום" וגם ל"ותיקי צה"ל" — שני גופים שונים, מספר אחד. המספר הזה אינו מופיע בשום פרסום של אגף שיקום. מוקד השירות של האגף הוא **03-7776777**, כפי שהוא מופיע בחוברת [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) של האגף עצמו (נבדק 15.12.2026). כל-זכות מפרסמת גם את הקיצור 8150*. ל"ותיקי צה"ל" לא מצאנו מספר, ולכן לא מפורסם כאן מספר בשמו.
 
 כאן נכתב "ניצן — תמיכה בנפגעי טראומה: 1201". שלוש שגיאות בשורה אחת, וכולן הוסרו: **אגודת ניצן** היא אבחון וטיפול בלקויות למידה וקשב ([nitzan-israel.org.il](https://nitzan-israel.org.il), נבדק 13.12.2026), היא אינה עוסקת בטראומה, ו-1201 הוא המספר של ער"ן.
 
@@ -5927,7 +5929,9 @@ The Affirmative Representation Law requires preference for Ethiopian-Israelis in
 
 Soldiers who developed PTSD during service qualify for IDF disability recognition, including monthly pension, rehabilitation, and full medical coverage.
 
-📞 Rehabilitation Division: 03-7381111`,
+📞 Rehabilitation Division: 03-7776777
+
+> **Correction:** this page gave 03-7776777, and attributed it both to the Rehabilitation Division and to "IDF Veterans" — two different bodies, one number. That number appears in no Rehabilitation Division publication. The division's service centre is **03-7776777**, as printed in its own booklet [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) (checked 15.12.2026). Kol Zchut also publishes the short code *8150. We found no number for "IDF Veterans", so none is published here under that name.`,
       am: `## የቅናሽ ድጎማ
 
 2-3 ዓመት አገልጋዮች: 60,000–80,000 ሺ"ል
@@ -5941,7 +5945,7 @@ Soldiers who developed PTSD during service qualify for IDF disability recognitio
 
 በጦርነት ወቅት PTSD ያጠቃቸው ወታደሮች ወርሃዊ ካሳ ያገኛሉ።
 
-📞 03-7381111`,
+📞 03-7776777`,
     },
   },
 
@@ -6924,7 +6928,7 @@ Dedicated assistance tracks for olim exist and vary by date of aliyah and status
 | חודש 1 | בדקו זכאות לאגף שיקום |
 | חודש 3 | בדיקת נסיבות לפיצויים |
 
-📞 BTL: 08-6709709 | אגף שיקום: 03-7381111`,
+📞 BTL: 08-6709709 | אגף שיקום: 03-7776777`,
       en: `## On Discharge Day
 
 A discharged IDF soldier receives a "discharge certificate" — a critical document. Don't lose it.
@@ -6939,12 +6943,12 @@ A discharged IDF soldier receives a "discharge certificate" — a critical docum
 
 **Rehabilitation grant**: soldiers who developed medical issues during service (back, head injury, PTSD) — apply to the Rehabilitation Division within 1 year.
 
-📞 BTL: 08-6709709 | Rehabilitation Division: 03-7381111`,
+📞 BTL: 08-6709709 | Rehabilitation Division: 03-7776777`,
       am: `## ቀዳሚ ቀን
 
 ቢቲኤልን ይመዝገቡ — 30 ቀን ዝቅ ያለ ጥቅሞቸ ይፈቀዳቸዋል።
 
-📞 08-6709709 | 03-7381111`,
+📞 08-6709709 | 03-7776777`,
     },
   },
   {

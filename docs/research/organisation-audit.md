@@ -93,20 +93,78 @@ agent `tedros-site-checker`.
 
 ---
 
+## The third sweep (TED-203, 15.12.2026)
+
+The list TED-201 left behind is closed. Two of its three items were worse than
+recorded.
+
+### Sigd ceremonies in the city guides — twelve, not four
+
+TED-201 named four. There were **twelve**, across three locales: Netanya,
+Be'er Sheva, Kiryat Malachi, Lod, Ramla, Rishon LeZion, Petah Tikva, Ashdod,
+Hadera, Kiryat Gat, Rehovot, Bat Yam and Or Yehuda. Each named a venue, an
+organising body, and in four cases an attendance figure.
+
+None of it had a source. **And this project had already written the rule it
+breaks.** `app/lib/heritage/sigd.server.ts` states that as of 5.11.2026 no
+municipal publication for 5787 was found, sets the standard that an event is
+listed only when the organiser published it with a link and a check date, and
+says in as many words why a venue a website invented is dangerous: somebody
+takes a day of their own leave and drives their children to another city on the
+strength of a row in a table.
+
+The city guides were the surviving instance of the defect the heritage layer
+had already diagnosed and fixed. Six of the twelve credited IAEJ branches —
+the same branches TED-201 had already shown cannot be verified. Local reporting
+puts the Kiryat Malachi ceremony at the Torat Or synagogue, not at the park this
+site named, so one of the twelve was not merely unsourced but contradicted.
+
+All twelve are withdrawn in writing and point to `/heritage/sigd/events-2026`.
+
+| Also found                                          | Result                                                                                                                                                            |
+| --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **08-648-9090**, "ועד הקהילה האתיופית-ישראלית בנגב" | **Withdrawn.** Published beside an invented venue, for a committee with no published source. It was never on the "not checked" list because nobody had noticed it |
+
+### 03-7381111 — one number, two bodies
+
+Published as both "אגף שיקום" (Ministry of Defence) and "ותיקי צה"ל", ten times
+across two files and three locales.
+
+| Claim                                  | Source checked                                                                                                          | Result                                                                             |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| 03-7381111                             | The division's own booklet, [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) | **Withdrawn.** The number does not appear in it. The booklet prints **03-7776777** |
+| Rehabilitation Division service centre | Same booklet, extracted and searched 15.12.2026                                                                         | **03-7776777 confirmed.** Kol Zchut also publishes the short code \*8150           |
+| "ותיקי צה"ל" phone                     | —                                                                                                                       | **No number found.** None is published under that name now                         |
+
+### The health figures — two named studies that do not exist
+
+| Claim                                                                                        | Source checked                             | Result                                                                                                                                                                           |
+| -------------------------------------------------------------------------------------------- | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 35% anxiety / 18% passive suicidal ideation / 12% substance use, from "בריאות נפש נוער 2024" | Ministry of Health publications and search | **Withdrawn.** No study by that name. The 35% also shipped as structured data whose `source.url` was the ministry's **department index** — a homepage standing in for a citation |
+| Alcohol 40% higher / cannabis 22% vs 14%, from "JDC-Ashalim and ENP research"                | Both organisations' publications           | **Withdrawn.** Neither study nor figure found. The real literature is mixed: some studies find higher use, others no significant difference                                      |
+
+### Checked, and documented data was found instead
+
+The withdrawals left the youth mental-health page without figures, so it now
+carries figures that can be opened and read, from the **Knesset Research and
+Information Center**, _נתונים על מצב הבריאות של יוצאי אתיופיה_, 10.7.2024
+([PDF](https://fs.knesset.gov.il/globaldocs/MMM/e0e08b83-2fcf-ee11-815f-005056aac6c3/2_e0e08b83-2fcf-ee11-815f-005056aac6c3_11_20620.pdf),
+extracted and read 15.12.2026):
+
+- Age-adjusted suicide rate among Ethiopian-born residents aged 15+, 2018–2020:
+  **17.0 per 100,000**, against 6.9 among Jews and others excluding immigrants
+  and 11.2 among former-Soviet immigrants. Falling from 32.7 in 2011.
+- 2023 psychiatric admissions: **904 for Ethiopian Israelis, 3.8%** of all
+  admissions against roughly 2% of the population — down from 4.4% in 2019.
+
+These are community-wide, not youth-specific. No youth-specific anxiety figure
+for this community was found, and none is published.
+
 ## Still not checked
 
-Found during the TED-201 sweep and left for a later pass, named rather than
-left ambiguous:
-
-- **35% of Ethiopian-Israeli teenagers report moderate-severe anxiety (vs 22%)**
-  and **22% cannabis use among young men (vs 14%)** — both in
-  `health/conditions.server.ts`, both attributed to Ministry of Health and
-  JDC-Ashalim research that has not been opened.
-- **03-7381111**, published as both "אגף שיקום" and "ותיקי צה"ל" — two
-  different bodies, one number. mod.gov.il refused the check.
-- The event-organiser claims that survive in the city guides: "organised by
-  IAEJ Rishon and city hall", and the equivalents for Petah Tikva, Ashdod and
-  Rehovot.
+- Six older corrections whose debunk wording sits far enough from the phrase it
+  retires that `content-claims.test.ts` needs a 900-character window to see it.
+  Moving the wording closer would let the window tighten.
 
 ## What this suggests about the next sweep
 

@@ -55,6 +55,40 @@ interface RetiredClaim {
 }
 
 const RETIRED_CLAIMS: readonly RetiredClaim[] = [
+  // ── TED-203 ───────────────────────────────────────────────────────────
+  //
+  // The third sweep closed the "still not checked" list TED-201 left behind.
+  // Two of the three items were worse than recorded: not four Sigd ceremonies
+  // but twelve, in three locales, and the health figures were attributed to
+  // named studies that do not exist.
+  {
+    label: "a Sigd ceremony venue, organiser or attendance figure in a city guide",
+    pattern:
+      /פארק ספיר, נתניה|גן לוסיא|גן תל יצחק|Tel Yitzhak Park|גן השלום, רמת אשכול|Gan HaShalom, Ramat Eshkol|גן הפעמון|Gan HaPa'amon|אמפיתאטרון גן החיות|Gan HaHayot|גן לאומי אשדוד-יד|Ashdod-Yad National Park|גן הלאומי חדרה|Hadera National Park|פארק ויצמן|Weizmann Park|ELEM תל-אביב|ELEM Tel Aviv|1,200 משתתפים|1,200 participants|800 משתתפים|800 participants|500 משתתפים|500 participants/,
+    why: "twelve city guides asserted a venue, an organising body and sometimes an attendance count for a local Sigd ceremony, with no source — while this project's own Sigd events page states that as of 5.11.2026 no municipal publication for 5787 was found, and sets the rule that an event is listed only when the organiser published it. Six credited IAEJ branches that TED-201 had already shown cannot be verified. Local reporting puts the Kiryat Malachi ceremony at the Torat Or synagogue, not at the park this site named",
+  },
+  {
+    label: "08-648-9090 as a Negev community committee number",
+    pattern: /08-648-9090/,
+    why: "published beside an invented Sigd venue as the contact for a committee whose existence has no published source. A directory entry is the dangerous form: a reader does not evaluate it, they dial it",
+  },
+  {
+    label: "03-7381111 as the Rehabilitation Division or IDF Veterans number",
+    pattern: /03-7381111/,
+    why: 'one number was published as two different bodies, "אגף שיקום" and "ותיקי צה"ל". It appears in no Rehabilitation Division publication; the division\'s own booklet (injuredsoldierheb.pdf, checked 15.12.2026) prints 03-7776777, and Kol Zchut publishes the short code *8150. It was live in ten places across two files',
+  },
+  {
+    label: 'the Ministry of Health "Youth Mental Health 2024" study',
+    pattern:
+      /בריאות נפש נוער 2024|Youth Mental Health 2024|35%\*\* ממתבגרים|35% of Ethiopian-Israeli teenagers|מחשבות אובדניות פסיביות/,
+    why: "no study by that name exists and none of its three figures (35% anxiety, 18% passive suicidal ideation, 12% substance use) appears in any ministry publication. The figure also shipped as structured data with a source URL that pointed at the ministry's department index — a homepage standing in for a citation",
+  },
+  {
+    label: "the JDC-Ashalim and ENP substance-use figures",
+    pattern:
+      /גבוהים ב-40% בגברים|40% higher in men aged|22% מהצעירים מהקהילה משתמשים|22% of young community men/,
+    why: "neither study nor figure appears in any publication by JDC-Ashalim or ENP. The literature that does exist is mixed — some studies find higher use, others no significant difference — so one number presented as settled was misleading",
+  },
   // ── TED-199 ───────────────────────────────────────────────────────────
   //
   // TED-197 rewrote the Tene Briut pages that a phone-number ticket happened

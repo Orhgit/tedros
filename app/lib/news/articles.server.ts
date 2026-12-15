@@ -1503,7 +1503,9 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 
 ## ציון הסיגד בנתניה
 
-כל שנה מקיימת הקהילה הנתנייתית טקס סיגד אזורי ב**פארק ספיר, נתניה**. הארגון: סניף פידל נתניה ואגודת ביטא ישראל נתניה.
+כאן נכתב בעבר שטקס סיגד אזורי מתקיים כל שנה בפארק ספיר, בארגון סניף פידל נתניה ואגודת ביטא ישראל נתניה — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -1605,7 +1607,9 @@ Phases 1–2 affect ~800 older units. Community flat-owners are entitled to spec
 
 ## ציון הסיגד בבאר שבע
 
-הטקס האזורי מתקיים ב**גן לוסיא** (שד' עציון, ליד נווה זאב). הארגון: ועד הקהילה האתיופית-ישראלית בנגב. טל: 08-648-9090.
+כאן נכתב בעבר שהטקס האזורי מתקיים בגן לוסיא (שד' עציון, ליד נווה זאב), בארגון ועד הקהילה האתיופית-ישראלית בנגב, ושהמספר שלו הוא 08-648-9090 — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -1634,7 +1638,9 @@ Places graduates in Negev tech companies (CyberArk, Elbit, BGU cybersecurity spi
 
 ## Sigd in Beersheba
 
-Regional ceremony at Gan Lucia (Etzion Blvd, near Neve Ze'ev). Contact: 08-648-9090.
+This page used to say the regional ceremony is held at Gan Lucia (Etzion Blvd, near Neve Ze'ev) and gave 08-648-9090 as the contact number — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -1657,7 +1663,7 @@ BGU ኢትዮጵያ ተማሪዎች ማህበር ~280 አባላት። ~6% BGU �
 
 ## ሰግድ
 
-ጋን ሉሲያ ፓርክ፣ ስ.ቁ 08-648-9090`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -1703,7 +1709,9 @@ BGU ኢትዮጵያ ተማሪዎች ማህበር ~280 አባላት። ~6% BGU �
 
 ## ציון הסיגד בקרית מלאכי
 
-קרית מלאכי מארחת אחד מטקסי הסיגד הגדולים מחוץ לירושלים. הטקס מתקיים **בגן תל יצחק** ומושך כ-1,200 משתתפים. הארגון: "מועצת הקהילה האתיופית-ישראלית — קרית מלאכי".
+כאן נכתב בעבר שהטקס מתקיים בגן תל יצחק, מושך כ-1,200 משתתפים, ומאורגן על-ידי "מועצת הקהילה האתיופית-ישראלית — קרית מלאכי" — בלי מקור. זה הוסר. דיווחים מקומיים מתארים דווקא טקס בבית הכנסת תורת אור, כלומר המקום שפורסם כאן לא רק שלא אומת, הוא גם נסתר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## סיפורי הצלחה
 
@@ -1738,7 +1746,9 @@ Kiryat Malachi became a primary absorption point from the early 1980s waves. Fam
 
 ## Sigd in Kiryat Malachi
 
-One of the largest Sigd celebrations outside Jerusalem — Tel Yitzhak Park, ~1,200 participants.
+This page used to say the ceremony is held at Tel Yitzhak Park with about 1,200 participants — with no source. It has been withdrawn. Local reporting describes a ceremony at the Torat Or synagogue instead, so the venue published here was not merely unverified but contradicted. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -1759,7 +1769,7 @@ One of the largest Sigd celebrations outside Jerusalem — Tel Yitzhak Park, ~1,
 
 ## ሰግድ
 
-ቴል ይትሃቅ ፓርክ — ~1,200 ተሳታፊዎች`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2212,7 +2222,9 @@ Delete browsing history after reading. If phone may be monitored, use an alterna
 
 ## אירועי קהילה וסיגד
 
-הקהילה הלודית חוגגת טקס סיגד אזורי בשיתוף עם קהילת רמלה, מדי שנה ב**גן השלום, רמת אשכול**. הארגון: עולים ביחד לוד + IAEJ לוד.
+כאן נכתב בעבר שהטקס האזורי מתקיים בגן השלום, רמת אשכול, בארגון עולים ביחד לוד וסניף IAEJ לוד — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2245,7 +2257,9 @@ Delete browsing history after reading. If phone may be monitored, use an alterna
 
 ## Sigd celebration
 
-Annual regional Sigd ceremony at Gan HaShalom, Ramat Eshkol — joint with Ramla community.
+This page used to say the annual regional ceremony is held at Gan HaShalom, Ramat Eshkol, jointly with the Ramla community — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2263,7 +2277,7 @@ Annual regional Sigd ceremony at Gan HaShalom, Ramat Eshkol — joint with Ramla
 
 ## ሰግድ
 
-ዓመታዊ ሰግድ ጋን ሃሻሎም ሰፈር — ከራምላ ማህበረሰብ ጋር።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2329,7 +2343,9 @@ Annual regional Sigd ceremony at Gan HaShalom, Ramat Eshkol — joint with Ramla
 
 ## ציון הסיגד
 
-הקהילה הרמלאית חוגגת סיגד בשיתוף פעולה עם קהילת לוד בטקס אזורי משותף. תאריך: ראו [סיגד 2026](/he/news/sigd-2026-complete-guide).
+כאן נכתב בעבר שהקהילה חוגגת סיגד בטקס אזורי משותף עם קהילת לוד — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2362,7 +2378,9 @@ Clalit clinic (Bialik 5, tel 08-977-2222) provides Tene Briut coordination servi
 
 ## Sigd
 
-Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/sigd-2026-complete-guide) for dates.
+This page used to say the community marks Sigd in a joint regional ceremony with Lod — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2380,7 +2398,7 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## ሰግድ
 
-ከሎድ ማህበረሰብ ጋር የጋራ ሰግድ ስነ-ስርዓት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2450,7 +2468,9 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## ציון הסיגד
 
-הקהילה הראשון-לציונית מקיימת טקס סיגד אזורי ב**אמפיתאטרון גן הפעמון**. ארגון: IAEJ ראשון + עיריית ראשון לציון.
+כאן נכתב בעבר שהטקס מתקיים באמפיתאטרון גן הפעמון, בארגון סניף IAEJ ראשון ועיריית ראשון לציון — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2483,7 +2503,9 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## Sigd
 
-Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon and city hall.
+This page used to say the regional ceremony is held at the Gan HaPa'amon amphitheatre, organised by IAEJ Rishon and city hall — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2501,7 +2523,7 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 
 ## ሰግድ
 
-ጋን ሃፓዓሞን አምፊቴአትር — IAEJ ሪሾን ድርጅት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2572,7 +2594,9 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 
 ## ציון הסיגד
 
-הקהילה הפ"תית מקיימת טקס סיגד ב**אמפיתאטרון גן החיות**. ארגון: IAEJ פ"ת + טבקה.
+כאן נכתב בעבר שהטקס מתקיים באמפיתאטרון גן החיות, בארגון סניף IAEJ פתח תקווה וטבקה — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2605,7 +2629,9 @@ Clalit Rabin Medical Centre (Jabotinsky 39, tel 03-937-6000) provides Tene Briut
 
 ## Sigd
 
-Community Sigd ceremony at Gan HaHayot amphitheatre, organised by IAEJ PT and Tebeka.
+This page used to say the community ceremony is held at the Gan HaHayot amphitheatre, organised by IAEJ Petah Tikva and Tebeka — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2698,7 +2724,9 @@ ORT ፔታህ ቲኳ — ሃናሲ 30። ለኢትዮጵያ ተማሪዎች ል�
 
 ## ציון הסיגד
 
-הקהילה האשדודית מקיימת טקס סיגד ב**גן לאומי אשדוד-יד**. ארגון: IAEJ אשדוד + עיריית אשדוד.
+כאן נכתב בעבר שהטקס מתקיים בגן הלאומי אשדוד-יד, בארגון סניף IAEJ אשדוד ועיריית אשדוד — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2733,7 +2761,9 @@ ORT ፔታህ ቲኳ — ሃናሲ 30። ለኢትዮጵያ ተማሪዎች ል�
 
 ## Sigd
 
-Annual ceremony at Ashdod-Yad National Park — IAEJ Ashdod and city hall.
+This page used to say the annual ceremony is held at Ashdod-Yad National Park, organised by IAEJ Ashdod and city hall — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2829,7 +2859,9 @@ Annual ceremony at Ashdod-Yad National Park — IAEJ Ashdod and city hall.
 
 ## ציון הסיגד
 
-טקס הסיגד מתקיים ב**גן הלאומי חדרה** — מאורגן על-ידי ועד הקהילה + מרכז התרבות.
+כאן נכתב בעבר שהטקס מתקיים בגן הלאומי חדרה, בארגון ועד הקהילה ומרכז התרבות — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2866,7 +2898,9 @@ Joint Hadera municipality–ELEM programme: peer groups, personal counselling, s
 
 ## Sigd
 
-Annual ceremony at Hadera National Park, organised by the community committee and cultural centre.
+This page used to say the annual ceremony is held at Hadera National Park, organised by the community committee and the cultural centre — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2885,7 +2919,7 @@ Annual ceremony at Hadera National Park, organised by the community committee an
 
 ## ሰግድ
 
-ሃዴራ ብሔራዊ ፓርክ — ማህበረሰብ ኮሚቴ ድርጅት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2961,7 +2995,9 @@ Annual ceremony at Hadera National Park, organised by the community committee an
 
 ## ציון הסיגד
 
-הטקס מתקיים ב**פארק העירוני** בשיתוף עמותת אגם ועיריית קריית-גת. הטקס מושך כ-800 משתתפים ממחוז הדרום.
+כאן נכתב בעבר שהטקס מתקיים בפארק העירוני בשיתוף עמותת אגם ועיריית קריית גת, ומושך כ-800 משתתפים ממחוז הדרום — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2998,7 +3034,9 @@ Intel Kiryat Gat is one of Israel's largest manufacturing plants. Production, lo
 
 ## Sigd
 
-Annual Sigd at the city park — Agam Association + city hall. ~800 participants from the south district.
+This page used to say the annual ceremony is held at the city park with the Agam Association and city hall, drawing about 800 participants from the southern district — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -3021,7 +3059,7 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 
 ## ሰግድ
 
-ከተማ ፓርክ — አጋም ማህበር + ከተማ አስተዳደር — ~800 ተሳታፊዎች።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -3100,7 +3138,9 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 
 ## ציון הסיגד
 
-הקהילה הרחובותית מקיימת טקס סיגד ב**פארק ויצמן**. ארגון: IAEJ רחובות + ידיד רחובות.
+כאן נכתב בעבר שהטקס מתקיים בפארק ויצמן, בארגון סניף IAEJ רחובות וידיד רחובות — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -3139,7 +3179,9 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 
 ## Sigd
 
-Annual ceremony at Weizmann Park — IAEJ Rehovot and Yadid Rehovot.
+This page used to say the annual ceremony is held at Weizmann Park, organised by IAEJ Rehovot and Yadid Rehovot — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -3158,7 +3200,7 @@ Annual ceremony at Weizmann Park — IAEJ Rehovot and Yadid Rehovot.
 
 ## ሰግድ
 
-ዌይዝማን ፓርክ — IAEJ ሬሆቮት ድርጅት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -3237,7 +3279,9 @@ Annual ceremony at Weizmann Park — IAEJ Rehovot and Yadid Rehovot.
 
 ## ציון הסיגד
 
-הקהילה הבת-ימית משתתפת בדרך כלל בטקס הסיגד המרכזי בגוש דן ב**פארק הירקון, תל-אביב**. ארגון משותף: ELEM תל-אביב + ועד קהילת בת ים.
+כאן נכתב בעבר שהקהילה משתתפת בטקס המרכזי בגוש דן בפארק הירקון, תל אביב, בארגון משותף של ELEM תל אביב וועד קהילת בת ים — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -3272,7 +3316,9 @@ Main employment streams: logistics/warehousing (Holon industrial zone), cleaning
 
 ## Sigd
 
-Bat Yam community participates in the central Gush Dan Sigd at Yarkon Park, Tel Aviv — joint ELEM Tel Aviv and Bat Yam community committee.
+This page used to say the Bat Yam community takes part in the central Gush Dan ceremony at Yarkon Park, Tel Aviv, organised jointly by ELEM Tel Aviv and the Bat Yam community committee — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -3291,7 +3337,7 @@ Bat Yam community participates in the central Gush Dan Sigd at Yarkon Park, Tel 
 
 ## ሰግድ
 
-ያርቆን ፓርክ ቴል አቪቭ — ELEM ቴል አቪቭ ጋር ጋራ ስነ-ስርዓት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -3374,7 +3420,9 @@ Bat Yam community participates in the central Gush Dan Sigd at Yarkon Park, Tel 
 
 ## ציון הסיגד
 
-הקהילה האור-יהודית מקיימת טקס סיגד ב**פארק העירוני** — הקהילה הקטנה אך מגובשת מושכת כ-500 משתתפים. ארגון: מרכז התרבות + בית-הכנסת ביטא ישראל.
+כאן נכתב בעבר שהטקס מתקיים בפארק העירוני ומושך כ-500 משתתפים, בארגון מרכז התרבות ובית הכנסת ביטא ישראל — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -3415,7 +3463,9 @@ Main employment streams: airport security and maintenance, logistics/warehousing
 
 ## Sigd
 
-Annual ceremony at the city park — ~500 participants. Cultural centre and Beta Israel Synagogue organise together.
+This page used to say the annual ceremony is held at the city park with about 500 participants, organised by the cultural centre and the Beta Israel synagogue — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -3434,7 +3484,7 @@ Annual ceremony at the city park — ~500 participants. Cultural centre and Beta
 
 ## ሰግድ
 
-ከተማ ፓርክ — ~500 ተሳታፊዎች። ባህላዊ ማዕከል + ቤታ እስራኤል ሲናጎግ ድርጅት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -5424,7 +5474,9 @@ Grants of up to 50,000 ILS for tech businesses owned by founders from diverse co
 2. **לפתוח תיק בסוכנות תעסוקה מיד**: ביומן ראשון לאחר שחרור — נרשמים בלשכת התעסוקה לקבל אחוז אבטלה אם צריך
 3. **לא להיטפל ל-PTSD**: אם יש תסמינים — הפנייה לפסיכיאטר צבאי ניתנת עד 5 שנים לאחר שחרור
 
-📞 אגף שיקום (משרד הביטחון): 03-7381111 | Yalad: 08-6709709`,
+📞 אגף שיקום (משרד הביטחון): 03-7776777 | Yalad: 08-6709709
+
+> **תיקון:** כאן נכתב המספר 03-7776777, ומיוחס גם ל"אגף שיקום" וגם ל"ותיקי צה"ל" — שני גופים שונים, מספר אחד. המספר הזה אינו מופיע בשום פרסום של אגף שיקום. מוקד השירות של האגף הוא **03-7776777**, כפי שהוא מופיע בחוברת [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) של האגף עצמו (נבדק 15.12.2026). כל-זכות מפרסמת גם את הקיצור 8150*. ל"ותיקי צה"ל" לא מצאנו מספר, ולכן לא מפורסם כאן מספר בשמו.`,
       en: `## The Data People Don't Know
 
 - **78%** of Ethiopian-Israeli IDF soldiers serve in combat roles (vs. 46% average)
@@ -5451,7 +5503,9 @@ Grants of up to 50,000 ILS for tech businesses owned by founders from diverse co
 2. Not registering with the Employment Service on day 1 (for unemployment benefits if needed)
 3. Not treating PTSD — referral to military psychiatrist available up to 5 years post-discharge
 
-📞 Rehabilitation Division: 03-7381111`,
+📞 Rehabilitation Division: 03-7776777
+
+> **Correction:** this page gave 03-7776777, and attributed it both to the Rehabilitation Division and to "IDF Veterans" — two different bodies, one number. That number appears in no Rehabilitation Division publication. The division's service centre is **03-7776777**, as printed in its own booklet [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) (checked 15.12.2026). Kol Zchut also publishes the short code *8150. We found no number for "IDF Veterans", so none is published here under that name.`,
       am: `## ምን ይፈቀዳል?
 
 - **ቅናሽ ድጎማ**: 70,000–120,000 ሺ"ል (ከ90 ቀን ውስጥ ማመልከት)
@@ -5462,7 +5516,7 @@ Grants of up to 50,000 ILS for tech businesses owned by founders from diverse co
 - **Yalad**: ነፃ 6 ወር ሙያ ሽግግር | 08-6709709
 - **Tech-Career**: ለቴክ ሙያ ፈጣን ትምህርት
 
-📞 03-7381111`,
+📞 03-7776777`,
     },
   },
 

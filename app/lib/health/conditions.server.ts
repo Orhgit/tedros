@@ -1643,10 +1643,23 @@ PPD ድክመት አይደለም — ሕክምና ይቻላል።
     body: {
       he: `## בריאות נפש נוער אתיופי
 
-מחקר ה**"בריאות נפש נוער 2024"** של משרד הבריאות מצא:
-- **35%** ממתבגרים יוצאי אתיופיה מדווחים על חרדה בינונית-קשה (לעומת 22% ממוצע)
-- **18%** מדווחים על מחשבות אובדניות פסיביות
-- **12%** ניסו סמים/אלכוהול בשנה החולפת
+כאן נכתבו בעבר שלושה נתונים: 35% חרדה בינונית-קשה, 18% מחשבות אובדניות פסיביות,
+ו-12% שימוש בסמים או אלכוהול, ומיוחסים למחקר בשם "בריאות נפש נוער 2024" של משרד
+הבריאות. הנתונים הוסרו. לא מצאנו מחקר בשם הזה, ולא מצאנו את שלושת הנתונים בשום פרסום
+של משרד הבריאות (נבדק 15.12.2026).
+
+מה שכן מתועד, ממקור שאפשר לפתוח ולקרוא, הוא מסמך מרכז המחקר והמידע של הכנסת "נתונים
+על מצב הבריאות של יוצאי אתיופיה" מ-10.7.2024, המתפרסם ב-knesset.gov.il/mmm. הקישור
+המלא אליו שמור בשדה המקור של הנתון בעמוד הזה.
+
+שיעור ההתאבדות בקרב ילידי אתיופיה בני 15 ומעלה בשנים 2018–2020 עמד על 17.0 ל-100,000,
+לעומת 6.9 בקרב יהודים ואחרים ללא עולים ו-11.2 בקרב עולי ברית המועצות לשעבר. יותר
+מכפליים. הכיוון הוא ירידה: מ-32.7 ל-100,000 בשנת 2011 ל-17.0 בשנת 2019. באשפוז
+פסיכיאטרי נרשמו ב-2023 תשע מאות וארבע קבלות ליוצאי אתיופיה, 3.8% מכלל הקבלות מול כ-2%
+באוכלוסייה; גם כאן הכיוון ירידה, מ-4.4% ב-2019.
+
+הנתונים האלה הם על הקהילה כולה, לא על נוער בלבד. נתון ייעודי על חרדה בנוער יוצא
+אתיופיה לא מצאנו, ולכן לא כתוב כאן.
 
 ## גורמי סיכון ייחודיים לקהילה
 
@@ -1686,7 +1699,13 @@ PPD ድክመት አይደለም — ሕክምና ይቻላል።
 📞 ער"ן: 1201 | ENP: 03-5368944`,
       en: `## Youth Mental Health in the Community
 
-Ministry of Health research (2024): 35% of Ethiopian-Israeli teenagers report moderate-severe anxiety (vs 22% average). 18% report passive suicidal thoughts. 12% used drugs/alcohol in the past year.
+Three figures stood here: 35% moderate-severe anxiety, 18% passive suicidal thoughts, and 12% substance use, attributed to a Ministry of Health study called "Youth Mental Health 2024". They have been withdrawn. No study by that name was found, and none of the three figures appears in any Ministry of Health publication (checked 15.12.2026).
+
+What is documented, in a source anyone can open, is the Knesset Research and Information Center data paper "Data on the health of Ethiopian Israelis", 10 July 2024, published at knesset.gov.il/mmm. The full link is kept in this page's source field for the figure.
+
+The age-adjusted suicide rate among Ethiopian-born residents aged 15 and over was 17.0 per 100,000 in 2018-2020, against 6.9 among Jews and others excluding immigrants and 11.2 among immigrants from the former Soviet Union. More than double, though falling from 32.7 in 2011. In 2023, 904 psychiatric admissions were recorded for Ethiopian Israelis, 3.8% of all admissions against roughly 2% of the population, down from 4.4% in 2019.
+
+These are community-wide figures, not youth-specific. We found no youth-specific anxiety figure for this community, so none is published here.
 
 ## Community-Specific Risk Factors
 
@@ -1711,25 +1730,36 @@ Tene Briut runs no youth service and employs no therapists, so do not look there
 📞 1201 | 03-5368944`,
       am: `## የወጣቶቸ አዕምሮ ጤና
 
-35% ኢትዮጵያ-እስራኤሎቸ ወጣቶቸ ጭንቀት ሪፖርት ያደርጋሉ።
+የ35% ጭንቀት ቁጥር ምንጭ ስለሌለው ተነስቷል። የተመዘገበው፦ በ2018–2020 በኢትዮጵያ ተወላጆች መካከል የራስን ሕይወት የማጥፋት ምጣኔ በ100,000 ሰዎች 17.0 ነበር — ከ6.9 ከእጥፍ በላይ (የክነሰት ምርምር ማዕከል፣ 10.7.2024)።
 
 ቴኔ ብሩት የወጣቶች አገልግሎት የለውም እና ቴራፒስቶች አይቀጥርም። የሚያደርገው ነገር ግን ጠቃሚ ነው፦ በቅድሚያ በመቀጠር ወደ ሳይካትሪ ክሊኒኮች እና ወደ ቤተሰብ ማማከር ማዕከላት የሚመጡ የአማርኛ እና የትግርኛ አስተርጓሚ-አስማሚዎች — 04-6211891። በቀጠሮ ጊዜ የስልክ ትርጉም: 04-6331877።
 
 📞 ER"AN: 1201 | ENP: 03-5368944`,
     },
     figures: [
+      // TED-203: this slot held "35% — Ethiopian-Israeli teenagers with
+      // moderate-severe anxiety", sourced to "Israeli Ministry of Health" with
+      // a URL pointing at the ministry's department index — a homepage standing
+      // in for a citation. No study by the name the body text gave exists, and
+      // the figure appears in no ministry publication (checked 15.12.2026). It
+      // is replaced by a figure that can be opened and read, from the Knesset
+      // Research and Information Center's July 2024 data paper.
       {
-        id: "youth-anxiety",
-        heading: { he: "חרדה בנוער", en: "Youth Anxiety Rate", am: "የወጣቶቸ ጭንቀት" },
-        figure: { he: "35%", en: "35%", am: "35%" },
+        id: "suicide-rate-ethiopian-born",
+        heading: {
+          he: "שיעור התאבדות",
+          en: "Suicide Rate",
+          am: "የራስን ሕይወት ማጥፋት ምጣኔ",
+        },
+        figure: { he: "17.0", en: "17.0", am: "17.0" },
         context: {
-          he: "מתבגרים יוצאי אתיופיה עם חרדה בינונית-קשה",
-          en: "Ethiopian-Israeli teenagers with moderate-severe anxiety",
-          am: "ሞዴሬት-ሲቪር ጭንቀት ያሏቸው",
+          he: "ל-100,000 בני 15+ ילידי אתיופיה, 2018–2020 — לעומת 6.9 בקרב יהודים ואחרים ללא עולים",
+          en: "per 100,000 Ethiopian-born aged 15+, 2018–2020 — against 6.9 among Jews and others excluding immigrants",
+          am: "በ100,000 የ15+ ኢትዮጵያ ተወላጆች፣ 2018–2020 — ከ6.9 ጋር ሲነጻጸር",
         },
         source: {
-          name: "Israeli Ministry of Health",
-          url: "https://www.gov.il/he/departments/ministry_of_health",
+          name: "מרכז המחקר והמידע של הכנסת — נתונים על מצב הבריאות של יוצאי אתיופיה",
+          url: "https://fs.knesset.gov.il/globaldocs/MMM/e0e08b83-2fcf-ee11-815f-005056aac6c3/2_e0e08b83-2fcf-ee11-815f-005056aac6c3_11_20620.pdf",
         },
         publishedYear: 2024,
       },
@@ -1758,10 +1788,15 @@ Tene Briut runs no youth service and employs no therapists, so do not look there
     body: {
       he: `## התמכרות בקהילה — המצב
 
-מחקרי **JDC-Ashalim** ו**ENP** מצאים:
-- שיעורי שימוש **באלכוהול** גבוהים ב-40% בגברים 18-30 מהקהילה
-- **קנאביס**: 22% מהצעירים מהקהילה משתמשים (לעומת 14% ממוצע)
-- גורמים: טראומה, אבטלה, חוסר שייכות, כאב רגשי לא מטופל
+כאן נכתבו בעבר שני נתונים: שימוש באלכוהול גבוה ב-40% בגברים 18–30, ו-22% שימוש
+בקנאביס לעומת 14% ממוצע, ומיוחסים ל"מחקרי JDC-Ashalim ו-ENP". שניהם הוסרו. לא מצאנו
+את המחקרים האלה ולא את הנתונים האלה בשום פרסום של אף אחד משני הארגונים (נבדק
+15.12.2026). מה שכן קיים הוא ספרות מחקרית מגוונת ולא חד-משמעית: חלק מהמחקרים מצאו
+שיעורי שימוש גבוהים יותר, ואחרים לא מצאו הבדל מובהק. לכתוב מספר אחד כאילו הוא מוסכם
+היה מטעה.
+
+מה שלא השתנה: הגורמים שהספרות כן מצביעה עליהם, טראומה, אבטלה, חוסר שייכות, וכאב רגשי
+שלא טופל. והשירותים למטה אמיתיים ובחינם.
 
 ## הבחנה: שימוש vs התמכרות
 
@@ -1793,7 +1828,9 @@ Tene Briut runs no youth service and employs no therapists, so do not look there
 📞 נט"ל: 1-800-363-363 (או 3362*) | אנוש: 02-5002180`,
       en: `## Addiction in the Community
 
-JDC-Ashalim and ENP research: alcohol use rates 40% higher in men aged 18-30. Cannabis: 22% of young community men use (vs 14% average). Causes: trauma, unemployment, lack of belonging, untreated emotional pain.
+Two figures stood here: alcohol use 40% higher among men aged 18-30, and 22% cannabis use against a 14% average, attributed to "JDC-Ashalim and ENP research". Both have been withdrawn. Neither the studies nor the figures appear in any publication by either organisation (checked 15.12.2026). The research literature that does exist is mixed: some studies find higher use, others find no significant difference. Publishing one number as settled was misleading.
+
+What has not changed: the drivers the literature does point to, which are trauma, unemployment, a lack of belonging, and untreated emotional pain. The services listed below are real and free.
 
 ## Free Detox Services
 
