@@ -6,6 +6,15 @@ import { resolve } from "node:path";
 const root = resolve(__dirname, "..");
 const read = (p: string) => readFileSync(resolve(root, p), "utf8");
 
+// A shell script's comments are prose, and this file's prose names the very
+// commands the code must not run. Checks about what the script *does* read
+// this instead.
+const codeLines = (p: string) =>
+  read(p)
+    .split("\n")
+    .filter((l) => !/^\s*#/.test(l))
+    .join("\n");
+
 // Every file that describes how this app is built, hosted or deployed.
 const INFRA_FILES = [
   "Dockerfile",
@@ -92,6 +101,21 @@ describe("the deploy can be undone (TED-205)", () => {
         new RegExp(`^${path.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`, "m"),
       );
     }
+  });
+
+  it("removes only the images it tagged, on a host it shares", () => {
+    // `docker image prune` is daemon-wide. This server also runs other
+    // projects, so pruning there deletes their untagged images as collateral.
+    // Comment lines are excluded on purpose: the script explains the rule in
+    // prose directly above the code, and the prose says the forbidden words.
+    expect(codeLines("scripts/deploy.sh")).not.toMatch(/docker image prune/);
+    expect(codeLines("scripts/deploy.sh")).toMatch(/docker rmi -f tedros:/);
+  });
+
+  it("does not move the latest tag off the image a rollback needs", () => {
+    // Retagging tedros:latest leaves the previous image untagged, and the
+    // first real deploy lost the only copy of the version it replaced.
+    expect(codeLines("scripts/deploy.sh")).not.toMatch(/docker tag/);
   });
 
   it("is executable, and is a valid shell script", () => {

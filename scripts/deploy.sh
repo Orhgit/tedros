@@ -252,7 +252,10 @@ echo "  checkout at $(git rev-parse --short=12 HEAD)"
 # 2. build the image under its own tag, so the previous one stays on disk
 echo "  building tedros:$SHA"
 docker build -q -t "tedros:$SHA" . >/dev/null
-docker tag "tedros:$SHA" tedros:latest   # keeps the CI workflow's tag usable
+# Deliberately NOT retagging tedros:latest. Moving that tag leaves the image
+# it used to point at with no tag at all, and the first real deploy then lost
+# the only copy of the version it had just replaced. The per-commit tag is the
+# record; `latest` is left wherever it was.
 
 # 3. the data services must be up and healthy before anything touches schema
 $COMPOSE up -d postgres redis
@@ -334,7 +337,9 @@ log "DEPLOY ok $SHA"
 # 8. keep the last 5 images, so a rollback always has somewhere to go
 docker images tedros --format '{{.Tag}}' | grep -v '^latest$' | tail -n +6 \
   | xargs -r -I{} docker rmi -f tedros:{} >/dev/null 2>&1 || true
-docker image prune -f >/dev/null
+# No `docker image prune`. This host is shared with other projects, and prune
+# is daemon-wide: it would delete their untagged images too. Only images this
+# script tagged are this script's to remove.
 REMOTE_SCRIPT
 
 # ── after the deploy, on this machine ──────────────────────────────────────
