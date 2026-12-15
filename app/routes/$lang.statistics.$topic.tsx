@@ -20,7 +20,6 @@ import {
   statTopicDescription,
   statTopicName,
   statTopicNarrative,
-  topicTemporalCoverage,
 } from "~/lib/statistics/topics.server";
 import { getEnv } from "~/lib/env.server";
 import { DEFAULT_LOCALE, isLocale, type Locale } from "~/lib/i18n/config";
@@ -61,7 +60,18 @@ export async function loader({ params }: Route.LoaderArgs) {
   const csvUrl = `${shareUrl}.csv`;
   const name = statTopicName(topic, locale);
   const description = statTopicDescription(topic, locale);
-  const temporalCoverage = topicTemporalCoverage(topic);
+  // TED-195: the Dataset used to carry a `temporalCoverage` built from the
+  // figures' publication years, which is not what the field means. The real
+  // provenance — who published each figure and when — goes into `citation`
+  // instead, deduplicated by source URL.
+  const citations = Array.from(
+    new Map(
+      topic.figures.map((f) => [
+        f.source.url,
+        { name: f.source.name, url: f.source.url, year: f.publishedYear },
+      ]),
+    ).values(),
+  );
 
   const narrativeMarkdown = statTopicNarrative(topic, locale);
   const narrativeHtml = narrativeMarkdown ? renderMarkdown(narrativeMarkdown) : null;
@@ -87,7 +97,7 @@ export async function loader({ params }: Route.LoaderArgs) {
     publicUrl: PUBLIC_URL,
     name,
     description,
-    temporalCoverage,
+    citations,
     narrativeHtml,
     barChart,
   };
@@ -95,7 +105,7 @@ export async function loader({ params }: Route.LoaderArgs) {
 
 export const meta: Route.MetaFunction = ({ data }) => {
   if (!data) return [{ title: "Tedros" }];
-  const { locale, topic, publicUrl, name, description, temporalCoverage } = data;
+  const { locale, topic, publicUrl, name, description, citations } = data;
   const _url = `${publicUrl}/${locale}/statistics/${topic.slug}`;
 
   const datasetJsonLd = statTopicJsonLd(
@@ -104,10 +114,7 @@ export const meta: Route.MetaFunction = ({ data }) => {
       topicSlug: topic.slug,
       name,
       description,
-      temporalCoverage,
-      ...(topic.slug === "demographics" || topic.slug === "education"
-        ? { creatorName: "הלשכה המרכזית לסטטיסטיקה (הלמ״ס) / CBS Israel" }
-        : {}),
+      citations,
       includeCsvDistribution: true,
       keywords: [
         "Ethiopian-Israeli",

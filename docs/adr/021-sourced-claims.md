@@ -63,6 +63,21 @@ gov.il, btl.gov.il, ministry PDFs, statute text, or the operating organization's
 - **`RETIRED_CLAIMS`** — an explicit ban-list, in the shape TED-155 established for phone numbers. Once a claim has been investigated and found unsupported, it cannot return under a different slug or via a re-translation. Matched over raw file text, so all three locales are covered at once, with an exemption for paragraphs that name a false claim in order to warn readers about it.
 - **`sourced money claims`** — walks every content registry, and for each entry that states a shekel amount, requires a source URL and a verification date in that same entry. Government-benefit registries additionally require the URL to be on a government domain.
 
+### 5. The same rule applies to structured data (added TED-196)
+
+A claim does not stop being a claim because it is machine-readable. The schema audit of 2026-12-09 found four cases with one shape: **a caveat rendered to the human and stripped on the way into the JSON-LD.**
+
+- A grocery whose only source is a 2015 Walla piece renders "Latest source: 2015 — verify first" and shipped as a plain `GroceryStore`, indistinguishable from one whose own website we opened this quarter.
+- A wedding supplier badged "Verify" shipped as a plain `LocalBusiness`, and its `area` — frequently the city name repeated — shipped as a `streetAddress` the source never gave.
+- A listing carrying the repo's "no price" sentinel (`0`) shipped as `price 0, InStock`, while the city card for the same database row said "price on request". One property, two contradictory claims.
+- Every listing's agency shipped as a `RealEstateAgent`, including agencies that signed themselves up and were never verified. A broker licence is required before `verificationStatus` may become `verified`; the JSON-LD did not ask.
+
+The rule: **no entity-level assertion may outrun its source.** Where the registry records confidence or a check date and the page shows it, the entity carries it too — in `disambiguatingDescription` when schema.org offers no better property, in the same words as the badge on the page. Where no source states a value, the property is omitted, never inferred. `lib/heritage/schema.ts` already did this for `address` and is the model.
+
+The guard is `tests/schema-provenance.test.ts`, which calls the generators directly and asserts on the emitted entity rather than on the page. For that to be possible, a schema generator must live outside its route: a route that imports the database client at module scope cannot be loaded by a test, which is precisely why `buildRealEstateJsonLd` went untested for as long as it did. It now lives in `lib/listings/schema.ts` alongside its siblings.
+
+This clause does **not** introduce a new provenance field. It requires only that provenance the repo already holds survives the trip into the structured data.
+
 ## Why this mechanism and not a better-looking one
 
 **Rejected: a typed `sources: SourceRef[]` on every entry interface.** The obvious answer, and worse. It means changing seven unrelated interfaces and touching every entry in each, produces a large diff that reviewers skim, and — decisively — it puts the provenance somewhere the reader never sees. `lastVerified` already demonstrated that a field with no enforcement and no reader is a field that gets filled in by habit. Where a registry _already_ has such a field, the guard accepts it; new ones are not worth the migration.

@@ -16,7 +16,8 @@ export interface OrgSummary {
   category: OrgCategory;
   name: string;
   shortDescription: string;
-  foundedYear: number;
+  /** Absent where no source states a founding year (TED-197). */
+  foundedYear?: number;
   headquartersCity: string;
 }
 

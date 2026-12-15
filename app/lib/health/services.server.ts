@@ -34,7 +34,7 @@ export interface HealthServiceEntry {
    * whose number nobody could trace — `tene-briut` — carried a 03- number
    * that appears nowhere on the organisation's site. It shipped as the
    * `telephone` of the page's JSON-LD. The well-known national lines below
-   * (1201, 101, 1-800-363-363) are left without a source; the rest should
+   * (1201, 101, 1-800-363-363 (or *3362)) are left without a source; the rest should
    * acquire one as they are next reviewed.
    */
   phoneSource?: { url: string; checkedAt: string };
@@ -106,7 +106,7 @@ export const HEALTH_SERVICES: HealthServiceEntry[] = [
       am: "ለጦርነት ቀውስ (PTSD) ሕክምና የሚሰጥ እስራኤላዊ ማዕከል። ለ'ሶሎሞን ዘመቻ' አርበኞች፣ ለተሰናበቱ ወታደሮች እና ቤተሰቦቻቸው ልዩ አዛምድ ነው። ሥነ-ልቡናዊ ሕክምና፣ ድጋፍ ቡድኖች፣ ምክር እና የዕርዳታ መስመር ይሰጣል።",
     },
     category: "mental-health",
-    phone: "1-800-363-363",
+    phone: "1-800-363-363 (or *3362)",
     url: "https://www.natal.org.il",
     openHours: {
       he: "ימים א׳–ה׳, 09:00–21:00",

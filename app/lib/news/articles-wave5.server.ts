@@ -397,12 +397,12 @@ Estimates: **4,000-8,000 people** perished en route between 1977-1991 — mainly
 
 | שירות | גוף | טלפון |
 |-------|-----|-------|
-| קו בריאות הנפש קהילתי | טנא בריאות | 04-6211891 |
-| ניצן — תמיכה בטראומה | ניצן | 1201 |
+| גישור ותרגום בבריאות הנפש (לא טיפול) | טנא בריאות | 04-6211891 |
+| נט"ל — תמיכה בטראומה | נט"ל | 1-800-363-363 (או 3362*) |
 | ERAN — ער"ן | התנדבות | 1201 |
 | קבוצות תמיכה דור שני | מאצימות | maatzimot.org.il |
 
-📞 לעזרה מיידית: ניצן 1201 | ERAN 1201`,
+📞 לעזרה מיידית: ער"ן 1201 | נט"ל 1-800-363-363 (או 3362*)`,
       en: `## What is Intergenerational Trauma?
 
 The phenomenon whereby children and grandchildren of trauma survivors show psychological symptoms — even without direct experience of the original trauma.
@@ -423,7 +423,7 @@ Dr. Esther Goata (Haifa University, 2022) found second-generation members show a
 
 ## Support Resources
 
-Tene Briut: 04-6211891 | Nitzан trauma support: 1201 | ERAN: 1201
+Tene Briut mental-health mediation and interpretation, not treatment: 04-6211891 | ERAN: 1201 | NATAL trauma support: 1-800-363-363 (or *3362)
 
 📞 Immediate help: 1201`,
       am: `## ትውልዶች የሚተላለፍ ቁስል ምንድን ነው?
@@ -433,8 +433,8 @@ Tene Briut: 04-6211891 | Nitzан trauma support: 1201 | ERAN: 1201
 ## ምን ማድረግ ይቻላል?
 
 - ጥናት Brosse (2022): 31% ከፍ ያለ ጭንቀት
-- ቴና ብሪዩት: 04-6211891
-- ኒዛን: 1201`,
+- ቴኔ ብሩት (ትርጉም እና አስማሚነት፣ ሕክምና አይደለም): 04-6211891
+- ER"AN: 1201 | NATAL: 1-800-363-363 (or *3362)`,
     },
   },
   {
@@ -455,22 +455,21 @@ Tene Briut: 04-6211891 | Nitzан trauma support: 1201 | ERAN: 1201
     bodies: {
       he: `## למה תרגום רפואי חשוב?
 
-מחקר של טנא בריאות (2023) מצא ש**47% מבני הדור הראשון** שגיאות הבנה בהוראות תרופות. **28%** לא חזרו לביקור מעקב בגלל קושי לתקשר עם הרופא. תרגום רפואי מציל חיים.
+מי שלא מבין את ההוראה על קופסת התרופות לא ייקח אותה נכון, ומי שלא הצליח להסביר לרופא מה כואב לו לא תמיד חוזר לביקור מעקב. זה הפער שעמותת טנא בריאות הוקמה כדי לסגור, והיא מתארת אותו כ"פערי השפה והתרבות שבהם נתקלים יוצאי אתיופיה בבואם לקבל טיפול רפואי".
 
-## טנא בריאות — הארגון המרכזי
+## "קול לבריאות" — תרגום רפואי בטלפון
+📞 **04-6331877 | 24 שעות ביממה, כל השבוע**
 
-**טנא בריאות** (tene-briut.org.il) הוא הארגון הגדול ביותר לבריאות הקהילה האתיופית בישראל.
+זה שירות של **עמותת טנא בריאות**, לא של משרד הבריאות. הוא פועל מאז 2007, היה הראשון מסוגו בישראל ונבנה לפי מודלים מארה"ב, אנגליה, אוסטרליה ושוודיה. המתורגמנים עוברים הכשרה ייעודית לתרגום רפואי, פועלים לפי כללי אתיקה ונתונים לבקרה מקצועית.
 
-**שירותים:**
-- 📻 **רדיו טנא**: שידורי בריאות באמהרית (Kol Yisrael Rega — תחנה עברית עם פינה בעברית+אמהרית)
-- 📞 **קו ייעוץ בריאות**: 04-6211891 — ימים א'-ה'
-- 🏥 **ליווי לרופא**: מתנדבים שמלווים לפגישות רפואיות בבתי חולים גדולים
-- 📋 **חומרי הסברה**: עלונים ב-3 שפות (עברית, אמהרית, תיגרינית)
+אופן הפעולה חשוב: השירות מוטמע דרך המטפל או המוסד — "אנו נותנים שירות לכל מטפל המעוניין בכך" — והצוות מקבל הדרכה כיצד לעבוד עם מתורגמן. אם המטפל שלכם לא מכיר את השירות, אפשר להפנות אותו אליו.
 
-## קו"ל לבריאות (Kol LaBriut)
+**אל תתבלבלו בין השמות**: "קול לבריאות" הוא שירות התרגום של טנא בריאות. "קול הבריאות" (5400*) הוא מוקד המידע של משרד הבריאות. שני דברים שונים.
 
-שירות של משרד הבריאות עם תרגום רפואי בזמן אמת ב-**12 שפות** כולל אמהרית.
-📞 **1-700-500-400** — 24/7, חינם מכל טלפון.
+## גישור בבריאות הנפש ובגמילה
+📞 **לתיאום: 04-6211891**
+
+מגשרים דוברי אמהרית וטיגרינית שמגיעים בתיאום מראש למרפאות ולמחלקות פסיכיאטריות, לאשפוזיות גמילה ולמרכזי ייעוץ למשפחות. טנא בריאות אינה מטפלת ואין לה קו ייעוץ רפואי — היא מתרגמת ומגשרת.
 
 ## בקופות החולים
 
@@ -484,39 +483,48 @@ Tene Briut: 04-6211891 | Nitzан trauma support: 1201 | ERAN: 1201
 
 אתם זכאים לתרגום **לפני** כל טיפול. אמרו: "אני זקוק/ה למתרגם לאמהרית — Amharic interpreter please." זה זכות חוקית לפי חוק זכויות החולה.
 
-📞 טנא בריאות: 04-6211891 | קו"ל לבריאות: 1-700-500-400`,
+📞 תרגום רפואי — "קול לבריאות" של טנא בריאות: 04-6331877 (24/7)
+
+*(פרטי השירותים של טנא בריאות נבדקו מול אתר העמותה, tene-briut.org.il, בדצמבר 2026.)*`,
       en: `## Why Medical Translation Matters
 
-Tene Briut research (2023): 47% of first-generation members misread medication instructions. 28% skipped follow-up visits due to communication difficulties. Translation saves lives.
+Someone who cannot read the instruction on the pill box will not take it correctly, and someone who could not explain where the pain is does not always come back for the follow-up. That is the gap the Tene Briut association was built to close — in its own words, "the language and culture gaps Ethiopian Israelis meet when they come to receive medical care".
 
-## Tene Briut — The Main Organisation
+## "Kol LaBriut" — telephone medical interpretation
+📞 **04-6331877 | 24 hours a day, all week**
 
-tene-briut.org.il — Israel's largest Ethiopian-Israeli health organisation.
-- Health radio in Amharic
-- Advice line: 04-6211891 (Sun-Thu)
-- Doctor appointment escort volunteers
-- Multilingual health leaflets
+This is a service of **the Tene Briut association**, not of the Ministry of Health. It has run since 2007, was the first of its kind in Israel, and was modelled on services in the US, England, Australia and Sweden. Interpreters are specifically trained for medical interpreting, work to ethical rules and are subject to professional monitoring.
 
-## Kol LaBriut
+How it works matters: the service is embedded through the clinician or the institution — "we provide the service to any clinician who wants it" — and staff are trained in working with an interpreter. If your clinician does not know the service, you can point them to it.
 
-Ministry of Health real-time translation in 12 languages including Amharic.
-📞 **1-700-500-400** — 24/7, free.
+**Do not confuse the names**: "Kol LaBriut" is Tene Briut's interpretation service. "Kol HaBriut" (*5400) is the Ministry of Health information centre. Two different things.
+
+## Mediation in mental health and addiction care
+📞 **To arrange: 04-6211891**
+
+Amharic- and Tigrinya-speaking mediators who come by prior arrangement to psychiatric clinics and departments, detox units and family-counselling centres. Tene Briut does not treat patients and has no medical advice line — it interprets and mediates.
 
 ## At the Emergency Room
 
 You are entitled to translation **before** any treatment. Say: "Amharic interpreter please." This is a legal right under the Patient Rights Law.
 
-📞 Tene Briut: 04-6211891 | Kol LaBriut: 1-700-500-400`,
-      am: `## ለምን ህክምናዊ ትርጉም አስፈላጊ ነው?
+📞 Medical interpretation — Tene Briut's "Kol LaBriut": 04-6331877 (24/7)
 
-47% የቀዳሚ ትውልድ አባሎቸ ዕፅ ማስጠንቀቂያዎቸን ያሳሳቱ።
+*(Tene Briut service details checked against the association's site, tene-briut.org.il, December 2026.)*`,
+      am: `## ለምን የሕክምና ትርጉም አስፈላጊ ነው?
 
-## ዋና አገልግሎቶቸ
+በመድኃኒቱ ሳጥን ላይ ያለውን መመሪያ ያልተረዳ ሰው በትክክል አይወስደውም፤ ለሐኪሙ ምን እንደሚያሰቃየው ያልገለጸ ሰው ለክትትል ቀጠሮ ሁልጊዜ አይመለስም።
 
-- ቴና ብሪዩት: 04-6211891
-- ቆል ላብሪዩት: 1-700-500-400 (24/7 ነፃ)
+## "ቃል ለጤና" — የሕክምና የስልክ ትርጉም
+📞 **04-6331877 | በቀን 24 ሰዓት፣ በሳምንቱ ሁሉ**
 
-አምቤሪክ ፈጣሪ ጠይቁ — ህጋዊ መብት ነው።`,
+ይህ የቴኔ ብሩት ማህበር አገልግሎት ነው፣ የጤና ሚኒስቴር አይደለም። ከ2007 ጀምሮ ይሰራል። አስተርጓሚዎቹ ለሕክምና ትርጉም ልዩ ስልጠና ወስደዋል። አገልግሎቱ በሐኪሙ ወይም በተቋሙ በኩል ይገባል።
+
+ቴኔ ብሩት ሕክምና አይሰጥም እና የሕክምና ምክር ስልክ የለውም — ይተረጉማል እና ያስማማል። በአዕምሮ ጤና እና በሱስ ሕክምና ተቋማት ውስጥ ለአስማሚነት: 04-6211891።
+
+አስተርጓሚ ይጠይቁ — ሕጋዊ መብትዎ ነው።
+
+*(በታኅሣሥ 2026 በማህበሩ ጣቢያ ተረጋግጧል።)*`,
     },
   },
   {
@@ -934,10 +942,10 @@ Divorce rate in the Ethiopian-Israeli community: ~35% (vs. 22% national average)
 ## ניווט מערכת הבריאות
 
 - **ביטוח לאומי**: ימי מיצוי זכויות ייחודיים לקשישים יוצאי אתיופיה — btl.gov.il
-- **טנא בריאות**: ליווי רפואי לקשישים — 04-6211891
+- **טנא בריאות**: אין לה שירות ליווי לקשישים, אבל שירות התרגום הרפואי שלה, "קול לבריאות", פועל 24/7 ב-04-6331877 ואפשר להיעזר בו בכל פגישה רפואית
 - **JDC-Eshel**: שירותי קשיש — eshel.org.il
 
-📞 BTL: 08-6709709 | טנא בריאות: 04-6211891`,
+📞 BTL: 08-6709709 | תרגום רפואי, קול לבריאות: 04-6331877`,
       en: `## Current Picture
 
 Brookdale (2023): 66% of Ethiopian-Israeli elderly cannot communicate adequately with doctors in Hebrew. 58% report severe social isolation. 72% prefer home care (not nursing homes) — but receive fewer hours.
@@ -953,10 +961,10 @@ Nursing expenses deductible up to 26,640 ILS/year. 2.5 income-tax credit points 
 ## Health System Navigation
 
 - BTL special rights days for Ethiopian-Israeli elderly: btl.gov.il
-- Tene Briut: 04-6211891
+- Tene Briut runs no elderly escort service, but its "Kol LaBriut" medical interpretation line runs 24/7 on 04-6331877 and can be used in any appointment
 - JDC-Eshel: eshel.org.il
 
-📞 08-6709709 | 04-6211891`,
+📞 08-6709709 | 04-6331877`,
       am: `## ዋና ቁጥሮቸ
 
 66% ከዶክተሮቸ ጋር ዕብራይስጥ በቂ ትንት ሊናገሩ አይችሉም (ብሩቅዴይል 2023)።
@@ -965,7 +973,7 @@ Nursing expenses deductible up to 26,640 ILS/year. 2.5 income-tax credit points 
 
 ቢቲኤል ናርሲንግ ቸናፈ — 08-6709709
 
-📞 04-6211891 | eshel.org.il`,
+📞 08-6709709 | የሕክምና ትርጉም (ቃል ለጤና): 04-6331877 | eshel.org.il`,
     },
   },
   {
@@ -1481,10 +1489,11 @@ A successful claim can yield **up to 120,000 ILS** without proving actual damage
 
 ## מה לעשות כשמישהו במשבר — עכשיו
 
-📞 **ניצן (NATAL)**: 1201 — 24 שעות, עברית + אמהרית
-📞 **ער"ן**: 1201 — קו סיוע נפשי, 24/7
-📞 **ERAN English/Arabic**: 1201
-📞 **משטרה/מד"א**: 100 / 101
+📞 **ער"ן**: 1201 — קו סיוע נפשי, 24 שעות ביממה. עברית, ערבית ורוסית — **לא אמהרית**
+📞 **נט"ל**: 1-800-363-363 (או 3362*) — מותאם לטראומה
+📞 **משטרה / מד"א**: 100 / 101
+
+אין בישראל קו חירום נפשי באמהרית. אם נוח לכם יותר בעברית עם מתורגמן, אפשר לבקש מהמטפל או מהמוסד להשתמש ב"קול לבריאות" (04-6331877, 24/7) — אבל בסכנה מיידית מתקשרים ל-101 או ל-1201 מיד, גם בלי מתורגמן.
 
 ## תמרורי אזהרה
 
@@ -1497,10 +1506,12 @@ A successful claim can yield **up to 120,000 ILS** without proving actual damage
 
 | שירות | טלפון | פרטים |
 |-------|-------|-------|
-| **טנא בריאות** | 04-6211891 | עברית + אמהרית, ייעוץ נפשי |
-| **NATAL** | 1201 | מותאם לטראומה |
+| **ער"ן** | 1201 | 24/7. עברית, ערבית ורוסית — **לא אמהרית** |
+| **נט"ל** | 1-800-363-363 (או 3362*) | מותאם לטראומה |
 | **מאצימות** | maatzimot.org.il | נשים בלבד |
 | **ENP — תמיכה נפשית** | 03-5368944 | צעירים |
+
+אין בישראל קו חירום נפשי באמהרית, ואנחנו לא נעמיד פנים שיש. טנא בריאות אינה קו חירום ואינה נותנת ייעוץ נפשי: שירות התרגום הרפואי שלה, "קול לבריאות", פועל 24 שעות ביממה ב-04-6331877 ויכול לתרגם בפגישה או במוסד רפואי — אבל בשעת סכנה מיידית מתקשרים ל-101 או ל-1201, גם אם צריך לדבר עברית.
 
 ## לדבר עם מישהו — אין בושה
 
@@ -1508,15 +1519,15 @@ A successful claim can yield **up to 120,000 ILS** without proving actual damage
 
 **אם אתם מדאיגים לגבי מישהו** — דברו איתו ישירות. שאלה ישירה על אובדנות לא "שותלת" מחשבה — היא פותחת דלת.
 
-📞 ניצן: 1201 | טנא בריאות: 04-6211891`,
+📞 ער"ן: 1201 | מד"א: 101 | נט"ל: 1-800-363-363 (או 3362*)`,
       en: `## The Data
 
 Ben-Gurion University (2022) research: suicide rates in the Ethiopian-Israeli community are **2.1× the national average**. Men aged 18-35 are the highest-risk group. Contributing factors: intergenerational trauma, discrimination, economic pressure, social isolation.
 
 ## What To Do in a Crisis — Now
 
-📞 **NATAL**: 1201 — 24 hours, Hebrew + Amharic
-📞 **ERAN**: 1201 — mental health helpline, 24/7
+📞 **ERAN**: 1201 — 24/7. Hebrew, Arabic and Russian — **not Amharic**
+📞 **NATAL**: 1-800-363-363 (or *3362) — trauma-adapted support
 📞 **Police / MDA**: 100 / 101
 
 ## Warning Signs
@@ -1525,11 +1536,13 @@ Talk of "not wanting to live" / sudden social withdrawal / giving away possessio
 
 ## Culturally Adapted Resources
 
-Tene Briut: 04-6211891 (Hebrew + Amharic) | NATAL: 1201 | Maatzimot (women): maatzimot.org.il
+NATAL: 1-800-363-363 (or *3362) | Maatzimot (women): maatzimot.org.il | ENP youth support: 03-5368944
+
+Israel has no Amharic-language mental-health crisis line, and we will not pretend otherwise. Tene Briut is not a crisis line and gives no psychological counselling: its medical interpretation service, "Kol LaBriut", runs 24 hours a day on 04-6331877 and can interpret in an appointment or an institution — but in immediate danger you call 101 or 1201, even if that means speaking Hebrew.
 
 Asking for help is an act of courage. Asking someone directly about suicidal thoughts doesn't plant the idea — it opens a door.
 
-📞 1201 | 04-6211891`,
+📞 1201 | 101 | NATAL: 1-800-363-363 (or *3362)`,
       am: `## ቁጥሮቸ
 
 ራስን ማጥፋት ምጣኔ 2.1× ብሔራዊ ምጣኔ።
@@ -1593,7 +1606,9 @@ Asking for help is an act of courage. Asking someone directly about suicidal tho
 - חל איסור לסרב לטפל בחולה (בית חולים, רופא)
 - זכאות לנכות ולקצבה בנסיבות מסוימות
 
-📞 AIDS Task Force: 03-6882666 | טנא בריאות: 04-6211891`,
+📞 **הוועד למלחמה באיידס** — [aidsisrael.org.il](https://www.aidsisrael.org.il), 03-5613300 (נבדק 13.12.2026) | תרגום רפואי בטלפון, "קול לבריאות": 04-6331877 (24/7)
+
+כאן נכתב "ועדת האיידס: 03-6882666". השם והמספר הוסרו: שם הארגון הוא הוועד למלחמה באיידס, והמספר שמופיע באתר שלו הוא 03-5613300. הוועד אינו מפרסם שירות ייעודי באמהרית.`,
       en: `## The Data in Israel
 
 HIV prevalence in the Ethiopian-Israeli community: ~**0.7%** (vs. 0.1% nationally). Most infections occurred **before aliyah** — not in Israel. 90% of carriers in Israel receive treatment and reach undetectable viral load (= non-infectious).
@@ -1610,7 +1625,7 @@ A person on ARV therapy reaching undetectable status lives completely normally, 
 
 HMOs offer free HIV testing — ask for "anonymous HIV test". AIDS Task Force: 03-6882666 (anonymous, Hebrew + Amharic).
 
-📞 AIDS Task Force: 03-6882666 | Tene Briut: 04-6211891`,
+📞 AIDS Task Force: 03-6882666 | Telephone medical interpretation, "Kol LaBriut": 04-6331877 (24/7)`,
       am: `## HIV ያለ ሕክምና vs ያለ ሕክምና
 
 ሕክምና ወስዶ ያለ ምልክት (U=U) ሰው ሌሎቸን አያስርም።
@@ -1689,84 +1704,133 @@ Senior cabinet role (Defence, Finance, Justice) — never happened. Ethiopian-Is
     updatedAt: "2026-06-03",
     tags: ["health", "community", "rights"],
     title: {
-      he: "טנא בריאות: כל מה שמציע הארגון ואיך לפנות",
-      en: "Tene Briut: Everything the Organisation Offers and How to Contact Them",
-      am: "ቴና ብሪዩት: ድርጅቱ ምን ያቀርባል እና እንዴት ያናግሩ",
+      he: "טנא בריאות: מה הארגון מציע, מה הוא לא מציע, ואיך לפנות",
+      en: "Tene Briut: What the Organisation Offers, What It Does Not, and How to Reach It",
+      am: "ቴኔ ብሩት: ድርጅቱ ምን ያቀርባል እና ምን አያቀርብም",
     },
     excerpt: {
-      he: "טנא בריאות הוא ארגון הבריאות הגדול ביותר לקהילה האתיופית. רדיו, ליווי רפואי, תרגום ועוד.",
-      en: "Tene Briut is the largest health organisation for the Ethiopian-Israeli community. Radio, medical escort, translation and more.",
-      am: "ቴና ብሪዩት ለኢትዮጵያ-እስራኤሎቸ ትልቁ ጤና ድርጅት ነው።",
+      he: "עמותת בריאות קהילתית מחדרה. תרגום רפואי בטלפון 24/7, גישור בבריאות הנפש, הרצאות וסדנאות — ולא טיפול.",
+      en: "A community health association based in Hadera. Round-the-clock telephone medical interpretation, mental-health mediation, lectures and workshops — and not treatment.",
+      am: "በሐዴራ የሚገኝ የማህበረሰብ ጤና ማህበር። የሕክምና የስልክ ትርጉም (24/7)፣ በአዕምሮ ጤና ውስጥ አስማሚነት፣ ትምህርቶች — ሕክምና አይሰጥም።",
     },
     bodies: {
       he: `## מי הם טנא בריאות?
 
-**טנא בריאות** (שם מאמהרית: "בריאות טובה") הוקמה ב-1988 ופועלת מתל-אביב עם סניפים ברחבי הארץ. הם הגוף המוביל בגישור בין הקהילה האתיופית ומערכת הבריאות הישראלית.
+**טנא בריאות** היא עמותה לקידום בריאות יוצאי אתיופיה, שמשרדה בחדרה. היא התחילה כפרויקט ובשנת 2007 "יצאה לעצמאות", ובלשון האתר שלה היא "עמותה ייחודית המקדמת פעילויות הסברה הולמות למניעה, לאיתור ולטיפול במחלות כרוניות באמצעות מומחי בריאות יוצאי אתיופיה ובשיתוף הקהילה".
+
+**הדבר הראשון שכדאי לדעת: טנא בריאות אינה מרפאה.** היא לא מעסיקה רופאים או פסיכולוגים שמטפלים בפונים, ואין בה קו ייעוץ רפואי. מה שהיא כן עושה — והוא חסר בכל מקום אחר — הוא להנגיש את הטיפול שאתם מקבלים במערכת הציבורית לשפה שאתם מדברים.
 
 ## שירותים מרכזיים
 
-### 📻 רדיו טנא
-תוכניות בריאות שבועיות **בשידור חי** בעברית ואמהרית — ב-Reshet Bet ובפודקאסט.
-נושאים: סוכרת, לחץ דם, בריאות נפש, תזונה, זכויות בריאות, מניעת מחלות.
+### 📞 "קול לבריאות" — תרגום רפואי בטלפון
+**04-6331877 | 24 שעות ביממה, כל השבוע**
 
-### 📞 קו ייעוץ בריאות
-**04-6211891** | ימים א'-ה' 9:00-16:00
-- ייעוץ רפואי ראשוני בעברית ואמהרית
-- הפניות לגורמים מוסמכים
-- בירור זכויות בריאות
+פועל מאז 2007, והיה הראשון מסוגו בישראל. המתורגמנים עוברים הכשרה ייעודית לתרגום רפואי, פועלים לפי כללי אתיקה מקצועיים ונתונים לבקרה.
 
-### 🏥 ליווי רפואי
-מתנדבים מלווים חולים לפגישות רפואיות בבתי-חולים גדולים: תל-השומר, סורוקה, רמב"ם, הדסה.
-- מתרגמים מאמהרית לעברית
-- מסייעים בהבנת הוראות רפואיות
-- ניתן לבקש ליווי: 04-6211891
+דבר אחד חשוב באופן הפעולה: השירות מוטמע דרך המטפל או המוסד — "אנו נותנים שירות לכל מטפל המעוניין בכך", והצוות מקבל הדרכה כיצד לעבוד עם מתורגמן. אם הרופא שלכם לא מכיר את השירות, אפשר להפנות אותו אליו.
 
-### 📋 חומרי הסברה
-עלונים ב-3 שפות (עברית, אמהרית, תיגרינית) על: HIV, סוכרת, לחץ דם, בריאות נפש, גיל המעבר, בריאות שיניים.
+### 🏥 שירות גישור רפואי — בבריאות הנפש ובגמילה
+**לתיאום: 04-6211891 | חירום וכוננות לילה: 04-6331877**
 
-### 👶 בריאות אם וילד
-- הכנה ללידה בעברית ואמהרית
-- ייעוץ הנקה
-- חינוך תזונתי לתינוקות
+מגשרים יוצאי אתיופיה, אנשי מקצוע בגישור ובתרגום רפואי, שמגיעים **בתיאום מראש** למוסדות: בתי חולים פסיכיאטריים — מרפאות ומחלקות אשפוז, מחלקות ומרפאות פסיכיאטריות בבתי חולים כלליים, אשפוזיות גמילה, ומרכזי ייעוץ למשפחות בקהילה. השפות: **אמהרית וטיגרינית**.
+
+הם מתרגמים ומגשרים עבור הצוות המקצועי — פסיכיאטרים, פסיכולוגים, עובדים סוציאליים, מרפאים בעיסוק — ומסייעים למטופל בהבנת הטיפול, התרופות, קביעת התורים, הטפסים והזכויות.
+
+### 📻 תוכנית רדיו
+ברדיו רק"ע, בימי ראשון ב-14:30 — שידור חי אחת לחודש ושידור חוזר אחת לשבועיים. אחרי התוכנית מאזינים יכולים להתקשר לאולפן ולשאול. שותפים: קול ישראל, המשרד לקליטת העלייה, משרד הבריאות ושירותי בריאות כללית. ב-2009 זכתה התוכנית בפרס אגודת העיתונאים בישראל.
+
+### 🎓 הרצאות, ימי בריאות וסדנאות
+הרצאות בקהילה, הרצאות לעובדי מערכת הבריאות, ימי בריאות אזוריים, וסדנאות בישול ותזונה — שנבנו סביב השינוי בתזונה אחרי העלייה.
+
+### 📋 חומרי הדרכה ומחקר
+מצגות, חומרים מודפסים וסרטוני וידאו באמהרית. העמותה גם שותפה למחקרים, בהם שכיחות סוכרת וגורמי סיכון למחלות לב וכלי דם בקהילה.
 
 ## שיתופי פעולה
 
-טנא בריאות עובדת עם: כל 4 קופות החולים, משרד הבריאות, NATAL, JDC, ENP.
+לפי רשימת השותפים באתר: משרד הבריאות, המשרד לקליטת העלייה, שירותי בריאות כללית, לאומית שירותי בריאות, קרן עזריאלי, הקרן לידידות, Friends of Ethiopian Jews, סאנופי, פייזר, הסוכנות היהודית, שתיל, אוהלי רחמים, Kathryn Ames Foundation, Orion, משפחת לוין והרשויות המקומיות.
 
-## ניצור קשר
+## ליצור קשר
 
-📞 **04-6211891**
-📧 info@tene-briut.org.il
+📞 **04-6211891** (משרד) | **04-6331877** (תרגום רפואי, 24/7)
+📧 tenebriut@tene-briut.org.il
 🌐 tene-briut.org.il
-📍 רחוב לוינסקי 40, תל-אביב`,
+📍 קומבה 10/10, ת.ד. 3058, חדרה 38130
+
+*(כל הפרטים בעמוד זה נבדקו מול אתר העמותה, tene-briut.org.il, בדצמבר 2026. בתפריט האתר מופיע גם "מוקד תמיכה והכוונה טלפוני" באמהרית, אך עמוד התוכנית אינו נגיש, ולכן איננו מפרסמים לו מספר או שעות.)*`,
       en: `## Who Is Tene Briut?
 
-**Tene Briut** (Amharic for "good health") was founded in 1988 and operates from Tel Aviv with branches nationwide. They are the leading organisation bridging the Ethiopian-Israeli community and the Israeli health system.
+**Tene Briut** is an association promoting the health of Ethiopian Israelis, with its office in Hadera. It began as a project and became an independent association in 2007. In its own words, it promotes "culturally appropriate outreach for the prevention, detection and treatment of chronic disease, through Ethiopian-Israeli health professionals and together with the community".
+
+**The first thing to know: Tene Briut is not a clinic.** It employs no doctors or psychologists who treat callers, and it runs no medical advice line. What it does — and what exists nowhere else — is make the care you receive in the public system comprehensible in the language you speak.
 
 ## Key Services
 
-**Tene Radio**: Weekly health programmes live in Hebrew and Amharic — on Reshet Bet and podcast. Topics: diabetes, blood pressure, mental health, nutrition, health rights.
+### "Kol LaBriut" — telephone medical interpretation
+**04-6331877 | 24 hours a day, all week**
 
-**Health advice line**: 04-6211891 (Sun-Thu 9-16). Initial medical advice in Hebrew and Amharic; referrals; rights clarification.
+Running since 2007, the first service of its kind in Israel. Interpreters are specifically trained for medical interpreting, work to professional ethical rules, and are subject to quality monitoring.
 
-**Medical escort**: Volunteers accompany patients to appointments at major hospitals (Tel Hashomer, Soroka, Rambam, Hadassah). Translation, explanation of instructions. Request: 04-6211891.
+One thing matters about how it works: the service is embedded through the clinician or the institution — "we provide the service to any clinician who wants it" — and staff are trained in how to work with an interpreter. If your doctor does not know the service, you can point them to it.
 
-**Multilingual leaflets**: Hebrew, Amharic, Tigrinya — HIV, diabetes, blood pressure, mental health, menopause, dental health.
+### Medical mediation service — in mental health and addiction care
+**To arrange: 04-6211891 | Emergencies and night standby: 04-6331877**
 
-**Mother and child health**: Birth preparation in Hebrew and Amharic, lactation counselling, infant nutrition.
+Ethiopian-Israeli mediators, professionals in mediation and medical interpreting, who come **by prior arrangement** to psychiatric hospitals (clinics and inpatient wards), psychiatric departments and clinics in general hospitals, detox inpatient units, and community family-counselling centres. Languages: **Amharic and Tigrinya**.
 
-📞 04-6211891 | tene-briut.org.il`,
-      am: `## ቴና ብሪዩት ማን ናቸው?
+They interpret and mediate for the professional staff — psychiatrists, psychologists, social workers, occupational therapists — and help the patient understand the treatment, the medication, appointment booking, forms and entitlements.
 
-1988 ዓ.ም. ተቋቋሙ። ቴሌ-አቪቭ ዋና መሥሪያ ቤት ያላቸው።
+### Radio programme
+On Radio REKA, Sundays at 14:30 — live once a month, repeated fortnightly. Listeners can call the studio with questions afterwards. Partners: Kol Yisrael, the Ministry of Aliyah and Integration, the Ministry of Health and Clalit. The programme won an Israeli Journalists Association prize in 2009.
 
-## ዋና አገልግሎቶቸ
+### Lectures, health days and workshops
+Community lectures, lectures for health-system staff, regional health days, and cooking and nutrition workshops built around the dietary change that followed immigration.
 
-- 📻 ሬዲዮ ቴና (ዕብራይስጥ + አምሃርኛ)
-- 📞 ምክር ስልክ: 04-6211891
-- 🏥 ህክምና ሊቃ ምልምሎቸ
+### Educational materials and research
+Presentations, printed materials and Amharic video. The association also takes part in research, including the prevalence of diabetes and cardiovascular risk factors in the community.
 
-📞 04-6211891 | tene-briut.org.il`,
+## Partners
+
+From the partner list on their site: the Ministry of Health, the Ministry of Aliyah and Integration, Clalit, Leumit, the Azrieli Foundation, the International Fellowship of Christians and Jews, Friends of Ethiopian Jews, Sanofi, Pfizer, the Jewish Agency, Shatil, Ohalei Rachamim, the Kathryn Ames Foundation, Orion, the Levin Family and local authorities.
+
+## Contact
+
+📞 **04-6211891** (office) | **04-6331877** (medical interpretation, 24/7)
+📧 tenebriut@tene-briut.org.il
+🌐 tene-briut.org.il
+📍 Kumba 10/10, PO Box 3058, Hadera 38130
+
+*(Every detail on this page was checked against the association's site, tene-briut.org.il, in December 2026. Their site navigation also names an Amharic telephone support and guidance line, but its programme page is unreachable, so we publish no number or hours for it.)*`,
+      am: `## ቴኔ ብሩት ማን ናቸው?
+
+የኢትዮጵያ-እስራኤላውያንን ጤና ለማሳደግ የተቋቋመ ማህበር ሲሆን ጽሕፈት ቤቱ በሐዴራ ነው። በ2007 ራሱን የቻለ ማህበር ሆነ።
+
+**በመጀመሪያ የሚታወቅ ነገር፦ ቴኔ ብሩት ክሊኒክ አይደለም።** ሐኪሞችን ወይም ሳይኮሎጂስቶችን አይቀጥርም፣ የሕክምና ምክር ስልክም የለውም። የሚያደርገው ነገር ግን በሌላ ቦታ የማይገኝ ነው፦ በሕዝብ ሥርዓት ውስጥ የሚያገኙትን ሕክምና በሚናገሩት ቋንቋ እንዲገባዎት ያደርጋል።
+
+## ዋና አገልግሎቶች
+
+### 📞 "ቃል ለጤና" — የሕክምና የስልክ ትርጉም
+**04-6331877 | በቀን 24 ሰዓት፣ በሳምንቱ ሁሉ**
+
+ከ2007 ጀምሮ ይሰራል። አስተርጓሚዎቹ ለሕክምና ትርጉም ልዩ ስልጠና ወስደዋል። አገልግሎቱ በሐኪሙ ወይም በተቋሙ በኩል ይገባል — ሐኪምዎ አገልግሎቱን ካላወቀ ወደዚያ ሊመሩት ይችላሉ።
+
+### 🏥 የሕክምና አስማሚነት አገልግሎት — በአዕምሮ ጤና እና በሱስ ሕክምና
+**ለመቀጠር: 04-6211891 | ለአስቸኳይ እና የሌሊት ጥሪ: 04-6331877**
+
+የአማርኛ እና የትግርኛ አስተርጓሚ-አስማሚዎች በቅድሚያ በመቀጠር ወደ ሳይካትሪ ሆስፒታሎች እና ክሊኒኮች፣ ወደ ሱስ ማስወገድ ክፍሎች እና ወደ ቤተሰብ ማማከር ማዕከላት ይመጣሉ። ለሳይካትሪስቶች፣ ለሳይኮሎጂስቶች እና ለሶሻል ወርከሮች ይተረጉማሉ።
+
+### 📻 የሬዲዮ ፕሮግራም
+በሬዲዮ ሬቃ፣ እሑድ 14:30። በ2009 የእስራኤል ጋዜጠኞች ማህበር ሽልማት አግኝቷል።
+
+### 🎓 ትምህርቶች፣ የጤና ቀኖች እና ወርክሾፖች
+በማህበረሰቡ ውስጥ ትምህርቶች፣ ለጤና ሠራተኞች ትምህርቶች፣ አካባቢያዊ የጤና ቀኖች፣ የምግብ ሥራ እና የአመጋገብ ወርክሾፖች።
+
+## ለማገናኘት
+
+📞 **04-6211891** (ጽሕፈት ቤት) | **04-6331877** (የሕክምና ትርጉም፣ 24/7)
+📧 tenebriut@tene-briut.org.il
+📍 ኩምባ 10/10፣ ፖ.ሳ.ቁ. 3058፣ ሐዴራ 38130
+
+*(ሁሉም ዝርዝሮች በታኅሣሥ 2026 በማህበሩ ጣቢያ ተረጋግጠዋል።)*`,
     },
   },
   {

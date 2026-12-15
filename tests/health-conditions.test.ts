@@ -100,10 +100,26 @@ describe("CONDITIONS seed", () => {
     }
   });
 
-  it("every condition has at least 1 figure", () => {
-    for (const c of CONDITIONS) {
-      expect(c.figures.length).toBeGreaterThanOrEqual(1);
-    }
+  // This used to require at least one figure on every condition. TED-199
+  // withdrew the only figure on `postpartum-maternal-health` — a 28%
+  // postpartum-depression rate attributed to "Tene Briut Research" with the
+  // organisation's homepage as its URL, which no study reports and which
+  // they do not research — and the requirement turned that withdrawal into
+  // a red build.
+  //
+  // That is the same defect as the required `foundedYear` in TED-197: a
+  // mandatory field is an instruction to invent one wherever the real value
+  // is unavailable, and the invention then ships as a statistic. So the rule
+  // is now the pair below: a page may carry no figure, but a figure it does
+  // carry must be sourced, and the feature must still be alive somewhere so
+  // it cannot pass by quietly emptying out everywhere.
+  it("at least one condition still carries a figure", () => {
+    expect(CONDITIONS.some((c) => c.figures.length > 0)).toBe(true);
+  });
+
+  it("the condition with no figure has none because none could be sourced", () => {
+    const empty = CONDITIONS.filter((c) => c.figures.length === 0).map((c) => c.slug);
+    expect(empty).toEqual(["postpartum-maternal-health"]);
   });
 
   it("every figure has a valid source URL (starts with https://)", () => {
@@ -228,8 +244,9 @@ describe("condition detail loader", () => {
       for (const lang of ["he", "en", "am"]) {
         const data = await conditionDetailLoader(fakeArgs({ lang, condition: slug }));
         expect(data.condition.slug).toBe(slug);
-        expect(data.condition.body.length).toBeGreaterThan(80);
-        expect(data.condition.figures.length).toBeGreaterThanOrEqual(1);
+        expect(data.condition.bodyHtml.length).toBeGreaterThan(80);
+        // No minimum: see "at least one condition still carries a figure".
+        expect(Array.isArray(data.condition.figures)).toBe(true);
         expect(data.condition.lastReviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       }
     }

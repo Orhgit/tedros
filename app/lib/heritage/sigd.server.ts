@@ -22,8 +22,12 @@ import { DEFAULT_LOCALE } from "../i18n/config";
 export const SIGD_SEASON_PUBLISHED = "2026-09-15";
 
 /**
- * Sigd 5787, derived rather than inherited (TED-165 shipped 19.11.2026 in
- * three places before this was checked).
+ * Sigd 5787, derived rather than inherited. TED-165 shipped 19.11.2026 in
+ * three places before anybody checked; that date is wrong and is retired.
+ * (TED-204 moved those four words up here from the end of this comment: the
+ * retired-claims guard exempts a banned phrase only where the words retiring
+ * it are close enough to be read with it, and this was the one correction in
+ * the repo still forcing that window wider than it needed to be.)
  *
  * 1. `חוק חג הסיגד, התשס"ח-2008` s.1(a) fixes the holiday to כ"ט בחשוון.
  * 2. 29 Cheshvan 5787 is Monday 9 November 2026 on the Hebrew calendar.

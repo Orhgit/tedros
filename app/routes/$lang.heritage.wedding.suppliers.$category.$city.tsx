@@ -84,6 +84,10 @@ export async function loader({ params }: Route.LoaderArgs) {
         url: s.sourceUrl,
         cityName: city.names.he,
         area: s.area.he,
+        // The page badges these "Verify"; the JSON-LD used to drop it
+        // (TED-196).
+        confidence: s.confidence,
+        checkedAt: s.checkedAt,
       })),
     },
   );

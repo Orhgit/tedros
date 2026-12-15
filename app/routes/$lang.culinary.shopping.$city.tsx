@@ -72,6 +72,10 @@ export async function loader({ params }: Route.LoaderArgs) {
         area: s.area ? s.area.he : undefined,
         cityName: cityNameHe,
         description: s.sells.he,
+        // The page shows the reader how old the source is; the structured
+        // data used to drop it (TED-196).
+        sourceYear: s.sourceYear,
+        confidence: s.confidence,
       })),
     },
   );

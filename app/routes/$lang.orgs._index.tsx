@@ -199,9 +199,11 @@ export default function OrgsLanding({ loaderData }: Route.ComponentProps) {
                     <span className={tagChipClasses(tag)}>
                       {t(locale, `orgs_category_${o.category}`)}
                     </span>
-                    <span className="text-xs text-ink-600">
-                      {t(locale, "orgs_founded_label")} {o.foundedYear}
-                    </span>
+                    {o.foundedYear ? (
+                      <span className="text-xs text-ink-600">
+                        {t(locale, "orgs_founded_label")} {o.foundedYear}
+                      </span>
+                    ) : null}
                   </div>
                 </Link>
               );
