@@ -27,6 +27,7 @@ import { DEFAULT_LOCALE, isLocale, type Locale } from "~/lib/i18n/config";
 import { hreflangMeta } from "~/lib/i18n/hreflang";
 import { formatDate } from "~/lib/i18n/format";
 import { t } from "~/lib/i18n/messages";
+import { renderMarkdown } from "~/lib/utils/markdown";
 
 const CATEGORY_ORDER: NutritionCategory[] = ["preserve", "limit", "transition"];
 
@@ -59,7 +60,8 @@ export async function loader({ params }: Route.LoaderArgs) {
     tips: NUTRITION_TIPS.filter((tip) => tip.category === category).map((tip) => ({
       slug: tip.slug,
       title: tipTitle(tip, locale),
-      body: tipBody(tip, locale),
+      // TED-202 — markdown, rendered server-side rather than printed raw.
+      bodyHtml: renderMarkdown(tipBody(tip, locale)),
       category: tip.category,
       lastReviewed: tip.lastReviewed,
     })),
@@ -235,11 +237,10 @@ export default function NutritionHub({ loaderData }: Route.ComponentProps) {
                     {tip.title}
                   </h3>
                   <div className="space-y-3">
-                    {tip.body.split("\n\n").map((para, idx) => (
-                      <p key={idx} className="text-sm leading-relaxed text-ink-700">
-                        {para.trim()}
-                      </p>
-                    ))}
+                    <div
+                      className="prose prose-ink prose-sm max-w-none text-ink-700"
+                      dangerouslySetInnerHTML={{ __html: tip.bodyHtml }}
+                    />
                   </div>
                   <p className="mt-4 text-xs text-ink-500">
                     {t(locale, "health_condition_last_reviewed_label")}:{" "}

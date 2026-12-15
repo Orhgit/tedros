@@ -55,6 +55,76 @@ interface RetiredClaim {
 }
 
 const RETIRED_CLAIMS: readonly RetiredClaim[] = [
+  // ── TED-203 ───────────────────────────────────────────────────────────
+  //
+  // The third sweep closed the "still not checked" list TED-201 left behind.
+  // Two of the three items were worse than recorded: not four Sigd ceremonies
+  // but twelve, in three locales, and the health figures were attributed to
+  // named studies that do not exist.
+  {
+    label: "a Sigd ceremony venue, organiser or attendance figure in a city guide",
+    pattern:
+      /פארק ספיר, נתניה|גן לוסיא|גן תל יצחק|Tel Yitzhak Park|גן השלום, רמת אשכול|Gan HaShalom, Ramat Eshkol|גן הפעמון|Gan HaPa'amon|אמפיתאטרון גן החיות|Gan HaHayot|גן לאומי אשדוד-יד|Ashdod-Yad National Park|גן הלאומי חדרה|Hadera National Park|פארק ויצמן|Weizmann Park|פארק הירקון, תל-אביב|Yarkon Park|1,200 משתתפים|1,200 participants|800 משתתפים|800 participants|500 משתתפים|500 participants/,
+    why: "twelve city guides asserted a venue, an organising body and sometimes an attendance count for a local Sigd ceremony, with no source — while this project's own Sigd events page states that as of 5.11.2026 no municipal publication for 5787 was found, and sets the rule that an event is listed only when the organiser published it. Six credited IAEJ branches that TED-201 had already shown cannot be verified. Local reporting puts the Kiryat Malachi ceremony at the Torat Or synagogue, not at the park this site named",
+  },
+  {
+    label: "08-648-9090 as a Negev community committee number",
+    pattern: /08-648-9090/,
+    why: "published beside an invented Sigd venue as the contact for a committee whose existence has no published source. A directory entry is the dangerous form: a reader does not evaluate it, they dial it",
+  },
+  {
+    label: "03-7381111 as the Rehabilitation Division or IDF Veterans number",
+    pattern: /03-7381111/,
+    why: 'one number was published as two different bodies, "אגף שיקום" and "ותיקי צה"ל". It appears in no Rehabilitation Division publication; the division\'s own booklet (injuredsoldierheb.pdf, checked 15.12.2026) prints 03-7776777, and Kol Zchut publishes the short code *8150. It was live in ten places across two files',
+  },
+  {
+    label: 'the Ministry of Health "Youth Mental Health 2024" study',
+    pattern:
+      /בריאות נפש נוער 2024|Youth Mental Health 2024|35%\*\* ממתבגרים|35% of Ethiopian-Israeli teenagers|מחשבות אובדניות פסיביות/,
+    why: "no study by that name exists and none of its three figures (35% anxiety, 18% passive suicidal ideation, 12% substance use) appears in any ministry publication. The figure also shipped as structured data with a source URL that pointed at the ministry's department index — a homepage standing in for a citation",
+  },
+  {
+    label: "the JDC-Ashalim and ENP substance-use figures",
+    pattern:
+      /גבוהים ב-40% בגברים|40% higher in men aged|22% מהצעירים מהקהילה משתמשים|22% of young community men/,
+    why: "neither study nor figure appears in any publication by JDC-Ashalim or ENP. The literature that does exist is mixed — some studies find higher use, others no significant difference — so one number presented as settled was misleading",
+  },
+  // ── TED-199 ───────────────────────────────────────────────────────────
+  //
+  // TED-197 rewrote the Tene Briut pages that a phone-number ticket happened
+  // to touch. The rights seed was not among them, and the same fabrication
+  // template was still living there: a hotline, a family unit, a prevention
+  // programme with dietetic consultations and a walking group — all on one
+  // phone number that is not theirs.
+  {
+    label: "a Tene Briut clinic, branch list or walk-in address",
+    pattern:
+      /טנא בריאות — מרפא|מרפאת באר שבע|ז'בוטינסקי 11, נתניה|דרך חברון 28, באר שבע|6 סניפים|6 main branches|מטה טנא בריאות|Tene Briut's HQ/,
+    why: "they have one office, in Hadera, and no clinics anywhere. Two city guides published street addresses and opening hours for walk-in clinics in Netanya and Be'er Sheva, inside Clalit facilities, that do not exist",
+  },
+  {
+    label: "a Tene Briut training programme or job placement",
+    pattern:
+      /הכשרה פנים-ארגונית של טנא|in-house training.{0,30}Tene Briut|Tene Briut's in-house training|מתאם-בריאות תרבותי \(Tene Briut\)|Cultural Health Navigator \(Tene Briut\)|הצוות הגדול בארץ של Cultural Health Navigators|largest Cultural Health Navigator team/,
+    why: "they run no training programme, no placements and no navigator team. A success story told the reader to apply to them for a paid three-month course leading to a hospital role, which would send somebody to ask for a job that does not exist",
+  },
+  {
+    label: "a Tene Briut hotline or family unit on 03-7383937",
+    pattern: /03-7383937/,
+    why: "the number appears nowhere on tene-briut.org.il and nowhere in a search that names them; their published numbers are 04-6211891 (office and mediation) and 04-6331877 (Kol LaBriut, 24/7). It was published nine times across three locales, with invented opening hours of Sun-Thu 9:00-17:00",
+  },
+  {
+    label: "a Tene Briut family counselling unit",
+    pattern:
+      /מחלקת משפחה|Tene Briut family unit|የጤና ብርሃት የቤተሰብ ክፍል|ליווי משפחות[^|\n]{0,40}סוף החיים/,
+    why: "their eleven programmes contain no family counselling and no bereavement service. Family counselling is delivered by community centres and welfare offices; Tene Briut sends a mediator to interpret at one, which is not the same service",
+  },
+  {
+    label: "Tene Briut screening tests, dietetic consultations or a walking group",
+    pattern:
+      /בדיקות סקר[^|\n]{0,30}חינם|ייעוץ דיאטטי אישי|תכנית הליכה קהילתית|personal dietetic|community walking programme|ליווי דיאטטי|מדריכי ספורט/,
+    why: "their chronic-disease work is lectures, regional health days, cooking and nutrition workshops, teaching materials and research. They run no testing, no individual dietetics, no exercise programme and no patient follow-up",
+  },
   {
     label: "the 150% enhanced discharge grant for Ethiopian-Israeli soldiers",
     pattern: /מענק שחרור מוגדל|150% ממענק הבסיס|enhanced discharge grant/,
@@ -192,6 +262,134 @@ const RETIRED_CLAIMS: readonly RetiredClaim[] = [
     pattern: /הר גריזים|Mount Gerizim|Mt\.? Gerizim/,
     why: "community sources (the Ethiopian Jewry Heritage Center, and the Hebrew scholarly literature behind the Wikipedia entry) describe the kessim choosing a suitable high mountain near each settlement every year and verifying it is clear of graves — not one named peak. Gerizim appears in no source we opened",
   },
+
+  // ── TED-194 (Tene Briut) ───────────────────────────────────────────────
+
+  {
+    label: "untraceable phone numbers for Tene Briut",
+    pattern: /03-5162060|03-5370253/,
+    why: "the repo carried three different numbers for one organisation. Fetching tene-briut.org.il on 2026-12-09 and again on 2026-12-12 found 04-6211891 (main office, Hadera) and 04-6331877 (the Kol LaBriut interpretation line, 24/7 — also the mediation service's night-standby number). Neither of the two banned numbers appears anywhere on their site, and 03-5162060 was live on eleven pages including anxiety-depression and youth-mental-health. A third number recorded here on 2026-12-09 for an Amharic telephone-support line could not be reproduced on 2026-12-12: the programme is named in the organisation's own navigation, but every URL for its page returns 404, so no number or hours for it are publishable. A wrong number on a crisis page is the one error a reader cannot route around",
+  },
+  // ── TED-197 (what Tene Briut actually provides) ────────────────────────
+  //
+  // TED-194 fixed the number. These ban what the reader is told they will
+  // reach by dialling it. Verified against tene-briut.org.il on 2026-12-12:
+  // eleven programmes, none of them treatment. Telephone medical
+  // interpretation ("Kol LaBriut", 04-6331877, 24/7); cultural-medical
+  // mediation inside government mental-health and addiction services, by
+  // mediators who travel to the institution by prior arrangement
+  // (04-6211891, Amharic and Tigrinya); lectures, health days, cooking and
+  // nutrition workshops, radio, educational materials, research.
+  //
+  // So: no psychologist, no youth service, no HIV, postpartum or menopause
+  // service, no chronic-disease case management. The danger here is the
+  // opposite of a dead number — the number works, and sends a reader in
+  // distress to an office that books interpreters for hospital appointments.
+  {
+    label: "a staff therapist at Tene Briut",
+    pattern: /טנא בריאות\*{0,2}: ?פסיכולוג|community psychologist in Hebrew/,
+    why: "they employ מגשרים — mediators trained in medical interpreting — and their own mediation page lists the professions they interpret *for*, psychologists among them. The claim stood under a heading promising therapy in Amharic, which is the one thing the organisation does not offer",
+  },
+  {
+    label: "a Tene Briut youth service",
+    pattern: /\*\*טנא בריאות\*\* \| נוער|Tene Briut: 04-6211891\n/,
+    why: "no youth programme appears among their eleven. The row sat in a table of youth crisis lines between ERAN and ENP BIG, so it read as one more number a frightened parent could call",
+  },
+  {
+    label: "Tene Briut case management for chronic disease",
+    pattern: /case management in Hebrew and Amharic|ליווי בעברית ובאמהרית לניהול מחלות/,
+    why: "they run cooking and nutrition workshops, community lectures and Amharic educational materials — real and relevant to diabetes — but nobody is assigned to a patient's case",
+  },
+  {
+    label: "Tene Briut as an HIV support service",
+    pattern: /תנה בריאות מציעים ליווי|and Tene Briut offer support in Hebrew and Amharic/,
+    why: "no HIV programme exists among their eleven. AMEN, named alongside them, does run one and stays on the page",
+  },
+  {
+    label: "an invented Ministry of Health interpretation line",
+    pattern: /1-700-500-400/,
+    why: "published here as a Ministry of Health 'Kol LaBriut' service in 12 languages. It appears on no source we opened, and the name collides with Tene Briut's own interpretation service — 04-6331877 — so a reader following it reached nothing while the real line sat unnamed. See docs/research/tene-briut-services.md",
+  },
+  {
+    label: "a Tene Briut hospital-escort or navigator programme",
+    pattern:
+      /ליווי רפואי לקשישים|Doctor appointment escort|Medical escort|מתנדבים מלווים חולים|6 סניפים: רחובות/,
+    why: "the repo described volunteers escorting patients to Tel Hashomer, Soroka, Rambam and Hadassah, and 'cultural health navigators' with six branches. The real mediation service sends trained mediators, by prior arrangement, to mental-health and addiction institutions only, and the organisation lists no branches at all. See docs/research/tene-briut-services.md",
+  },
+  {
+    label: "a Tel Aviv address or 1988 founding for Tene Briut",
+    pattern: /לוינסקי 40|founded in 1988|הוקמה ב-1988|info@tene-briut\.org\.il/,
+    why: "their footer gives קומבה 10/10, חדרה 38130 and tenebriut@tene-briut.org.il. No founding year appears on the site; the only firm date is 2007, when the project became an independent association",
+  },
+  {
+    label: "Reshet Bet as the home of the Tene Briut radio programme",
+    pattern: /Reshet Bet|רדיו טנא|Tene Radio|Kol Yisrael Rega/,
+    why: "their radio page states the programme airs on רדיו רק\u05f4ע on Sundays at 14:30, live monthly and repeated fortnightly. There is no station or strand called 'Radio Tene'",
+  },
+  {
+    label: "a 24-hour Amharic crisis line at 1201",
+    pattern:
+      /NATAL\*{0,2}: ?1201|נט\u05f4ל\*{0,2} ?\| ?1201|ניצן \(NATAL\)|ניצן[^|\n]{0,20}\| ?1201|ניצן 1201|1201 — 24 hours, Hebrew \+ Amharic|1201 — 24 שעות, עברית \+ אמהרית/,
+    why: "1201 is ER\u05b0AN, which this repo's own mental-health page correctly states operates in Hebrew, Arabic and Russian and not in Amharic. NATAL's line is 1-800-363-363. The false pairing sat in the crisis box of the suicide article, where a reader is least able to absorb a correction",
+  },
+  // ── TED-201 ───────────────────────────────────────────────────────────
+  //
+  // TED-199 recorded eleven organisations as unchecked and predicted the city
+  // guides would be the next place a fabrication turned up. It found eight.
+  {
+    label: "an IAEJ branch office with a street address and a telephone",
+    pattern:
+      /ויצמן 18, נתניה|הנשיא 2, באר שבע|שד' העצמאות 32, לוד|רוטשילד 44, ראשון לציון|ויצמן 55, פתח תקווה|הציונות 24, אשדוד|קיש 5, קריית גת|ביאליק 12, רחובות|09-862-9090|08-623-0044|08-925-0082|03-964-4433|03-921-4090|08-852-0044|08-680-1044|08-934-5060/,
+    why: "eight offices were published for this organisation, each with an address, a telephone and a service list, in three locales. Its own site (iaej.co.il, checked 13.12.2026) was a single under-construction page listing one mobile number and no offices. A reader does not evaluate a directory entry — they travel to it",
+  },
+  {
+    label: "IAEJ published under the name of the child-protection association",
+    pattern:
+      /IAEJ \(אל\\?"י\)|עמותת אל\\?"י \(IAEJ\)|IAEJ אשדוד \(אל\\?"י\)|ה-IAEJ \(אל\\?"י\)/,
+    why: "אל״י is the Israel Association for Child Protection (eli.org.il, founded 1979 by Dr Hanita Zimrin). It is a different organisation. IAEJ calls itself אגודת יהודי אתיופיה בישראל",
+  },
+  {
+    label: "a legal-advice telephone number for IAEJ",
+    pattern: /IAEJ \(03-510-0082\)|IAEJ: 03-510-0082|or IAEJ 03-510-0082/,
+    why: "no source carries this number. Tebeka's lines (03-516-2020 and 072-2424622) are verified against tebeka.org.il; this one was published beside them and inherited their credibility",
+  },
+  {
+    label: "AMEN as an HIV or AIDS organisation",
+    pattern:
+      /AMEN \(העמותה לעזרה לנגועי AIDS\)|Association for AIDS-Infected Persons|AMEN — HIV Trends|AMEN ድጋፍ ያቀርባል|ועדת האיידס: 03-6882666/,
+    why: "amen.org.il (checked 13.12.2026) is the Israeli multiple myeloma patients' association and publishes nothing about HIV. The HIV page both named it as a support service and cited a non-existent AMEN report as the source of a 22% figure. The organisation that does this work is the Israel AIDS Task Force, aidsisrael.org.il, 03-5613300",
+  },
+  {
+    label: "a 22% decline in HIV infection among Ethiopian Israelis",
+    pattern:
+      /ירידה של 22% בשיעורי ההדבקה|22% decline in HIV infection|22% declining trend/,
+    why: "the only source named for it was an AMEN report that does not exist. The figure was withdrawn rather than re-sourced, because no source was found",
+  },
+  {
+    label: "Nitzan as a trauma, elderly-care or crisis organisation",
+    pattern: /ניצן ירוק|ניצן — תמיכה בנפגעי טראומה|ניצן[^|\n]{0,24}טראומה/,
+    why: "אגודת ניצן (nitzan-israel.org.il, checked 13.12.2026) diagnoses and treats learning disabilities and ADHD. It does not work on trauma or with the elderly, and 1201 is ERְAN's number. 'ניצן ירוק' does not resolve as a domain and appears in no source. TED-197 corrected one instance of this conflation and left two",
+  },
+  {
+    label: "a named women's shelter and its city",
+    pattern: /מקלט ויצו נתניה|מקלט Na'amat חיפה|מקלט לבנת בת-ים|רשת WIZO\/נעמת\/דרכים/,
+    why: "none of these was sourced, and shelter locations in Israel are deliberately confidential to protect the women inside them. A public page is not where they belong even when the information is correct. Referral goes through the Ministry of Welfare line, 118",
+  },
+  {
+    label: "IEWA as a reachable organisation",
+    pattern: /iewa\.org\.il/,
+    why: "the domain does not resolve (checked 13.12.2026) and no organisation by that name was found. It was published as a resource on a domestic-violence page",
+  },
+  {
+    label: "unverified short codes for Na'amat and L.A",
+    pattern: /\| \*9201 \||\| \*6724 \||קו הייעוץ לנשים \*9201/,
+    why: "neither appears on the organisation's own site. naamat.org.il lists 050-2030701; no2violence.co.il lists 09-9563687 and 09-9579237. A wrong number on a domestic-violence page costs a call somebody may only make once",
+  },
+  {
+    label: "Sun-Thu office hours for the Kol LaBriut interpretation line",
+    pattern: /ימים א׳–ה׳, 08:00–16:00|Sun–Thu 08:00–16:00/,
+    why: "their programme page states the interpretation service runs 24 hours a day, all week. Publishing office hours for it turns away a reader who needs an interpreter at night",
+  },
 ];
 
 function contentFilesUnder(dir: string): string[] {
@@ -211,6 +409,61 @@ function contentFilesUnder(dir: string): string[] {
   return out;
 }
 
+/**
+ * How far from a retired claim a debunking phrase may sit and still excuse it.
+ *
+ * 900 characters is measured, not chosen. The exemption used to be
+ * paragraph-wide, which had two failure modes. The small one: a long paragraph
+ * could shelter a fresh fabrication behind an unrelated correction. The large
+ * one: `messages/*.json` has no blank lines at all, so every string in a
+ * message file counted as one paragraph — one debunking word anywhere in
+ * he.json exempted every retired claim in it. The guard was effectively off
+ * for the UI strings.
+ *
+ * Narrowing it to a window around the match turned that up immediately: the
+ * mortgage calculator was still telling readers about an "annual lottery" for
+ * a programme whose registration closed in 2017 (fixed in TED-201).
+ *
+ * The number is the smallest window that keeps every legitimate correction in
+ * this repo green.
+ *
+ * TED-201 set it at 900 and recorded that going lower would mean rewriting
+ * "six older corrections". TED-204 measured instead of guessing, and that was
+ * wrong on both counts. At 600 exactly two things broke, and neither was an
+ * old correction worded badly:
+ *
+ *   1. This regex carried Amharic debunking words — `ተወግዷል`, `ተሰርዟል` — that
+ *      the Amharic copy does not actually use. What it writes is `ተነስቷል`,
+ *      `ተነስተዋል`, `አልተረጋገጠም`. So for Amharic the exemption had never worked
+ *      as designed: it passed when a Hebrew correction happened to sit
+ *      nearby, and failed otherwise. The forms in use are listed now.
+ *   2. One TED-203 pattern was too broad and was catching `ELEM Tel Aviv
+ *      South` in a directory listing, not a Sigd organiser claim.
+ *
+ * With those two fixed the window came down to 400 — once the retired Sigd
+ * date in `heritage/sigd.server.ts` had the words retiring it moved up beside
+ * it, which was a two-line edit, not a rewrite.
+ *
+ * Known limit, still stated rather than hidden: a fabrication inserted within
+ * 400 characters of a correction about the same claim inherits the exemption.
+ * Going to 300 breaks four corrections that would need real rewriting, in
+ * `db/seeds/rights.ts` (Tene Briut services), `voice/topics.server.ts` (the
+ * 1982 criminal-procedure law) and `careers/faqs.server.ts` (two). That is
+ * the measured list, for whoever picks this up next.
+ *
+ * One thing TED-204 could NOT show: a mutation where 400 catches a
+ * fabrication that 900 misses. Every correction in this repo sits in a
+ * cluster — the HIV entry alone carries three, one per locale — so anything
+ * inserted near one is inside somebody's window at any size. The tightening
+ * is justified by what it fixed (Amharic was unguarded) and by the Sigd
+ * mutation, not by a demonstration on the number itself.
+ */
+const DEBUNK_WINDOW = 400;
+
+/** The same pattern, made global so every occurrence can be located. */
+const toGlobal = (re: RegExp) =>
+  new RegExp(re.source, re.flags.includes("g") ? re.flags : `${re.flags}g`);
+
 describe("retired claims stay retired (TED-157)", () => {
   const files = SCAN_DIRS.flatMap(contentFilesUnder);
 
@@ -223,11 +476,22 @@ describe("retired claims stay retired (TED-157)", () => {
     for (const file of files) {
       const src = readFileSync(file, "utf8");
       if (!claim.pattern.test(src)) continue;
-      // Allow the claim to be named inside a paragraph that debunks it.
-      const paragraphs = src.split(/\n\s*\n/);
-      const asserted = paragraphs.filter(
-        (p) => claim.pattern.test(p) && !DEBUNK_RE.test(p),
-      );
+      // Allow the claim to be named inside copy that debunks it — but only
+      // where the debunking is close enough to be read with it.
+      //
+      // TED-201 found this mattered. The exemption used to be paragraph-wide,
+      // and a mutation proved it too generous: a fabrication inserted into the
+      // same paragraph as a long correction inherited the correction's
+      // exemption and the guard stayed green. Paragraphs in this repo run to
+      // hundreds of characters, and a reader does not read a paragraph as one
+      // unit — they read the line with the phone number on it.
+      //
+      // So the window is measured from the match, not from the paragraph.
+      const asserted = [...src.matchAll(toGlobal(claim.pattern))].filter((m) => {
+        const from = Math.max(0, m.index - DEBUNK_WINDOW);
+        const to = m.index + m[0].length + DEBUNK_WINDOW;
+        return !DEBUNK_RE.test(src.slice(from, to));
+      });
       if (asserted.length > 0) offenders.push(file.replace(`${REPO_ROOT}/`, ""));
     }
     expect(
@@ -248,8 +512,14 @@ describe("retired claims stay retired (TED-157)", () => {
  * failed the build. The three retired-claim bans added in TED-168 each land on
  * copy that exists in all three locales, so the gap surfaced immediately.
  */
+// TED-199 widened this again. The corrections written for the Tene Briut
+// sweep are built out of plain negation — "they have no psychologist", "אין
+// להם בדיקות סקר", "מה הם לא עושים" — rather than the removal vocabulary the
+// earlier waves used. A paragraph that says an organisation does not provide
+// something is a denial of the claim, never an assertion of it, and the guard
+// has to be able to tell the difference or a correction cannot be written.
 const DEBUNK_RE =
-  /(אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም)/i;
+  /(אין להם|אין לה |אינה מרפאה|אינה נותנת|אינו נותן|מה הם לא עושים|לא מפעילים|אינם נותנים|they have no|have no |has no |do not run|does not run|what they do not do|is not a clinic|are not the|אינם המטפלים|אינם המטפל|אינה נותנת את|do not provide|does not provide|אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|withdrawn|has been withdrawn|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም|ተነስቷል|ተነስተዋል|አልተረጋገጠም|ምንጩ የለም|ምንጭ ስለሌለ)/i;
 
 // ---------------------------------------------------------------------------
 // 2. Sourced money claims — ADR-021

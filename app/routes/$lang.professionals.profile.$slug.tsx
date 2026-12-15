@@ -12,14 +12,16 @@
 //     onboards. 30 of the 35 slots are these. They are `noindex,follow` and
 //     emit NO `Person` node.
 //
-// The header here used to claim "Person schema is INTENTIONALLY NOT emitted",
-// but the meta function emitted one for every slot, falling back to
-// `name: slot.title` when there was no person — a `Person` for somebody who
-// does not exist. That is the same defect TED-163 fixed for careers/stories,
-// and it is now fixed here too.
-//
 // `follow` is deliberate: these pages link to the rights, glossary and org
 // pages we do want crawled, and noindex-nofollow would strand them.
+//
+// TED-191: that rule was stated in this header from the start and the code did
+// the opposite — it emitted `Person` unconditionally and used the page title
+// as the person's name when nobody was behind the slot. 90 live URLs (30
+// anonymous slots x 3 locales) each declared a fabricated individual. The
+// guard below is now the only path to a `Person`, and the tests pin both
+// halves: anonymous slots get none, real listings still get theirs. It is the
+// same defect TED-163 fixed for careers/stories.
 
 import { Link, data } from "react-router";
 
@@ -89,7 +91,7 @@ export async function loader({ params }: Route.LoaderArgs) {
 
 export const meta: Route.MetaFunction = ({ data }) => {
   if (!data) return [{ title: "Tedros" }];
-  const { locale, slot, publicUrl } = data;
+  const { locale, slot, city, publicUrl } = data;
   const description = slot.shortDescription;
   const listed = slot.listedProfessional;
   return [
@@ -108,8 +110,9 @@ export const meta: Route.MetaFunction = ({ data }) => {
     { name: "twitter:image", content: `${publicUrl}/og-default.jpg` },
     { property: "og:type", content: "article" },
     { property: "og:locale", content: locale },
-    // A `Person` node is a claim that a specific human exists. Only emit one
-    // when a specific human actually asked to be listed.
+    // A `Person` only where there is a person. An anonymous slot gets no
+    // entity markup at all: the page describes a role, and the honest answer
+    // is silence rather than a different schema type dressed up as content.
     ...(listed
       ? [
           {
@@ -117,6 +120,9 @@ export const meta: Route.MetaFunction = ({ data }) => {
               "@context": "https://schema.org",
               "@type": "Person",
               name: listed.name,
+              // The English occupation slug, deliberately. The localized
+              // labels are plural section headings ("עורכי דין" = lawyers),
+              // which would be wrong as one individual's job title.
               jobTitle: slot.profession,
               ...(listed.phone ? { telephone: listed.phone } : {}),
               ...(listed.languages ? { knowsLanguage: listed.languages } : {}),
@@ -131,7 +137,9 @@ export const meta: Route.MetaFunction = ({ data }) => {
                 : {}),
               address: {
                 "@type": "PostalAddress",
-                addressLocality: slot.citySlug,
+                // The city's display name, not its URL slug. "jerusalem" is
+                // not a locality anyone writes down.
+                addressLocality: city ? cityName(city, locale) : slot.citySlug,
                 addressCountry: "IL",
               },
             },

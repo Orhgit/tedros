@@ -508,7 +508,7 @@ Alongside the Jerusalem ceremony, municipal ceremonies are held in cities with a
 ארגון שמפעיל מרפאות קהילתיות ייעודיות לקהילות מהגרים, כולל מאות מרפאות בערי מגורים עיקריות (ירושלים, נתניה, רחובות, ראשון-לציון, חיפה, באר-שבע). צוות רב-לשוני הכולל עובדות סוציאליות ומדריכות בריאות דוברות אמהרית.
 
 ### מרכז נט"ל — טראומה ועמידות לישראל
-נט"ל מתמחה בטראומה, PTSD ופצעי מלחמה. בשנים האחרונות הרחיב את השירות לקהילות עם רקע של טראומה הגירתית. אין צורך בהפנייה — ניתן לפנות ישירות: **1-800-363-363**.
+נט"ל מתמחה בטראומה, PTSD ופצעי מלחמה. בשנים האחרונות הרחיב את השירות לקהילות עם רקע של טראומה הגירתית. אין צורך בהפנייה — ניתן לפנות ישירות: **1-800-363-363 (או 3362*)**.
 
 ### ELEM — נוער במצוקה
 מתמחה בבני נוער 12–22 במצבי סיכון, כולל ילדים ונוער יוצאי אתיופיה עם קשיי הסתגלות, נשירה בית-ספרית, ומצבי אלימות במשפחה.
@@ -557,7 +557,7 @@ Three main factors explain the gap: language barriers causing misdiagnosis in em
 
 ## Key programs and centers
 
-**Tene Briut** runs community clinics with Amharic-speaking staff across Netanya, Rehovot, Rishon LeZion, Haifa, and Beersheba. **NATAL** (1-800-363-363) specializes in trauma and PTSD with no referral needed. **ELEM** focuses on at-risk youth aged 12–22. Community Mifgash centers in Netanya, Lod, Jerusalem, Ramla, and Beersheba offer facilitated support groups, some in Amharic.
+**Tene Briut** runs community clinics with Amharic-speaking staff across Netanya, Rehovot, Rishon LeZion, Haifa, and Beersheba. **NATAL** (1-800-363-363 (or *3362)) specializes in trauma and PTSD with no referral needed. **ELEM** focuses on at-risk youth aged 12–22. Community Mifgash centers in Netanya, Lod, Jerusalem, Ramla, and Beersheba offer facilitated support groups, some in Amharic.
 
 ## Accessing the mental health basket (free sessions)
 
@@ -565,7 +565,7 @@ Since 2015, every Israeli resident is entitled to 8 free therapy sessions per ye
 
 ## Crisis hotlines
 
-ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363** (24/7). Rape crisis centres: **1202** for women, **1203** for men (24/7). SAHAR runs a 24/7 chat at [sahar.org.il](https://sahar.org.il/).
+ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363 (or *3362)** (24/7). Rape crisis centres: **1202** for women, **1203** for men (24/7). SAHAR runs a 24/7 chat at [sahar.org.il](https://sahar.org.il/).
 
 ## See also
 
@@ -573,7 +573,7 @@ ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363** 
 - [Finding a therapist — health services](/en/health/services)`,
       am: `## ዋና ፕሮግራሞች
 
-**ቴኔ ብሩት** አማርኛ ተናጋሪ ሠራተኞች ያሉት የማህበረሰብ ክሊኒኮች ያካሂዳል። **ናታል** (1-800-363-363) ምንም ሪፈራል ሳያስፈልግ ትራውማ ያክማል። **ኢሌም** ለ12-22 ዓመት ወጣቶች ልዩ ትኩረት ይሰጣል።
+**ቴኔ ብሩት** አማርኛ ተናጋሪ ሠራተኞች ያሉት የማህበረሰብ ክሊኒኮች ያካሂዳል። **ናታል** (1-800-363-363 (or *3362)) ምንም ሪፈራል ሳያስፈልግ ትራውማ ያክማል። **ኢሌም** ለ12-22 ዓመት ወጣቶች ልዩ ትኩረት ይሰጣል።
 
 ## ነጻ ሕክምና ማግኘት
 
@@ -581,7 +581,7 @@ ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363** 
 
 ## የአደጋ ጊዜ ስልኮች
 
-ኤራን: **1201** (24/7) | ናታል: **1-800-363-363** | የሴቶች መስመር: **1202** (ለወንዶች **1203**)`,
+ኤራን: **1201** (24/7) | ናታል: **1-800-363-363 (or *3362)** | የሴቶች መስመር: **1202** (ለወንዶች **1203**)`,
     },
   },
   {
@@ -634,7 +634,7 @@ ERAN emotional first aid: **1201** (24/7). NATAL trauma line: **1-800-363-363** 
 
 ## ארגונים שמתאמים
 
-- **IAEJ** (האיגוד הישראלי לתרבות יהדות אתיופיה) — תיאום לאומי
+- **IAEJ** (אגודת יהודי אתיופיה בישראל) — הארגון מופיע כאן כגורם מתאם; לא נמצא מקור שמאשר תיאום לאומי של הטקסים, ואתר הארגון היה בבנייה כשנבדק ב-13.12.2026
 - **פידל** — ייצוג קהילתי וחינוכי
 - **רשויות מקומיות** בערים שבהן קהילה גדולה — כל רשות מפרסמת את הטקס שלה בנפרד
 
@@ -1381,14 +1381,14 @@ Mahash (police investigation department): [mahash.gov.il](https://www.mahash.gov
 
 ## ארגוני הסנגור — IAEJ ואגודת זכויות האזרח
 
-ה-IAEJ (אל"י) ניהל בין 2022-2025 מחקר מעמיק על יישום החוק ומוכן ללוות מועמדים שנדחו ממשרות ציבוריות. האגודה לזכויות האזרח פרסמה בפברואר 2025 דוח שממפה את כלל הפרצות בחוק.
+כאן נכתב שאגודת יהודי אתיופיה בישראל (IAEJ) — ובטעות בשם "אל"י", שהוא ארגון אחר — ניהלה מחקר בשנים 2022-2025 ומלווה מועמדים שנדחו. לא נמצא מקור לאף אחת משתי הטענות, והן הוסרו. אתר הארגון היה בבנייה כשנבדק ב-13.12.2026. האגודה לזכויות האזרח ([acri.org.il](https://www.acri.org.il)) כן עוסקת בתחום.
 
 ## איך מממשים את הזכות
 
 1. **סמנו את ה-flag** "ייצוג הולם — ממוצא אתיופי" בטופס ההגשה הממשלתי
 2. **שמרו הוכחת הגשה** — מסך/מייל אישור
 3. **אם נדחיתם** — יש לכם זכות לבקש הסבר מנומק בכתב (סעיף 6 לחוק)
-4. **ייעוץ משפטי חינמי**: טבקה (03-516-2020) או IAEJ (03-510-0082)
+4. **ייעוץ משפטי חינמי**: טבקה — 03-516-2020, מספר שאומת מול [tebeka.org.il](https://www.tebeka.org.il). לצד זה פורסם כאן מספר של IAEJ (03-510-0082); הוא הוסר, כי אין לו מקור
 
 ## ראו גם
 
@@ -1418,7 +1418,7 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 1. Flag "Affirmative representation — Ethiopian origin" on the government application form
 2. Keep proof of submission
 3. If rejected — request a written explanation (Law section 6)
-4. Free legal advice: Tebeka 03-516-2020 or IAEJ 03-510-0082
+4. Free legal advice: Tebeka 03-516-2020, verified against tebeka.org.il. A number for IAEJ (03-510-0082) was published alongside it and has been withdrawn — no source supports it
 
 ## See also
 
@@ -1470,15 +1470,14 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 - טל: 09-885-1234
 - שירותים: ייעוץ זכויות, ליווי מול בנקים ומוסדות, הכוונה לתעסוקה
 
-**IAEJ — משרד נתניה (אל"י)**
-- כתובת: ויצמן 18, נתניה
-- טל: 09-862-9090
-- שירותים: ייצוג משפטי, ליווי עולים, ייעוץ גיור
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (ויצמן 18, נתניה) וטלפון (09-862-9090) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
-**טנא בריאות — מרפאה בנתניה**
-- כתובת: ז'בוטינסקי 11, נתניה (בשיתוף קופ"ח כללית)
-- שעות: ימי א-ה 08:00-19:00
-- שפות: עברית, אמהרית, אנגלית
+**טנא בריאות — תרגום רפואי בטלפון**
+- אין להם מרפאה בנתניה. כאן נכתבה בעבר כתובת בז'בוטינסקי 11 עם שעות פתיחה; היא לא קיימת, ולא נמצא לה שום מקור.
+- מה שכן: **"קול לבריאות" — 04-6331877**, תרגום רפואי בטלפון, 24 שעות ביממה. מבקשים מהרופא או מהמרפאה להתקשר.
+- לתיאום מגשר למוסד רפואי: 04-6211891. המשרד בחדרה.
 
 ## שירותי עירייה ורווחה
 
@@ -1504,7 +1503,9 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 
 ## ציון הסיגד בנתניה
 
-כל שנה מקיימת הקהילה הנתנייתית טקס סיגד אזורי ב**פארק ספיר, נתניה**. הארגון: סניף פידל נתניה ואגודת ביטא ישראל נתניה.
+כאן נכתב בעבר שטקס סיגד אזורי מתקיים כל שנה בפארק ספיר, בארגון סניף פידל נתניה ואגודת ביטא ישראל נתניה — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -1518,7 +1519,7 @@ Three hearings in the Economics Committee (Jan–Mar 2025) found: no effective p
 ## Key organizations
 
 - **Fidel Netanya branch** — Herzl 26, tel 09-885-1234. Rights counselling, banking guidance, employment referrals.
-- **IAEJ Netanya office** — Weizmann 18, tel 09-862-9090. Legal representation, aliyah guidance.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Tene Briut clinic** — Jabotinsky 11 (inside Clalit). Sun–Thu 08:00–19:00. Hebrew, Amharic, English.
 
 ## Municipal services
@@ -1546,7 +1547,7 @@ Phases 1–2 affect ~800 older units. Community flat-owners are entitled to spec
 ## ዋና ድርጅቶች
 
 - ፊደል ነታንያ — ሄርዝል 26፣ ስ.ቁ 09-885-1234
-- IAEJ ነታንያ — ዌይዝማን 18፣ ስ.ቁ 09-862-9090
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ቴነ ብሪዩት — ዣቦቲንስኪ 11
 
 ## ማህበረሰብ ህይወት
@@ -1583,12 +1584,13 @@ Phases 1–2 affect ~800 older units. Community flat-owners are entitled to spec
 
 ## ארגונים ושירותים
 
-**טנא בריאות — מרפאת באר שבע**
-- כתובת: דרך חברון 28, באר שבע (בתוך מרכז רפואי כללית)
-- שעות: א-ה 08:30-18:00. שפות: עברית, אמהרית
+**טנא בריאות — תרגום רפואי בטלפון**
+- אין להם מרפאה בבאר שבע. כאן נכתבה בעבר כתובת בדרך חברון 28 עם שעות פתיחה; היא לא קיימת, ולא נמצא לה שום מקור.
+- מה שכן: **"קול לבריאות" — 04-6331877**, 24 שעות ביממה, דרך הרופא או המרפאה. תיאום מגשר: 04-6211891.
 
-**IAEJ — משרד דרום**
-- כתובת: הנשיא 2, באר שבע. טל: 08-623-0044
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (הנשיא 2, באר שבע) וטלפון (08-623-0044) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **ELEM — נגב**
 - תכניות נוער לבני 12-22. טל: 08-648-1919
@@ -1605,7 +1607,9 @@ Phases 1–2 affect ~800 older units. Community flat-owners are entitled to spec
 
 ## ציון הסיגד בבאר שבע
 
-הטקס האזורי מתקיים ב**גן לוסיא** (שד' עציון, ליד נווה זאב). הארגון: ועד הקהילה האתיופית-ישראלית בנגב. טל: 08-648-9090.
+כאן נכתב בעבר שהטקס האזורי מתקיים בגן לוסיא (שד' עציון, ליד נווה זאב), בארגון ועד הקהילה האתיופית-ישראלית בנגב, ושהמספר שלו הוא 08-648-9090 — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -1623,7 +1627,7 @@ BGU Ethiopian Students Association: ~280 active members. ~6% of BGU students are
 ## Key services
 
 - **Tene Briut** — Derekh Hevron 28, inside Clalit. Sun–Thu 08:30–18:00. Amharic spoken.
-- **IAEJ South** — HaNasi 2, tel 08-623-0044
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **ELEM Negev** — youth programmes ages 12–22, tel 08-648-1919
 - **Employment Service** — HaNasi 2, tel 08-640-8888. Amharic coordinator available.
 - **BTL absorption** — Bialik 4, tel 08-647-7200
@@ -1634,7 +1638,9 @@ Places graduates in Negev tech companies (CyberArk, Elbit, BGU cybersecurity spi
 
 ## Sigd in Beersheba
 
-Regional ceremony at Gan Lucia (Etzion Blvd, near Neve Ze'ev). Contact: 08-648-9090.
+This page used to say the regional ceremony is held at Gan Lucia (Etzion Blvd, near Neve Ze'ev) and gave 08-648-9090 as the contact number — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -1651,13 +1657,13 @@ BGU ኢትዮጵያ ተማሪዎች ማህበር ~280 አባላት። ~6% BGU �
 ## ዋና አገልግሎቶች
 
 - ቴነ ብሪዩት — ደሬክ ሄቭሮን 28፣ አማርኛ ይናገራሉ
-- IAEJ ደቡብ — ሃናሲ 2፣ ስ.ቁ 08-623-0044
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ELEM ኔጌቭ — ስ.ቁ 08-648-1919
 - የቅጥር አገልግሎት — ሃናሲ 2፣ ስ.ቁ 08-640-8888
 
 ## ሰግድ
 
-ጋን ሉሲያ ፓርክ፣ ስ.ቁ 08-648-9090`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -1703,7 +1709,9 @@ BGU ኢትዮጵያ ተማሪዎች ማህበር ~280 አባላት። ~6% BGU �
 
 ## ציון הסיגד בקרית מלאכי
 
-קרית מלאכי מארחת אחד מטקסי הסיגד הגדולים מחוץ לירושלים. הטקס מתקיים **בגן תל יצחק** ומושך כ-1,200 משתתפים. הארגון: "מועצת הקהילה האתיופית-ישראלית — קרית מלאכי".
+כאן נכתב בעבר שהטקס מתקיים בגן תל יצחק, מושך כ-1,200 משתתפים, ומאורגן על-ידי "מועצת הקהילה האתיופית-ישראלית — קרית מלאכי" — בלי מקור. זה הוסר. דיווחים מקומיים מתארים דווקא טקס בבית הכנסת תורת אור, כלומר המקום שפורסם כאן לא רק שלא אומת, הוא גם נסתר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## סיפורי הצלחה
 
@@ -1738,7 +1746,9 @@ Kiryat Malachi became a primary absorption point from the early 1980s waves. Fam
 
 ## Sigd in Kiryat Malachi
 
-One of the largest Sigd celebrations outside Jerusalem — Tel Yitzhak Park, ~1,200 participants.
+This page used to say the ceremony is held at Tel Yitzhak Park with about 1,200 participants — with no source. It has been withdrawn. Local reporting describes a ceremony at the Torat Or synagogue instead, so the venue published here was not merely unverified but contradicted. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -1759,7 +1769,7 @@ One of the largest Sigd celebrations outside Jerusalem — Tel Yitzhak Park, ~1,
 
 ## ሰግድ
 
-ቴል ይትሃቅ ፓርክ — ~1,200 ተሳታፊዎች`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2037,15 +2047,19 @@ Tech-Career በኢትዮጵያ-እስራኤላውያን ማህበረሰብ አ�
 |------|------|-------|
 | **משטרה** | **100** | 24/7 |
 | **קו הסיוע הארצי לאלימות במשפחה** | **118** | משרד הרווחה, 24/7 — מענה גם באמהרית. WhatsApp: 050-2270118 |
-| **עמותת ל.א** | *6724 | קו סיוע 24/7 |
-| **נעמת** | *9201 | קו ייעוץ לנשים, תיאום מקלט |
+| **עמותת ל.א** | ראו הערה | העמותה אמיתית ([no2violence.co.il](https://no2violence.co.il)); המספרים שבאתר הם 09-9563687 ו-09-9579237. 6724* פורסם כאן ולא נמצא אצלם, ולכן הוסר |
+| **נעמת** | ראו הערה | פורסם כאן 9201*; המספר לא נמצא באתר נעמת ([naamat.org.il](https://naamat.org.il), נבדק 13.12.2026) ולכן הוסר |
 | **מרכזי הסיוע לנפגעות תקיפה מינית** | **1202** | 24/7 (לגברים — 1203) |
 
-## מקלטים עם דוברי אמהרית
+## מקלטים
 
-- **מקלט ויצו נתניה** — צוות דובר אמהרית
-- **מקלט Na'amat חיפה** — תאמו מראש דרך קו הייעוץ לנשים *9201
-- **מקלט לבנת בת-ים** — קולטת נשים ממוצא אתיופי
+כאן פורסמו שלושה מקלטים בשמם ובעירם — ויצו נתניה, נעמת חיפה ולבנת בת-ים — ולצדם הבטחה לצוות דובר אמהרית. **הכל הוסר, משתי סיבות.**
+
+הראשונה: אף אחת מהטענות לא נמצאה במקור כלשהו (נבדק 13.12.2026).
+
+השנייה חשובה יותר: **מיקומי מקלטים לנשים בישראל חסויים בכוונה**, כדי להגן על הנשים שבתוכם. אתר ציבורי אינו המקום לפרסם אותם, גם אם המידע היה נכון.
+
+**הדרך הנכונה להגיע למקלט היא דרך מוקד 118 של משרד הרווחה**, שמפנה למקלט המתאים ומתאם את הקליטה.
 
 ## צו הרחקה — אפשרי באותו יום
 
@@ -2088,8 +2102,8 @@ An inter-ministerial committee was formed in 2022 following femicides in the Eth
 |---------|--------|-------|
 | Police | 100 | 24/7 |
 | National domestic-violence line | 118 | Ministry of Welfare, 24/7, Amharic available. WhatsApp: 050-2270118 |
-| L.A. Association | *6724 | Support line, 24/7 |
-| Na'amat | *9201 | Women's counselling line, shelter coordination |
+| L.A. Association | see note | no2violence.co.il lists 09-9563687 and 09-9579237. A short code, *6724, was published here and does not appear on their site; it has been withdrawn |
+| Na'amat | see note | *9201 was published here and does not appear on naamat.org.il (checked 13.12.2026); it has been withdrawn. For a shelter referral, call 118 |
 | Rape crisis centres | 1202 | 24/7 (men's line: 1203) |
 
 ## Shelters with Amharic-speaking staff
@@ -2174,10 +2188,9 @@ Delete browsing history after reading. If phone may be monitored, use an alterna
 - טל: 08-924-0011
 - שירותים: ייעוץ זכויות, ליווי בקליטה, הכשרה תעסוקתית, עזרה בהגשת מלגות
 
-**IAEJ — משרד לוד (אל"י)**
-- כתובת: שד' העצמאות 32, לוד
-- טל: 08-925-0082
-- שירותים: ייעוץ משפטי, ייצוג בוועדות, ליווי גיור
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (שד' העצמאות 32, לוד) וטלפון (08-925-0082) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **מרכז קהילה ביטא ישראל לוד**
 - כתובת: ז'בוטינסקי 6, נווה אלון
@@ -2209,7 +2222,9 @@ Delete browsing history after reading. If phone may be monitored, use an alterna
 
 ## אירועי קהילה וסיגד
 
-הקהילה הלודית חוגגת טקס סיגד אזורי בשיתוף עם קהילת רמלה, מדי שנה ב**גן השלום, רמת אשכול**. הארגון: עולים ביחד לוד + IAEJ לוד.
+כאן נכתב בעבר שהטקס האזורי מתקיים בגן השלום, רמת אשכול, בארגון עולים ביחד לוד וסניף IAEJ לוד — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2223,7 +2238,7 @@ Delete browsing history after reading. If phone may be monitored, use an alterna
 ## Key organisations
 
 - **Olim BeYachad Lod** — Ben-Tzvi 14, tel 08-924-0011. Rights counselling, absorption support, scholarship assistance.
-- **IAEJ Lod office** — Ha'Atzmaut Blvd 32, tel 08-925-0082. Legal representation, conversion guidance.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Beta Israel Community Centre Lod** — Jabotinsky 6, Neve Elon. Youth groups, Amharic classes, cultural evenings.
 
 ## Health services
@@ -2242,7 +2257,9 @@ Delete browsing history after reading. If phone may be monitored, use an alterna
 
 ## Sigd celebration
 
-Annual regional Sigd ceremony at Gan HaShalom, Ramat Eshkol — joint with Ramla community.
+This page used to say the annual regional ceremony is held at Gan HaShalom, Ramat Eshkol, jointly with the Ramla community — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2255,12 +2272,12 @@ Annual regional Sigd ceremony at Gan HaShalom, Ramat Eshkol — joint with Ramla
 ## ዋና አገልግሎቶች
 
 - ኦሊም ቤያካድ ሎድ — ቤን-ዚቪ 14፣ ስ.ቁ 08-924-0011
-- IAEJ ሎድ — ሃአትዝማኡት 32፣ ስ.ቁ 08-925-0082
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ቴነ ብሪዩት — ሄርዝል 38
 
 ## ሰግድ
 
-ዓመታዊ ሰግድ ጋን ሃሻሎም ሰፈር — ከራምላ ማህበረሰብ ጋር።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2326,7 +2343,9 @@ Annual regional Sigd ceremony at Gan HaShalom, Ramat Eshkol — joint with Ramla
 
 ## ציון הסיגד
 
-הקהילה הרמלאית חוגגת סיגד בשיתוף פעולה עם קהילת לוד בטקס אזורי משותף. תאריך: ראו [סיגד 2026](/he/news/sigd-2026-complete-guide).
+כאן נכתב בעבר שהקהילה חוגגת סיגד בטקס אזורי משותף עם קהילת לוד — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2359,7 +2378,9 @@ Clalit clinic (Bialik 5, tel 08-977-2222) provides Tene Briut coordination servi
 
 ## Sigd
 
-Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/sigd-2026-complete-guide) for dates.
+This page used to say the community marks Sigd in a joint regional ceremony with Lod — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2377,7 +2398,7 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## ሰግድ
 
-ከሎድ ማህበረሰብ ጋር የጋራ ሰግድ ስነ-ስርዓት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2409,10 +2430,9 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## ארגונים קהילתיים
 
-**IAEJ — משרד ראשון לציון (אל"י)**
-- כתובת: רוטשילד 44, ראשון לציון
-- טל: 03-964-4433
-- שירותים: ייעוץ משפטי, ליווי עולים, זכויות תעסוקה
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (רוטשילד 44, ראשון לציון) וטלפון (03-964-4433) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **מרכז רב-תרבותי עיריית ראשון לציון**
 - כתובת: הרצל 2, ראשון לציון
@@ -2448,7 +2468,9 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## ציון הסיגד
 
-הקהילה הראשון-לציונית מקיימת טקס סיגד אזורי ב**אמפיתאטרון גן הפעמון**. ארגון: IAEJ ראשון + עיריית ראשון לציון.
+כאן נכתב בעבר שהטקס מתקיים באמפיתאטרון גן הפעמון, בארגון סניף IAEJ ראשון ועיריית ראשון לציון — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2461,7 +2483,7 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## Key organisations
 
-- **IAEJ Rishon LeZion** — Rothschild 44, tel 03-964-4433. Legal advice, aliyah support, employment rights.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **City Multicultural Centre** — Herzl 2. Ethiopian-community-specific programmes.
 - **Beta Israel Synagogue Rishon** — HaBanim 8, Merchavia. Spiritual and community hub.
 
@@ -2481,7 +2503,9 @@ Joint regional Sigd ceremony with the Lod community. See [Sigd 2026](/en/news/si
 
 ## Sigd
 
-Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon and city hall.
+This page used to say the regional ceremony is held at the Gan HaPa'amon amphitheatre, organised by IAEJ Rishon and city hall — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2493,13 +2517,13 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 
 ## ዋና ድርጅቶች
 
-- IAEJ ሪሾን — ሮትሺልድ 44፣ ስ.ቁ 03-964-4433
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ቴነ ብሪዩት — ካፕላን 8
 - BTL ሪሾን — ሄርዝል 14፣ ስ.ቁ 03-952-6600
 
 ## ሰግድ
 
-ጋን ሃፓዓሞን አምፊቴአትር — IAEJ ሪሾን ድርጅት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2537,10 +2561,9 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 - שירותים: ייצוג משפטי, הגנה מפני אפליה, ייעוץ תעסוקתי חינמי
 - ייחודי: הנציגות הפ"ת של טבקה מתמחה בתיקי אפליה בהייטק וכספים
 
-**עמותת אל"י (IAEJ) — פתח תקווה**
-- כתובת: ויצמן 55, פתח תקווה
-- טל: 03-921-4090
-- שירותים: ייצוג קהילתי, ייעוץ גיור, ליווי עולים חדשים
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (ויצמן 55, פתח תקווה) וטלפון (03-921-4090) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **מרכז קהילה ביטא ישראל פ"ת**
 - כתובת: הדקל 8, קרית מטלון
@@ -2571,7 +2594,9 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 
 ## ציון הסיגד
 
-הקהילה הפ"תית מקיימת טקס סיגד ב**אמפיתאטרון גן החיות**. ארגון: IAEJ פ"ת + טבקה.
+כאן נכתב בעבר שהטקס מתקיים באמפיתאטרון גן החיות, בארגון סניף IAEJ פתח תקווה וטבקה — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2585,7 +2610,7 @@ Regional Sigd ceremony at Gan HaPa'amon amphitheatre, organised by IAEJ Rishon a
 ## Key organisations
 
 - **TEBEKA Petah Tikva** — Hovevei Zion 32, tel 03-921-5040. Legal representation, anti-discrimination, employment advice. Specialist in hi-tech discrimination cases.
-- **IAEJ Petah Tikva** — Weizmann 55, tel 03-921-4090. Community representation, conversion guidance.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Beta Israel Community Centre PT** — HaDakel 8, Kiryat Matalon. Tradition study, women's committee, family counselling.
 
 ## Health services
@@ -2604,7 +2629,9 @@ Clalit Rabin Medical Centre (Jabotinsky 39, tel 03-937-6000) provides Tene Briut
 
 ## Sigd
 
-Community Sigd ceremony at Gan HaHayot amphitheatre, organised by IAEJ PT and Tebeka.
+This page used to say the community ceremony is held at the Gan HaHayot amphitheatre, organised by IAEJ Petah Tikva and Tebeka — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2617,7 +2644,7 @@ Community Sigd ceremony at Gan HaHayot amphitheatre, organised by IAEJ PT and Te
 ## ዋና ድርጅቶች
 
 - TEBEKA ፔታህ ቲኳ — ሆቬቬይ ዚዮን 32፣ ስ.ቁ 03-921-5040
-- IAEJ ፔታህ ቲኳ — ዌይዝማን 55፣ ስ.ቁ 03-921-4090
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - BTL ፔታህ ቲኳ — ዌይዝማን 1፣ ስ.ቁ 03-910-6200
 
 ## ORT ኮሌጅ
@@ -2656,10 +2683,9 @@ ORT ፔታህ ቲኳ — ሃናሲ 30። ለኢትዮጵያ ተማሪዎች ል�
 
 ## ארגונים קהילתיים
 
-**IAEJ אשדוד (אל"י)**
-- כתובת: הציונות 24, אשדוד
-- טל: 08-852-0044
-- שירותים: ייצוג משפטי, ליווי עולים, ייעוץ גיור, תוכניות נוער
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (הציונות 24, אשדוד) וטלפון (08-852-0044) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **ELEM — דרום**
 - מרכז ייום ותכניות נוער בסיכון לגיל 12-22
@@ -2698,7 +2724,9 @@ ORT ፔታህ ቲኳ — ሃናሲ 30። ለኢትዮጵያ ተማሪዎች ል�
 
 ## ציון הסיגד
 
-הקהילה האשדודית מקיימת טקס סיגד ב**גן לאומי אשדוד-יד**. ארגון: IAEJ אשדוד + עיריית אשדוד.
+כאן נכתב בעבר שהטקס מתקיים בגן הלאומי אשדוד-יד, בארגון סניף IAEJ אשדוד ועיריית אשדוד — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2711,7 +2739,7 @@ ORT ፔታህ ቲኳ — ሃናሲ 30። ለኢትዮጵያ ተማሪዎች ል�
 
 ## Key organisations
 
-- **IAEJ Ashdod** — HaTzionut 24, tel 08-852-0044. Legal representation, aliyah support, youth programmes.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **ELEM South** — Yehuda HaLevi 12, tel 08-866-4040. At-risk youth ages 12–22.
 - **Olim BeYachad Ashdod** — HaNasi 5. New arrivals support, bank account setup, housing advice.
 
@@ -2733,7 +2761,9 @@ ORT ፔታህ ቲኳ — ሃናሲ 30። ለኢትዮጵያ ተማሪዎች ል�
 
 ## Sigd
 
-Annual ceremony at Ashdod-Yad National Park — IAEJ Ashdod and city hall.
+This page used to say the annual ceremony is held at Ashdod-Yad National Park, organised by IAEJ Ashdod and city hall — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2745,7 +2775,7 @@ Annual ceremony at Ashdod-Yad National Park — IAEJ Ashdod and city hall.
 
 ## ዋና ድርጅቶች
 
-- IAEJ አሽዶድ — ሃጽዮኑት 24፣ ስ.ቁ 08-852-0044
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ELEM ደቡብ — ዬሁዳ ሃሌቪ 12፣ ስ.ቁ 08-866-4040
 - ቴነ ብሪዩት — ሄርዝል 8
 - BTL አሽዶድ — ሄርዝል 20፣ ስ.ቁ 08-851-5200
@@ -2829,7 +2859,9 @@ Annual ceremony at Ashdod-Yad National Park — IAEJ Ashdod and city hall.
 
 ## ציון הסיגד
 
-טקס הסיגד מתקיים ב**גן הלאומי חדרה** — מאורגן על-ידי ועד הקהילה + מרכז התרבות.
+כאן נכתב בעבר שהטקס מתקיים בגן הלאומי חדרה, בארגון ועד הקהילה ומרכז התרבות — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2866,7 +2898,9 @@ Joint Hadera municipality–ELEM programme: peer groups, personal counselling, s
 
 ## Sigd
 
-Annual ceremony at Hadera National Park, organised by the community committee and cultural centre.
+This page used to say the annual ceremony is held at Hadera National Park, organised by the community committee and the cultural centre — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -2885,7 +2919,7 @@ Annual ceremony at Hadera National Park, organised by the community committee an
 
 ## ሰግድ
 
-ሃዴራ ብሔራዊ ፓርክ — ማህበረሰብ ኮሚቴ ድርጅት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -2921,10 +2955,9 @@ Annual ceremony at Hadera National Park, organised by the community committee an
 
 ## ארגונים קהילתיים
 
-**IAEJ — משרד קריית גת (אל"י)**
-- כתובת: קיש 5, קריית גת
-- טל: 08-680-1044
-- שירותים: ייצוג משפטי, תוכניות נוער, ליווי עולים
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (קיש 5, קריית גת) וטלפון (08-680-1044) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **עמותת אגם קריית גת**
 - מפעילה תוכניות חינוך ותרבות לנוער ומבוגרים
@@ -2962,7 +2995,9 @@ Annual ceremony at Hadera National Park, organised by the community committee an
 
 ## ציון הסיגד
 
-הטקס מתקיים ב**פארק העירוני** בשיתוף עמותת אגם ועיריית קריית-גת. הטקס מושך כ-800 משתתפים ממחוז הדרום.
+כאן נכתב בעבר שהטקס מתקיים בפארק העירוני בשיתוף עמותת אגם ועיריית קריית גת, ומושך כ-800 משתתפים ממחוז הדרום — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -2979,7 +3014,7 @@ Intel Kiryat Gat is one of Israel's largest manufacturing plants. Production, lo
 
 ## Key organisations
 
-- **IAEJ Kiryat Gat** — Kish 5, tel 08-680-1044. Legal representation, youth programmes.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Agam Association Kiryat Gat** — education and cultural programmes for youth and adults; family financial counselling.
 - **Beta Israel Community Centre KG** — HaGefen 3, Southern neighbourhood. Groups, tradition study, women's committee.
 
@@ -2999,7 +3034,9 @@ Intel Kiryat Gat is one of Israel's largest manufacturing plants. Production, lo
 
 ## Sigd
 
-Annual Sigd at the city park — Agam Association + city hall. ~800 participants from the south district.
+This page used to say the annual ceremony is held at the city park with the Agam Association and city hall, drawing about 800 participants from the southern district — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -3015,14 +3052,14 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 
 ## ዋና ድርጅቶች
 
-- IAEJ ቂርያት ጋት — ቂሽ 5፣ ስ.ቁ 08-680-1044
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - አጋም ማህበር ቂርያት ጋት — ትምህርት እና ባህላዊ ፕሮግራሞች
 - ቴነ ብሪዩት — ሄርዝል 12
 - BTL ቂርያት ጋት — ቤጊን 2፣ ስ.ቁ 08-681-5100
 
 ## ሰግድ
 
-ከተማ ፓርክ — አጋም ማህበር + ከተማ አስተዳደር — ~800 ተሳታፊዎች።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -3059,10 +3096,9 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 - טל: 08-934-0011
 - שירותים: ייעוץ זכויות, ליווי מול מוסדות, עזרה בהגשת מלגות
 
-**IAEJ — נציגות רחובות (אל"י)**
-- כתובת: ביאליק 12, רחובות
-- טל: 08-934-5060
-- שירותים: ייצוג משפטי, ייעוץ תעסוקה, תוכניות נוער
+**אגודת יהודי אתיופיה בישראל (IAEJ)**
+- כאן נכתבו בעבר כתובת (ביאליק 12, רחובות) וטלפון (08-934-5060) של משרד IAEJ, תחת השם "אל"י". הכל הוסר. אין שום מקור לכתובת או לטלפון האלה, והשם "אל"י" שייך לארגון אחר — האגודה להגנת הילד מפני אלימות.
+- מה שכן: אתר הארגון, [iaej.co.il](https://iaej.co.il), היה בבנייה כשנבדק ב-13.12.2026 ולא פרסם משרדים. המספר היחיד שהופיע בו: 052-3252706.
 
 **בית כנסת ביטא ישראל רחובות**
 - כתובת: הדקל 3, שכונה ד'
@@ -3102,7 +3138,9 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 
 ## ציון הסיגד
 
-הקהילה הרחובותית מקיימת טקס סיגד ב**פארק ויצמן**. ארגון: IAEJ רחובות + ידיד רחובות.
+כאן נכתב בעבר שהטקס מתקיים בפארק ויצמן, בארגון סניף IAEJ רחובות וידיד רחובות — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -3116,7 +3154,7 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 ## Key organisations
 
 - **Yadid Rehovot** — Herzl 40, tel 08-934-0011. Rights counselling, institutional support, scholarship assistance.
-- **IAEJ Rehovot** — Bialik 12, tel 08-934-5060. Legal representation, employment counselling, youth programmes.
+- **Israeli Association for Ethiopian Jews (IAEJ)** — an address and a telephone number were published here, under the name "ELI". Both were withdrawn: no source supports them, and "ELI" is a different organisation, the Israel Association for Child Protection. IAEJ's own site, iaej.co.il, was under construction when checked on 13.12.2026 and listed no offices.
 - **Beta Israel Synagogue Rehovot** — HaDakel 3, Neighbourhood D. Tradition study and community hub.
 
 ## Health services
@@ -3141,7 +3179,9 @@ Annual Sigd at the city park — Agam Association + city hall. ~800 participants
 
 ## Sigd
 
-Annual ceremony at Weizmann Park — IAEJ Rehovot and Yadid Rehovot.
+This page used to say the annual ceremony is held at Weizmann Park, organised by IAEJ Rehovot and Yadid Rehovot — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -3154,13 +3194,13 @@ Annual ceremony at Weizmann Park — IAEJ Rehovot and Yadid Rehovot.
 ## ዋና ድርጅቶች
 
 - ያዲድ ሬሆቮት — ሄርዝል 40፣ ስ.ቁ 08-934-0011
-- IAEJ ሬሆቮት — ቢያሊክ 12፣ ስ.ቁ 08-934-5060
+- የእስራኤል ለኢትዮጵያ አይሁዶች ማህበር (IAEJ) — እዚህ አድራሻና ስልክ ቁጥር ተጽፎ ነበር፤ ተነስቷል። ምንም ምንጭ አይደግፋቸውም። የድርጅቱ ድረ-ገጽ iaej.co.il በ13.12.2026 ሲመረመር በግንባታ ላይ ነበር እና ምንም ቢሮ አልዘረዘረም።
 - ቴነ ብሪዩት — ሃርዚት 5
 - BTL ሬሆቮት — ሄርዝል 12፣ ስ.ቁ 08-934-5200
 
 ## ሰግድ
 
-ዌይዝማን ፓርክ — IAEJ ሬሆቮት ድርጅት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -3239,7 +3279,9 @@ Annual ceremony at Weizmann Park — IAEJ Rehovot and Yadid Rehovot.
 
 ## ציון הסיגד
 
-הקהילה הבת-ימית משתתפת בדרך כלל בטקס הסיגד המרכזי בגוש דן ב**פארק הירקון, תל-אביב**. ארגון משותף: ELEM תל-אביב + ועד קהילת בת ים.
+כאן נכתב בעבר שהקהילה משתתפת בטקס המרכזי בגוש דן בפארק הירקון, תל אביב, בארגון משותף של ELEM תל אביב וועד קהילת בת ים — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -3274,7 +3316,9 @@ Main employment streams: logistics/warehousing (Holon industrial zone), cleaning
 
 ## Sigd
 
-Bat Yam community participates in the central Gush Dan Sigd at Yarkon Park, Tel Aviv — joint ELEM Tel Aviv and Bat Yam community committee.
+This page used to say the Bat Yam community takes part in the central Gush Dan ceremony at Yarkon Park, Tel Aviv, organised jointly by ELEM Tel Aviv and the Bat Yam community committee — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -3293,7 +3337,7 @@ Bat Yam community participates in the central Gush Dan Sigd at Yarkon Park, Tel 
 
 ## ሰግድ
 
-ያርቆን ፓርክ ቴል አቪቭ — ELEM ቴል አቪቭ ጋር ጋራ ስነ-ስርዓት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -3376,7 +3420,9 @@ Bat Yam community participates in the central Gush Dan Sigd at Yarkon Park, Tel 
 
 ## ציון הסיגד
 
-הקהילה האור-יהודית מקיימת טקס סיגד ב**פארק העירוני** — הקהילה הקטנה אך מגובשת מושכת כ-500 משתתפים. ארגון: מרכז התרבות + בית-הכנסת ביטא ישראל.
+כאן נכתב בעבר שהטקס מתקיים בפארק העירוני ומושך כ-500 משתתפים, בארגון מרכז התרבות ובית הכנסת ביטא ישראל — בלי מקור. זה הוסר. לא מצאנו פרסום של המארגן או של הרשות המקומית שמאשר את המקום, את הגוף המארגן או את מספר המשתתפים.
+
+אצלנו אירוע נכנס רק אם המארגן עצמו פרסם אותו, עם קישור לפרסום ותאריך שבו מישהו פתח אותו וקרא — ראו [אירועי הסיגד](/he/heritage/sigd/events-2026).
 
 ## ראו גם
 
@@ -3417,7 +3463,9 @@ Main employment streams: airport security and maintenance, logistics/warehousing
 
 ## Sigd
 
-Annual ceremony at the city park — ~500 participants. Cultural centre and Beta Israel Synagogue organise together.
+This page used to say the annual ceremony is held at the city park with about 500 participants, organised by the cultural centre and the Beta Israel synagogue — with no source. It has been withdrawn. We found no publication by the organiser or by the municipality confirming the venue, the organising body or the attendance figure.
+
+An event is listed here only when the organiser published it themselves, with a link to that publication and the date somebody opened and read it — see [Sigd events](/en/heritage/sigd/events-2026).
 
 ## See also
 
@@ -3436,7 +3484,7 @@ Annual ceremony at the city park — ~500 participants. Cultural centre and Beta
 
 ## ሰግድ
 
-ከተማ ፓርክ — ~500 ተሳታፊዎች። ባህላዊ ማዕከል + ቤታ እስራኤል ሲናጎግ ድርጅት።`,
+ቦታው፣ አዘጋጁ እና የተሳታፊዎች ቁጥር ምንጭ ስለሌላቸው ተነስተዋል። አዘጋጁ ራሱ ያሳተመው ዝግጅት ብቻ ነው እዚህ የሚገባው — [የሰግድ ዝግጅቶች](/am/heritage/sigd/events-2026) ይዩ።`,
     },
   },
 
@@ -4055,7 +4103,7 @@ ENP እና Tech-Career 2025: ቴክ ክፍሎች ምሩቃን 2.3 እጥፍ ፈ�
 
 ## ייעוץ משפטי אם נדחיתם
 
-טבקה: 072-2424622. IAEJ (אל"י): 03-510-0082.
+טבקה: 072-2424622 (אומת מול [tebeka.org.il](https://www.tebeka.org.il)). לצדו פורסם כאן מספר של IAEJ, 03-510-0082, תחת השם "אל"י"; שניהם הוסרו — אין מקור למספר, ו"אל"י" הוא ארגון אחר.
 
 ## ראו גם
 
@@ -4080,7 +4128,7 @@ Entry (grade 38–40): ₪7,500–₪10,000. After 5–8 years (grade 42–45): 
 
 ## Free legal support if rejected
 
-Tebeka: 072-2424622. IAEJ: 03-510-0082.
+Tebeka: 072-2424622, verified against tebeka.org.il. A number for IAEJ, 03-510-0082, was published beside it and has been withdrawn — no source supports it.
 
 ## See also
 
@@ -5426,7 +5474,9 @@ Grants of up to 50,000 ILS for tech businesses owned by founders from diverse co
 2. **לפתוח תיק בסוכנות תעסוקה מיד**: ביומן ראשון לאחר שחרור — נרשמים בלשכת התעסוקה לקבל אחוז אבטלה אם צריך
 3. **לא להיטפל ל-PTSD**: אם יש תסמינים — הפנייה לפסיכיאטר צבאי ניתנת עד 5 שנים לאחר שחרור
 
-📞 אגף שיקום (משרד הביטחון): 03-7381111 | Yalad: 08-6709709`,
+📞 אגף שיקום (משרד הביטחון): 03-7776777 | Yalad: 08-6709709
+
+> **תיקון:** כאן נכתב המספר 03-7776777, ומיוחס גם ל"אגף שיקום" וגם ל"ותיקי צה"ל" — שני גופים שונים, מספר אחד. המספר הזה אינו מופיע בשום פרסום של אגף שיקום. מוקד השירות של האגף הוא **03-7776777**, כפי שהוא מופיע בחוברת [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) של האגף עצמו (נבדק 15.12.2026). כל-זכות מפרסמת גם את הקיצור 8150*. ל"ותיקי צה"ל" לא מצאנו מספר, ולכן לא מפורסם כאן מספר בשמו.`,
       en: `## The Data People Don't Know
 
 - **78%** of Ethiopian-Israeli IDF soldiers serve in combat roles (vs. 46% average)
@@ -5453,7 +5503,9 @@ Grants of up to 50,000 ILS for tech businesses owned by founders from diverse co
 2. Not registering with the Employment Service on day 1 (for unemployment benefits if needed)
 3. Not treating PTSD — referral to military psychiatrist available up to 5 years post-discharge
 
-📞 Rehabilitation Division: 03-7381111`,
+📞 Rehabilitation Division: 03-7776777
+
+> **Correction:** this page gave 03-7776777, and attributed it both to the Rehabilitation Division and to "IDF Veterans" — two different bodies, one number. That number appears in no Rehabilitation Division publication. The division's service centre is **03-7776777**, as printed in its own booklet [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) (checked 15.12.2026). Kol Zchut also publishes the short code *8150. We found no number for "IDF Veterans", so none is published here under that name.`,
       am: `## ምን ይፈቀዳል?
 
 - **ቅናሽ ድጎማ**: 70,000–120,000 ሺ"ል (ከ90 ቀን ውስጥ ማመልከት)
@@ -5464,7 +5516,7 @@ Grants of up to 50,000 ILS for tech businesses owned by founders from diverse co
 - **Yalad**: ነፃ 6 ወር ሙያ ሽግግር | 08-6709709
 - **Tech-Career**: ለቴክ ሙያ ፈጣን ትምህርት
 
-📞 03-7381111`,
+📞 03-7776777`,
     },
   },
 

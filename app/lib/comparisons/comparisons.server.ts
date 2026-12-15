@@ -377,9 +377,9 @@ Two leading routes to tech, but the models are very different.
       {
         label: { he: "סוג-שירות", en: "Service type", am: "የአገልግሎት ዓይነት" },
         a: {
-          he: "תיווך-תרבותי + מתאמי-בריאות",
-          en: "Cultural mediation + health navigators",
-          am: "የባህል ድልድይ",
+          he: "תרגום רפואי בטלפון + גישור תרבותי בתוך מוסדות רפואיים",
+          en: "Telephone medical interpretation + cultural mediation inside medical institutions",
+          am: "በስልክ የሕክምና ትርጉም + በተቋማት ውስጥ የባህል ሽምግልና",
         },
         b: {
           he: "רפואה-ראשונית + תרופות + אשפוז",
@@ -421,7 +421,15 @@ Two leading routes to tech, but the models are very different.
       },
       {
         label: { he: "כיסוי-גיאוגרפי", en: "Geographic coverage", am: "ጂኦግራፊካዊ ሽፋን" },
-        a: { he: "6 סניפים-מרכזיים", en: "6 main branches", am: "6 ዋና ቅርንጫፎች" },
+        // Not "6 branches": there is one office, in Hadera. The mediators
+        // travel to the medical institution by prior arrangement, and the
+        // interpretation line is national because it is a phone line
+        // (TED-199, checked against tene-briut.org.il).
+        a: {
+          he: "משרד אחד בחדרה; קו התרגום ארצי, והמגשרים מגיעים למוסד בתיאום",
+          en: "One office in Hadera; the phone line is national, and mediators travel to the institution by arrangement",
+          am: "በሐደራ አንድ ቢሮ፤ የስልክ መስመሩ ብሔራዊ ነው",
+        },
         b: { he: "כל הארץ", en: "Nationwide", am: "በመላ ሀገሪቱ" },
       },
     ],
@@ -436,9 +444,9 @@ Two leading routes to tech, but the models are very different.
 ## איך משתמשים בשניהם?
 
 1. **רגילה**: כל האזרחים חברים בקופ"ח (כללית, מכבי, מאוחדת, או לאומית).
-2. **כשנדרש תיווך-תרבותי**: בקש/י ממתאם/ת טנא-בריאות ללוות אותך בפגישה. השירות חינמי לזכאים.
-3. **כשמדובר במחלות-כרוניות שכיחות בקהילה** (סוכרת, יל"ד): טנא בריאות מבצעת אבחון-מוקדם בקהילה ⇒ שיתוף-פעולה עם הקופ"ח שלך.
-4. **לבעיות-מורכבות**: בקש/י הפניה דרך קופ"ח + מתאם/ת טנא-בריאות יחד.
+2. **כשהשפה מקשה בפגישה**: בקשו מהרופא או מהמרפאה להתקשר ל"קול לבריאות" — 04-6331877, 24 שעות ביממה. זה קו שמופעל על ידי איש המקצוע, לא על ידי המטופל.
+3. **בשירותי בריאות הנפש והגמילה**: אפשר לתאם מראש מגשר דובר אמהרית או טיגרינית שיגיע למוסד — 04-6211891.
+4. **למניעה ולידע**: הרצאות, ימי בריאות וסדנאות תזונה של טנא בריאות. **הבדיקות, האבחון והמעקב עצמם מגיעים מקופת החולים** — טנא בריאות אינה עורכת בדיקות סקר.
 
 ## לעולם אל תעדיפו זה על-זה
 
@@ -451,9 +459,9 @@ HMO = legally mandatory health insurance (every citizen must be a member). Tene 
 ## How to use both
 
 1. **Standard**: all citizens are HMO members (Clalit, Maccabi, Meuhedet, or Leumit).
-2. **When cultural mediation is needed**: request a Tene Briut navigator to accompany you. Free for eligible.
-3. **For chronic diseases common in the community** (diabetes, hypertension): Tene Briut runs community-level early detection ⇒ cooperates with your HMO.
-4. **For complex issues**: request HMO referral + Tene Briut navigator together.
+2. **When language is the obstacle in a consultation**: ask your doctor or the clinic to call "Kol LaBriut" — 04-6331877, 24 hours a day. It is reached by the professional, not by the patient.
+3. **In mental health and addiction services**: an Amharic- or Tigrinya-speaking mediator can be arranged in advance to attend — 04-6211891.
+4. **For prevention and knowledge**: Tene Briut lectures, health days and nutrition workshops. **The testing, diagnosis and follow-up themselves come from your health fund** — Tene Briut does not run screening.
 
 ## Never replace one with the other
 
@@ -466,8 +474,8 @@ HMO = ሕጋዊ ግዴታ። ቴኔ ብሪዩት = ተጨማሪ የባህል ድ
 ## ሁለቱንም መጠቀም
 
 1. **መደበኛ**: ሁሉም ዜጎች የHMO አባል ናቸው።
-2. **የባህል ድልድይ ሲፈልጉ**: የቴኔ ብሪዩት አማካሪ ይጠይቁ።
-3. **ለማህበረሰብ የተለመዱ በሽታዎች**: ቴኔ ብሪዩት ቀደም ብሎ ይለያል።
+2. **ቋንቋ እንቅፋት ሲሆን**: ሐኪምዎ 04-6331877 እንዲደውል ይጠይቁ (በቀን 24 ሰዓት)። አስታራቂ ለማቀናጀት — 04-6211891።
+3. **ለመከላከልና ለእውቀት**: ንግግሮች፣ የጤና ቀናትና የአመጋገብ ወርክሾፖች። **ምርመራውና ክትትሉ ራሱ ከጤና ፈንድዎ ይመጣል** — ጤና ብርሃት የምርመራ ፍተሻ አያካሂድም።
 
 ማንም በሌላው አይተካም።
 `,

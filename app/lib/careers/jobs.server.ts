@@ -57,6 +57,16 @@ export interface JobPostingEntry {
     currency: string;
     unitText: "HOUR" | "DAY" | "WEEK" | "MONTH" | "YEAR";
   };
+  /**
+   * Where this employer published this vacancy — required, not optional
+   * (TED-196).
+   *
+   * Eight postings were once seeded here attributed to real ministries and
+   * municipalities for vacancies none of them had published. An optional
+   * field would have let that happen again; a required one makes the
+   * absence of a source a compile error rather than a discovery.
+   */
+  sourceUrl: string;
   /** Order-50 affirmative-action flag. */
   affirmativeAction: boolean;
   /** Career track this job belongs to. */

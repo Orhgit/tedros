@@ -48,9 +48,17 @@ const EXPECTED_URLS: Record<keyof typeof SITEMAPS, number> = {
   // above the homepage for `tedros.co.il`; a noindex page must not be submitted.
   core: 279,
   rights: 213,
-  // TED-187: 147 -> 117. The ten careers/stories detail pages are noindex
-  // (composite illustrations, zero impressions in the six weeks to 8.11.2026),
-  // so they are no longer submitted. /careers/stories itself stays.
+  // 147 -> 117. TED-187 stopped submitting the ten careers/stories detail
+  // pages (composite illustrations, zero impressions in the six weeks to
+  // 8.11.2026); /careers/stories itself stays.
+  //
+  // The merge of these two branches looked like it should subtract twice:
+  // TED-199 also withdrew a success story, in three locales, because it
+  // described a Tene Briut training programme and a Rambam placement that do
+  // not exist. It does not subtract, and the reason is worth keeping. The
+  // withdrawal removed a story from the registry, and TED-187 had already
+  // removed every story *URL* from this sitemap. The content fix stands —
+  // `careers/stories.server.ts` carries it — but it changes no count here.
   careers: 117,
   health: 147,
   // TED-169 took this to 687 (+9: the three Sigd season routes, 3 locales each).

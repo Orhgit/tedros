@@ -58,17 +58,21 @@ export const CONDITIONS: HealthConditionEntry[] = [
 
 הדרך הטובה ביותר להתמודד עם הסוכרת מתחילה בגילוי מוקדם. בדיקת סוכר לאחר צום (FBG) ובדיקת HbA1c זמינות דרך קופות-החולים בישראל, ומומלץ לכל מי שמעל גיל 35 לבצע אותן אחת לשנה. תזונה מאוזנת הכוללת הפחתת פחמימות פשוטות, הגברת סיבים תזונתיים, ושמירה על פעילות גופנית יכולים לדחות ואף למנוע את התפתחות המחלה.
 
-לבני הקהילה שכבר אובחנו — חשוב לדעת שיש תמיכה. שירות תנה בריאות (Tene Briut) מספק ליווי בעברית ובאמהרית לניהול מחלות כרוניות, ורופאי משפחה רבים מכירים את האתגרים הייחודיים שהקהילה מתמודדת איתם. אל תוותרו על מעקב סדיר — הסוכרת ניתנת לניהול ולשליטה.`,
+לבני הקהילה שכבר אובחנו — חשוב לדעת שיש תמיכה. עמותת טנא בריאות אינה מטפלת ואינה מנהלת מקרים, אבל היא מפעילה בדיוק את מה שחסר מסביב לטיפול: סדנאות בישול ותזונה, הרצאות בקהילה וחומרי הסברה באמהרית, ושירות תרגום רפואי בטלפון — "קול לבריאות", 04-6331877, 24 שעות ביממה כל השבוע — שאפשר להיעזר בו בכל פגישה עם רופא. רופאי משפחה רבים מכירים את האתגרים הייחודיים שהקהילה מתמודדת איתם. אל תוותרו על מעקב סדיר — הסוכרת ניתנת לניהול ולשליטה.
+
+*(פירוט השירותים נבדק באתר טנא בריאות, tene-briut.org.il, בדצמבר 2026.)*`,
       en: `Diabetes is one of the most pressing health concerns within the Ethiopian-Israeli community. Research shows that prevalence among community members under 50 is 1.81 times higher than in the general population — a dramatic gap attributed to rapid dietary transition after immigration, unique genetic factors, and relatively lower levels of physical activity in urban settings.
 
 Another critical finding is that the mean HbA1c level among Ethiopian Israelis diagnosed with diabetes stands at 9.5% — well above the clinical target of 7%. This signals chronic difficulties in disease management, which may stem from language barriers in healthcare settings, limited access to culturally adapted nutrition guidance, and insufficient health literacy outreach in Amharic and Hebrew. Disease progression from prediabetes to full diabetes was documented at 17.7% in the risk group, compared with just 0.4% at baseline before environmental change.
 
 The most effective approach to diabetes starts with early detection. Fasting blood glucose (FBG) and HbA1c tests are available through all Israeli health plans and are recommended annually for anyone over 35. A balanced diet that reduces refined carbohydrates, increases dietary fiber, and incorporates regular physical activity can delay or even prevent disease onset.
 
-For community members already diagnosed, support is available. Tene Briut provides case management in Hebrew and Amharic for chronic disease, and many family doctors are familiar with the specific challenges facing the community. Regular follow-up is essential — diabetes is manageable with consistent care.`,
+For community members already diagnosed, support is available. Tene Briut does not treat patients and does not manage cases, but it runs exactly what is missing around the treatment: cooking and nutrition workshops, community lectures and educational materials in Amharic, and telephone medical interpretation — "Kol LaBriut", 04-6331877, 24 hours a day, all week — which can be used in any appointment with a doctor. Many family doctors are familiar with the specific challenges facing the community. Regular follow-up is essential — diabetes is manageable with consistent care.
+
+*(Service details checked on the Tene Briut site, tene-briut.org.il, December 2026.)*`,
       am: `ስኳር ህመም በኢትዮጵያ-እስራኤል ማህበረሰብ ውስጥ ካሉ ዋና ዋና የጤና ስጋቶች አንዱ ነው። ምርምር እንደሚያሳየው ከ50 ዓመት በታች ባሉ የማህበረሰብ አባላት ዘንድ ስርጭቱ ከአጠቃላይ ህዝቡ 1.81 እጥፍ ከፍ ያለ ነው። ይህ ልዩነት ወደ ሃገር ከተሰደዱ በኋላ ለሆነ ፈጣን የምግብ ለውጥ፣ ለጄኔቲክ ምክንያቶች፣ እና ለዝቅተኛ አካላዊ እንቅስቃሴ ይነሳል።
 
-HbA1c አማካኝ 9.5% ሲሆን፣ ይህ ከ7% የህክምና ዒላማ ጋር ሲነጻጸር ከፍ ያለ ነው። ወቅቱን የጠበቀ ምርመራ እና ቀጣይ ክትትል ህመሙን ለመቆጣጠር ቁልፍ ናቸው። ቴኔ ብሩት ሰርቪስ (Tene Briut) ድጋፍ ያቀርባል።`,
+HbA1c አማካኝ 9.5% ሲሆን፣ ይህ ከ7% የህክምና ዒላማ ጋር ሲነጻጸር ከፍ ያለ ነው። ወቅቱን የጠበቀ ምርመራ እና ቀጣይ ክትትል ህመሙን ለመቆጣጠር ቁልፍ ናቸው። ቴኔ ብሩት ሕክምና አይሰጥም፤ የምግብ ሰራ ወርክሾፖች፣ በአማርኛ የማስተማሪያ ቁሳቁሶች እና የሕክምና የስልክ ትርጉም (04-6331877፣ በቀን 24 ሰዓት) ያቀርባል።`,
     },
     figures: [
       {
@@ -169,7 +173,7 @@ Hypertension is often called the "silent killer" because it frequently presents 
 The Ethiopian-Israeli community sometimes faces fear and discomfort within the health system. It is important to note: Israeli health plans are obligated to provide interpreter services, and Tene Briut can help individuals navigate medical appointments more effectively.`,
       am: `ከፍተኛ የደም ግፊት ለልብ ሕመም እና ለስትሮክ ዋና አደጋ ነው፣ ይህም በኢትዮጵያ-እስራኤላውያን ዘንድ ከፍ ያለ ስርጭት አለው። ምርምር እንደሚያሳይ ስርጭቱ ከአጠቃላይ ህዝቡ ሁለት እጥፍ ነው። HIV ካለባቸው ሰዎች ጋር ሲቀላቀል 53% ይደርሳል።
 
-ምልክቱ ብዙ ጊዜ ስለማይታወቅ ዓመታዊ የደም ግፊት ምርመራ አስፈላጊ ነው። የጤና ዕቅዶች ምርምራ ያቀርባሉ። ቴኔ ብሩት ድጋፍ ያቀርባል።`,
+ምልክቱ ብዙ ጊዜ ስለማይታወቅ ዓመታዊ የደም ግፊት ምርመራ አስፈላጊ ነው። የጤና ዕቅዶች ምርምራ ያቀርባሉ። ለቀጠሮዎ አስተርጓሚ ከፈለጉ የቴኔ ብሩት "ቃል ለጤና" የስልክ ትርጉም በ04-6331877 ይሰራል።`,
     },
     figures: [
       {
@@ -333,7 +337,7 @@ Psychological distress is real, legitimate, and treatable. ERAN (1201) provides 
 If you are experiencing suicidal thoughts or severe psychological distress, call ERAN 1201 now. In emergencies, go to the nearest hospital emergency room. You are not alone.`,
       am: `የአዕምሮ ጤና በኢትዮጵያ-እስራኤል ማህበረሰብ ዘንድ ካሉ ዋና ዋና ጉዳዮች አንዱ ነው። ምርምር እንደሚያሳይ የሥነ-አዕምሮ ሆስፒታሎሽን 2 እጥፍ ሲሆን ራስን የማጥፋት ምጣኔ 24.5/100,000 — 4 እጥፍ ነው። ምንም አማርኛ ተናጋሪ ሳይኮሎጂስት የለም።
 
-ERAN 1201 ይደውሉ — 24/7 አስቸኳይ ድጋፍ ያቀርባሉ። NATAL, Elem, እና ቴኔ ብሩት ድጋፍ ያቀርባሉ። ጠቅሰን ማን ነን — ቤት ውስጥ ብቻ አይሆንም፣ ዶክተር ለምናገር ድፍረት ያስፈልጋል ነገር ግን ዕርዳታ ማግኘት ጥንካሬ ነው።`,
+ERAN 1201 ይደውሉ — 24/7 አስቸኳይ ድጋፍ ያቀርባሉ። NATAL እና Elem ድጋፍ ያቀርባሉ፤ ቴኔ ብሩት ክፍተቱን በትርጉም እና በባህላዊ አስማሚነት ያገናኛል። ጠቅሰን ማን ነን — ቤት ውስጥ ብቻ አይሆንም፣ ዶክተር ለምናገር ድፍረት ያስፈልጋል ነገር ግን ዕርዳታ ማግኘት ጥንካሬ ነው።`,
     },
     figures: [
       {
@@ -500,28 +504,34 @@ Early diagnosis saves lives. The survival rate for breast cancer diagnosed at St
       am: "ኤችአይቪ/ኤድስ",
     },
     shortDescription: {
-      he: "12% ממקרי HIV החדשים בישראל (2024); ירידה של 22%. טיפול ARV מציל חיים ומונע העברה.",
-      en: "12% of new HIV cases in Israel (2024); 22% declining trend. ARV treatment saves lives and prevents transmission.",
-      am: "12% ከአዲስ HIV ጉዳዮች (2024)፤ 22% ቅናሽ። ARV ህክምና ህይወት ያድናል።",
+      he: "12% ממקרי HIV החדשים בישראל (2024) — נתון שלא אומת מול הדוח עצמו. טיפול ARV מציל חיים ומונע העברה.",
+      en: "12% of new HIV cases in Israel (2024) — a figure we could not verify against the report itself. ARV treatment saves lives and prevents transmission.",
+      am: "12% ከአዲስ HIV ጉዳዮች (2024) — ከዋናው ሪፖርት ጋር አልተረጋገጠም። ARV ህክምና ህይወት ያድናል።",
     },
     body: {
-      he: `HIV נותר אחד מהאתגרים הבריאותיים המרכזיים בקרב קהילת יוצאי אתיופיה בישראל. נכון ל-2024, 12% מהמקרים החדשים של HIV בישראל אובחנו בקרב יוצאי אתיופיה — פרופורציה גבוהה ביחס לגודל הקהילה בתוך האוכלוסייה הכוללת. עם זאת, מדובר במגמה חיובית ובולטת: ירידה של 22% בשיעורי ההדבקה בשנים האחרונות, כתוצאה מתכניות הסברה ובדיקות שנעשו בשיתוף הקהילה.
+      he: `HIV נותר אחד מהאתגרים הבריאותיים המרכזיים בקרב קהילת יוצאי אתיופיה בישראל. נכון ל-2024, 12% מהמקרים החדשים של HIV בישראל אובחנו בקרב יוצאי אתיופיה — פרופורציה גבוהה ביחס לגודל הקהילה. הנתון מיוחס לדוח השנתי של משרד הבריאות, אבל לא הצלחנו לפתוח את הדוח עצמו (13.12.2026), ולכן הוא מוצג כאן כלא-מאומת. כאן נכתבה בעבר גם "ירידה של 22% בשיעורי ההדבקה"; היא הוסרה, כי המקור שצוין לה — דוח של ארגון "AMEN" — אינו קיים.
 
 הטיפול ב-HIV השתנה מהפכנית בעשורים האחרונים. תרופות ARV (אנטי-רטרו-ויראליות) מאפשרות לאנשים הנושאים את הנגיף לחיות חיים ארוכים, מלאים, ובריאים — ולהגיע לרמת חיים נטענת באפס נגיף (Undetectable = Untransmittable). כלומר: מי שמקבל טיפול ומדוד כ"undetectable" אינו מעביר את הנגיף לאחרים.
 
 חסמים תרבותיים מהווים עדיין מכשול קשה: הסטיגמה החברתית סביב HIV בקהילה גבוהה מאוד, ומרבים לגלות שאנשים נמנעים מבדיקה מחשש להדרה חברתית. חשוב להדגיש שהבדיקות חסויות, הטיפול חינמי דרך קופות החולים, ואין חובת גילוי לגורמים שאינם מעורבים בטיפול הרפואי.
 
-ארגון AMEN (העמותה לעזרה לנגועי AIDS) ושירות תנה בריאות מציעים ליווי בעברית ובאמהרית לאנשים הסובלים מ-HIV ולמשפחותיהם. גילוי מוקדם ותחילת טיפול מהירה הם הכלים הטובים ביותר להבטחת איכות חיים.`,
-      en: `HIV remains one of the central health challenges within the Ethiopian-Israeli community. As of 2024, 12% of new HIV cases in Israel were diagnosed among Ethiopian Israelis — a proportion high relative to the community's share of the total population. However, there is a notable positive trend: a 22% decline in infection rates in recent years, resulting from community-engaged outreach and testing programs.
+כאן נכתב ש"ארגון AMEN (העמותה לעזרה לנגועי AIDS)" מלווה אנשים החיים עם HIV. זו טעות שהוסרה: עמותת אמ"ן היא עמותת חולי מיאלומה נפוצה (amen.org.il), ואין לה קשר ל-HIV.
+
+הארגון שכן עוסק בזה הוא הוועד למלחמה באיידס — aidsisrael.org.il, טלפון 03-5613300 (נבדק 13.12.2026). באתר שלו יש מרכז בדיקות אנונימי ומענה לחיים עם HIV. הוא אינו מפרסם שירות ייעודי באמהרית, ולכן איננו מבטיחים כזה.`,
+      en: `HIV remains one of the central health challenges within the Ethiopian-Israeli community. As of 2024, 12% of new HIV cases in Israel were diagnosed among Ethiopian Israelis — a proportion high relative to the community's share of the population. The figure is attributed to the Ministry of Health annual report, but we could not open that report (13.12.2026), so it is presented here as unverified. A "22% decline in infection rates" was also published here; it has been withdrawn, because the source named for it — a report by an organisation called "AMEN" — does not exist.
 
 HIV treatment has undergone a revolutionary transformation over recent decades. ARV (antiretroviral) medications enable people living with HIV to live long, full, and healthy lives — and to reach an "undetectable" viral load (Undetectable = Untransmittable). This means: someone receiving treatment who is measured as "undetectable" does not transmit the virus to others.
 
 Cultural barriers remain a significant obstacle: social stigma around HIV within the community is very high, and many people avoid testing for fear of social exclusion. It is important to emphasize that tests are confidential, treatment is free through health plans, and there is no obligation to disclose to parties not involved in medical care.
 
-AMEN (Association for AIDS-Infected Persons) and Tene Briut offer support in Hebrew and Amharic for people living with HIV and their families. Early detection and prompt treatment initiation are the best tools for ensuring quality of life.`,
-      am: `ኤችአይቪ ለኢትዮጵያ-እስራኤል ማህበረሰብ ዋና የጤና ፈተና ሆኖ ይቀጥላል። እ.ኤ.አ. 2024 ላይ 12% ከአዲስ ኤችአይቪ ጉዳዮች ኢትዮጵያ-እስራኤላውያን ናቸው። 22% ቅናሽ ዝንባሌ ይታያል።
+This page said that "AMEN (Association for AIDS-Infected Persons)" supports people living with HIV. That was wrong and has been removed: AMEN is the Israeli multiple myeloma patients' association (amen.org.il), and has nothing to do with HIV.
 
-ARV ህክምና ሰዎች ረዥም፣ ሙሉ ሕይወት እንዲኖሩ ያስችላቸዋል። ዩኤ=ዩቲ (Undetectable=Untransmittable) — ህክምና የሚወስዱ ሰዎች ቫይረሱን አያስተላልፉም። AMEN እና ቴኔ ብሩት ድጋፍ ያቀርባሉ።`,
+The organisation that does this work is the Israel AIDS Task Force — aidsisrael.org.il, telephone 03-5613300 (checked 13.12.2026). It runs an anonymous testing centre and support for living with HIV. It does not advertise a dedicated Amharic service, so we do not promise one.`,
+      am: `ኤችአይቪ ለኢትዮጵያ-እስራኤል ማህበረሰብ ዋና የጤና ፈተና ሆኖ ይቀጥላል። እ.ኤ.አ. 2024 ላይ 12% ከአዲስ ኤችአይቪ ጉዳዮች ኢትዮጵያ-እስራኤላውያን ናቸው — ይህ ቁጥር ከዋናው ሪፖርት ጋር አልተረጋገጠም። "22% ቅናሽ" የሚለው ተነስቷል፤ ምንጩ የለም።
+
+ARV ህክምና ሰዎች ረዥም፣ ሙሉ ሕይወት እንዲኖሩ ያስችላቸዋል። ዩኤ=ዩቲ (Undetectable=Untransmittable) — ህክምና የሚወስዱ ሰዎች ቫይረሱን አያስተላልፉም።
+
+"AMEN ድጋፍ ያቀርባል" የሚለው ተነስቷል፦ አመን የማይሎማ ሕመምተኞች ማህበር ነው። ለኤችአይቪ የሚሰራው ድርጅት የኤድስ መከላከያ ኮሚቴ ነው — aidsisrael.org.il፣ ስ.ቁ 03-5613300።`,
     },
     figures: [
       {
@@ -543,25 +553,12 @@ ARV ህክምና ሰዎች ረዥም፣ ሙሉ ሕይወት እንዲኖሩ ያ�
         },
         publishedYear: 2024,
       },
-      {
-        id: "hiv-declining-trend",
-        heading: {
-          he: "מגמת ירידה בהדבקות",
-          en: "Declining infection trend",
-          am: "ቅናሽ ዝንባሌ",
-        },
-        figure: { he: "22% ירידה", en: "22% decline", am: "22% ቅናሽ" },
-        context: {
-          he: "ירידה של 22% בשיעורי ההדבקה ב-HIV בקרב יוצאי אתיופיה בשנים האחרונות — כתוצאה ישירה מתכניות הסברה קהילתיות.",
-          en: "A 22% decline in HIV infection rates among Ethiopian Israelis in recent years — a direct result of community-based outreach programs.",
-          am: "22% ቅናሽ — ቀጥተኛ ውጤት ከማህበረሰብ-ተሳታፊ ፕሮግራሞች።",
-        },
-        source: {
-          name: "AMEN — HIV Trends in the Ethiopian-Israeli Community 2024",
-          url: "https://www.amen.org.il",
-        },
-        publishedYear: 2024,
-      },
+      // TED-201: a second figure lived here — "22% decline in HIV infection
+      // rates among Ethiopian Israelis" — sourced to "AMEN — HIV Trends in the
+      // Ethiopian-Israeli Community 2024" at amen.org.il. That report does not
+      // exist. AMEN (amen.org.il, checked 13.12.2026) is the Israeli multiple
+      // myeloma patients' association and publishes nothing about HIV. The
+      // figure was withdrawn rather than re-sourced, because no source was found.
     ],
     warnings: [
       {
@@ -858,7 +855,7 @@ Risk factors unique to the community include: feelings of loneliness and alienat
 Depression symptoms include: low mood for most of the day, loss of interest and pleasure, changes in sleep and appetite, fatigue, concentration difficulties, and sometimes — thoughts of self-harm. Evidence-based treatments include psychotherapy (especially CBT), antidepressant medications, and sometimes a combination. Full, early treatment leads to recovery in 80%+ of patients.`,
       am: `ዲፕሬሽን ቀጣይ ሀዘን፣ ባዶነት፣ እና ቀደም ደስ ያሉ ነገሮች ፍላጎት ማጣት የሚያስከትል የሥነ-አዕምሮ ዓይነት ነው። ቋንቋ ማኅለቅ ምርምራ ዝቅ ያደርጋሉ።
 
-የቤተሰብ ተፋቅ፣ ጭቆና፣ ኢኮኖሚ ግፊት — እነዚህ ሁሉ አደጋዎች ናቸው። CBT እና መድሃኒቶች 80%+ ሕክምና ይሰጣሉ። ዕርዳታ መጠየቅ ጥንካሬ ነው — ቴኔ ብሩት እና NATAL ድጋፍ ያቀርባሉ።`,
+የቤተሰብ ተፋቅ፣ ጭቆና፣ ኢኮኖሚ ግፊት — እነዚህ ሁሉ አደጋዎች ናቸው። CBT እና መድሃኒቶች 80%+ ሕክምና ይሰጣሉ። ዕርዳታ መጠየቅ ጥንካሬ ነው። NATAL ድጋፍ ያቀርባል (1-800-363-363 (or *3362))። ቴኔ ብሩት ሕክምና አይሰጥም፤ የሕክምና የስልክ ትርጉም ያቀርባል (04-6331877፣ በቀን 24 ሰዓት)።`,
     },
     figures: [
       {
@@ -1393,7 +1390,7 @@ Breathing difficulty not responding to inhaler. Blue lips (cyanosis). Neck muscl
 בקופות החולים:
 - **מכבי**: מרפאות שיניים ייעודיות לילדים
 - **כללית**: נציג שפות — 2701*
-- **קו"ל לבריאות** לסיוע בתיאום: 1-700-500-400
+- **מוקד התרגום הרפואי של משרד הבריאות**: 5144* — מתורגמנים מקצועיים באמהרית, טיגרינית, ערבית, רוסית וצרפתית
 
 📞 לכל קופת חולים יש מרפאת שיניים — **אל תחכו לכאב**`,
       en: `## Dental Health in the Ethiopian-Israeli Community
@@ -1421,7 +1418,7 @@ Brush twice daily with fluoride toothpaste. Dental floss from age 4. Reduce suga
 
 ቀን 2 ጊዜ ሻኛ ያጥቡ፣ ስኳር ይቀንሱ።
 
-📞 1-700-500-400`,
+📞 מוקד תרגום רפואי, משרד הבריאות: 5144*`,
     },
     figures: [
       {
@@ -1543,16 +1540,19 @@ Sudden blurred vision, severe eye pain, flashes of light. Rainbow halo around li
     },
     shortDescription: {
       he: "דיכאון לאחר לידה ותת-תזונה שכיחים יותר בנשים מהקהילה. מדריך לתמיכה ושירותים.",
-      en: "Postpartum depression and nutritional deficiencies are more common in community women. Guide to support and services.",
-      am: "ከወሊድ ያለ ጭንቀት እና አኒሚያ ለኢትዮጵያ-እስራኤሎቸ ሴቶቸ ብዙ ነው።",
+      en: "Postpartum depression and nutritional deficiencies — symptoms, support and services.",
+      am: "ከወሊድ በኋላ ዲፕሬሽንና አኒሚያ — ምልክቶች፣ ድጋፍና አገልግሎቶች።",
     },
     body: {
       he: `## בריאות אם לאחר לידה
 
-נשים מהקהילה האתיופית מציגות שיעורים גבוהים של:
-- **דיכאון לאחר לידה (PPD)**: 28% לעומת 15% ממוצע ארצי
-- **אנמיה לאחר לידה**: קשורה לתת-תזונה ולחסר ברזל
-- **חרדה**: קשורה לניתוק מהרשת המשפחתית המסורתית
+דיכאון לאחר לידה נפוץ בכל האוכלוסיות, והוא ניתן לטיפול. **אין לנו מספר אמין לשיעור שלו בקרב נשים יוצאות אתיופיה בישראל.** כאן התפרסם בעבר "28% לעומת 15% ממוצע ארצי", מיוחס ל"מחקר טנא בריאות" עם קישור לעמוד הבית בלבד — הנתון הוסר ב-TED-199 כי לא נמצא לו שום מקור, וטנא בריאות אינה חוקרת את התחום הזה.
+
+מה שכן ידוע: מחקר ישראלי מ-2021 שעקב אחרי כ-970 יולדות מצא שיולדות יוצאות אתיופיה ויוצאות ברית המועצות לשעבר דיווחו יותר על **תסמינים גופניים**, ושמוצא אתיופי היה קשור ל**פחות** חרדה. זה לא אותו דבר כמו דיכאון, וזה לא נותן שיעור.
+
+מה שכן רלוונטי בלי מספר:
+- **אנמיה לאחר לידה** — קשורה לחסר ברזל, ונבדקת בבדיקת דם פשוטה.
+- **ניתוק מרשת תמיכה משפחתית** — מצב שמקשה על כל יולדת.
 
 ## דיכאון לאחר לידה — תסמינים
 
@@ -1570,8 +1570,10 @@ Sudden blurred vision, severe eye pain, flashes of light. Rainbow halo around li
 |-------|-----|-------|
 | אחות בריאות המשפחה | קופת חולים | סניף |
 | מרכז לבריאות האם | בי"ח מקומי | שאלו |
-| טנא בריאות | 03-5162060 | עברית + אמהרית |
-| נט"ל — תמיכה | 1-800-363-363 | 24/7 |
+| נט"ל — תמיכה | 1-800-363-363 (או 3362*) | 24/7 |
+| תרגום רפואי בטלפון — "קול לבריאות" | טנא בריאות | 04-6331877 |
+
+טנא בריאות אינה מפעילה שירות לדיכאון אחרי לידה. "קול לבריאות" הוא מתורגמן רפואי בטלפון, 24 שעות ביממה כל השבוע, ואפשר להיעזר בו בפגישה עם האחות או הרופאה.
 
 ## תזונה לאחר לידה
 
@@ -1583,10 +1585,10 @@ Sudden blurred vision, severe eye pain, flashes of light. Rainbow halo around li
 
 ה**"ሁለቱ ወር"** (שני חודשי מנוחה לאחר לידה) — מסורת ביתא ישראל — מוכרת כמדע מודרני כמועילה. שוחחו עם הרופאה על שילוב המסורת עם בדיקות רפואיות שגרתיות.
 
-📞 טנא בריאות: 03-5162060 | NATAL: 1201`,
+📞 נט"ל: 1-800-363-363 (או 3362*) | תרגום רפואי, קול לבריאות: 04-6331877`,
       en: `## Postpartum Maternal Health
 
-Ethiopian-Israeli women show higher rates of: postpartum depression (PPD) 28% vs 15% national; postpartum anaemia; anxiety from disconnection from traditional family networks.
+Postpartum depression is common in every population and is treatable. We have no reliable figure for its rate among Ethiopian-Israeli women. A "28% vs 15% national" figure was published here, attributed to "Tene Briut Research" with only their homepage as its source; it was withdrawn in TED-199 because no source supported it and they do not research this area. A 2021 Israeli study of around 970 mothers found that Ethiopian- and FSU-origin mothers reported more somatic symptoms, and that Ethiopian origin was associated with less anxiety — which is neither depression nor a rate. Postpartum anaemia, linked to iron deficiency, is detected by a simple blood test.
 
 ## PPD Symptoms
 
@@ -1594,7 +1596,7 @@ Persistent sadness, difficulty bonding with baby, "bad mother" feelings, health 
 
 ## Support Available
 
-Family health nurse (health fund). Tene Briut: 03-5162060 (Hebrew + Amharic). NATAL support: 1-800-363-363 (24/7).
+Family health nurse (health fund). NATAL support: 1-800-363-363 (or *3362) (24/7). Tene Briut runs no postpartum service; its "Kol LaBriut" line, 04-6331877, is telephone medical interpretation, 24 hours a day, all week, and can be used in an appointment with the nurse or doctor.
 
 ## Nutrition After Birth
 
@@ -1604,38 +1606,28 @@ Iron: chicken liver, lentils, spinach. Calcium: yoghurt, cheese, sesame. Vitamin
 
 The "two months' rest" tradition (Beta Israel) is now validated by modern science. Discuss combining tradition with routine check-ups.
 
-📞 Tene Briut: 03-5162060 | NATAL: 1201`,
+📞 NATAL: 1-800-363-363 (or *3362) | Medical interpretation, Kol LaBriut: 04-6331877`,
       am: `## ከወሊድ ያለ ጤና
 
-28% PPD ምጣኔ ከ15% ብሔራዊ ጋር ሲነፃፀር።
+ከወሊድ በኋላ ዲፕሬሽን በሁሉም ሕዝቦች የተለመደ ሲሆን ሊታከም ይችላል። በእስራኤል ለኢትዮጵያ ተወላጅ ሴቶች አስተማማኝ ምጣኔ የለንም። እዚህ ቀደም ሲል የታተመው "28%" ምንም ምንጭ ስላልነበረው ተወግዷል።
 
 PPD ድክመት አይደለም — ሕክምና ይቻላል።
 
-📞 03-5162060 | 1201`,
+📞 NATAL: 1-800-363-363 (or *3362) | የሕክምና ትርጉም (ቃል ለጤና): 04-6331877`,
     },
-    figures: [
-      {
-        id: "ppd-rate",
-        heading: {
-          he: "דיכאון לאחר לידה",
-          en: "Postpartum Depression Rate",
-          am: "ከወሊድ ያለ ዲፕሬሽን",
-        },
-        figure: { he: "28%", en: "28%", am: "28%" },
-        context: {
-          he: "שיעור PPD בנשים מהקהילה לעומת 15% ממוצע",
-          en: "PPD rate in community women vs 15% national average",
-          am: "ከ15% ብሔራዊ ምጣኔ ጋር ሲነፃፀር",
-        },
-        source: { name: "Tene Briut Research", url: "https://tene-briut.org.il/" },
-        publishedYear: 2023,
-      },
-    ],
+    // No `figures` here any more. The only one was a 28% postpartum-
+    // depression rate attributed to "Tene Briut Research" with the
+    // organisation's homepage as its URL. It was withdrawn in TED-199: no
+    // source supported it, no study reports it, and Tene Briut's research
+    // programme covers diabetes prevalence and cardiovascular risk, not
+    // postpartum depression. A page with no figure is more use than a page
+    // with an invented one.
+    figures: [],
     warnings: [
       {
         he: "מידע זה אינו תחליף לייעוץ רפואי. פנו לרופאה או לאחות בריאות המשפחה.",
         en: "Not medical advice. Contact your doctor or family health nurse.",
-        am: "ሐኪምዎን ያናግሩ። NATAL: 1201",
+        am: "ሐኪምዎን ያናግሩ። NATAL: 1-800-363-363 (or *3362)",
       },
     ],
     lastReviewed: "2026-06-03",
@@ -1651,10 +1643,20 @@ PPD ድክመት አይደለም — ሕክምና ይቻላል።
     body: {
       he: `## בריאות נפש נוער אתיופי
 
-מחקר ה**"בריאות נפש נוער 2024"** של משרד הבריאות מצא:
-- **35%** ממתבגרים יוצאי אתיופיה מדווחים על חרדה בינונית-קשה (לעומת 22% ממוצע)
-- **18%** מדווחים על מחשבות אובדניות פסיביות
-- **12%** ניסו סמים/אלכוהול בשנה החולפת
+כאן נכתבו בעבר שלושה נתונים: 35% חרדה בינונית-קשה, 18% מחשבות אובדניות פסיביות,
+ו-12% שימוש בסמים או אלכוהול, ומיוחסים למחקר בשם "בריאות נפש נוער 2024" של משרד
+הבריאות. **הנתונים הוסרו.** לא מצאנו מחקר בשם הזה, ולא מצאנו את שלושת הנתונים בשום פרסום
+של משרד הבריאות (נבדק 15.12.2026).
+
+מה שכן מתועד, ממקור שאפשר לפתוח ולקרוא: [מרכז המחקר והמידע של הכנסת, "נתונים על מצב
+הבריאות של יוצאי אתיופיה", 10.7.2024](https://fs.knesset.gov.il/globaldocs/MMM/e0e08b83-2fcf-ee11-815f-005056aac6c3/2_e0e08b83-2fcf-ee11-815f-005056aac6c3_11_20620.pdf).
+
+- **שיעור ההתאבדות** בקרב ילידי אתיופיה בני 15 ומעלה, 2018–2020: **17.0 ל-100,000** — לעומת 6.9 בקרב יהודים ואחרים ללא עולים, ו-11.2 בקרב עולי ברית המועצות לשעבר. יותר מכפליים.
+- **הכיוון הוא ירידה:** מ-32.7 ל-100,000 בשנת 2011, ל-17.0 בשנת 2019.
+- **אשפוז פסיכיאטרי:** ב-2023 נרשמו 904 קבלות ליוצאי אתיופיה — 3.8% מכלל הקבלות, מול כ-2% באוכלוסייה. גם כאן ירידה, מ-4.4% ב-2019.
+
+הנתונים האלה הם על הקהילה כולה, לא על נוער בלבד. נתון ייעודי על חרדה בנוער יוצא
+אתיופיה לא מצאנו, ולכן לא כתוב כאן.
 
 ## גורמי סיכון ייחודיים לקהילה
 
@@ -1682,16 +1684,27 @@ PPD ድክመት አይደለም — ሕክምና ይቻላል።
 
 | שירות | ל | טלפון |
 |-------|---|-------|
-| **ער"ן** | נוער + מבוגרים | 1201 |
-| **ERAN** | נוער | 1201 |
-| **ילדים בסכנה** | הורים | 118 |
+| **ער"ן** | נוער ומבוגרים, 24/7 | 1201 |
+| **ילדים ונוער בסכנה** | הורים | 118 |
 | **ENP ביג'** | נוער 10-18 | 03-5368944 |
-| **טנא בריאות** | נוער | 03-5162060 |
+| **טנא בריאות — גישור ותרגום** | משפחה בפגישה עם שירות בריאות הנפש | 04-6211891 |
+
+טנא בריאות לא מפעילה שירות לנוער ולא מעסיקה מטפלים, ולכן אל תחפשו שם טיפול. מה שהיא כן עושה רלוונטי מאוד: מגשרים דוברי אמהרית וטיגרית שמגיעים בתיאום מראש למרפאות ולמחלקות פסיכיאטריות, לאשפוזיות גמילה ולמרכזי ייעוץ למשפחות בקהילה — כדי שההורה והנוער יבינו מה נאמר להם וייאמר מה שהם מתכוונים לומר. לתרגום טלפוני בזמן פגישה: "קול לבריאות", 04-6331877, 24 שעות ביממה כל השבוע.
+
+*(פירוט השירותים נבדק באתר טנא בריאות, tene-briut.org.il, בדצמבר 2026.)*
 
 📞 ער"ן: 1201 | ENP: 03-5368944`,
       en: `## Youth Mental Health in the Community
 
-Ministry of Health research (2024): 35% of Ethiopian-Israeli teenagers report moderate-severe anxiety (vs 22% average). 18% report passive suicidal thoughts. 12% used drugs/alcohol in the past year.
+Three figures stood here: 35% moderate-severe anxiety, 18% passive suicidal thoughts, and 12% substance use, attributed to a Ministry of Health study called "Youth Mental Health 2024". **They have been withdrawn.** No study by that name was found, and none of the three figures appears in any Ministry of Health publication (checked 15.12.2026).
+
+What is documented, in a source anyone can open: [Knesset Research and Information Center, "Data on the health of Ethiopian Israelis", 10 July 2024](https://fs.knesset.gov.il/globaldocs/MMM/e0e08b83-2fcf-ee11-815f-005056aac6c3/2_e0e08b83-2fcf-ee11-815f-005056aac6c3_11_20620.pdf).
+
+- **Suicide rate**, Ethiopian-born aged 15+, 2018–2020: **17.0 per 100,000** — against 6.9 among Jews and others excluding immigrants, and 11.2 among former-Soviet immigrants. More than double.
+- **The direction is down:** from 32.7 per 100,000 in 2011 to 17.0 in 2019.
+- **Psychiatric admissions:** 904 for Ethiopian Israelis in 2023 — 3.8% of all admissions against roughly 2% of the population, down from 4.4% in 2019.
+
+These are community-wide figures, not youth-specific. We found no youth-specific anxiety figure for this community, so none is published here.
 
 ## Community-Specific Risk Factors
 
@@ -1707,28 +1720,45 @@ Sport (football, running). Mentoring from community adult. Peer support groups (
 
 ## Services
 
-ERAN: 1201 | ENP BIG youth programme: 03-5368944 | Tene Briut: 03-5162060
+ERAN: 1201 (24/7, youth and adults) | Children and youth at risk: 118 | ENP BIG youth programme: 03-5368944
+
+Tene Briut runs no youth service and employs no therapists, so do not look there for treatment. What it does run matters here anyway: Amharic- and Tigrinya-speaking mediators who come, by prior arrangement, to psychiatric clinics and departments, detox units and community family-counselling centres, so that a parent and a teenager understand what is said to them and are understood in return. To arrange — 04-6211891. For telephone interpretation during an appointment — "Kol LaBriut", 04-6331877, 24 hours a day, all week.
+
+*(Service details checked on the Tene Briut site, tene-briut.org.il, December 2026.)*
 
 📞 1201 | 03-5368944`,
       am: `## የወጣቶቸ አዕምሮ ጤና
 
-35% ኢትዮጵያ-እስራኤሎቸ ወጣቶቸ ጭንቀት ሪፖርት ያደርጋሉ።
+የ35% ጭንቀት ቁጥር ምንጭ ስለሌለው ተነስቷል። የተመዘገበው፦ በ2018–2020 በኢትዮጵያ ተወላጆች መካከል የራስን ሕይወት የማጥፋት ምጣኔ በ100,000 ሰዎች 17.0 ነበር — ከ6.9 ከእጥፍ በላይ (የክነሰት ምርምር ማዕከል፣ 10.7.2024)።
+
+ቴኔ ብሩት የወጣቶች አገልግሎት የለውም እና ቴራፒስቶች አይቀጥርም። የሚያደርገው ነገር ግን ጠቃሚ ነው፦ በቅድሚያ በመቀጠር ወደ ሳይካትሪ ክሊኒኮች እና ወደ ቤተሰብ ማማከር ማዕከላት የሚመጡ የአማርኛ እና የትግርኛ አስተርጓሚ-አስማሚዎች — 04-6211891። በቀጠሮ ጊዜ የስልክ ትርጉም: 04-6331877።
 
 📞 ER"AN: 1201 | ENP: 03-5368944`,
     },
     figures: [
+      // TED-203: this slot held "35% — Ethiopian-Israeli teenagers with
+      // moderate-severe anxiety", sourced to "Israeli Ministry of Health" with
+      // a URL pointing at the ministry's department index — a homepage standing
+      // in for a citation. No study by the name the body text gave exists, and
+      // the figure appears in no ministry publication (checked 15.12.2026). It
+      // is replaced by a figure that can be opened and read, from the Knesset
+      // Research and Information Center's July 2024 data paper.
       {
-        id: "youth-anxiety",
-        heading: { he: "חרדה בנוער", en: "Youth Anxiety Rate", am: "የወጣቶቸ ጭንቀት" },
-        figure: { he: "35%", en: "35%", am: "35%" },
+        id: "suicide-rate-ethiopian-born",
+        heading: {
+          he: "שיעור התאבדות",
+          en: "Suicide Rate",
+          am: "የራስን ሕይወት ማጥፋት ምጣኔ",
+        },
+        figure: { he: "17.0", en: "17.0", am: "17.0" },
         context: {
-          he: "מתבגרים יוצאי אתיופיה עם חרדה בינונית-קשה",
-          en: "Ethiopian-Israeli teenagers with moderate-severe anxiety",
-          am: "ሞዴሬት-ሲቪር ጭንቀት ያሏቸው",
+          he: "ל-100,000 בני 15+ ילידי אתיופיה, 2018–2020 — לעומת 6.9 בקרב יהודים ואחרים ללא עולים",
+          en: "per 100,000 Ethiopian-born aged 15+, 2018–2020 — against 6.9 among Jews and others excluding immigrants",
+          am: "በ100,000 የ15+ ኢትዮጵያ ተወላጆች፣ 2018–2020 — ከ6.9 ጋር ሲነጻጸር",
         },
         source: {
-          name: "Israeli Ministry of Health",
-          url: "https://www.gov.il/he/departments/ministry_of_health",
+          name: "מרכז המחקר והמידע של הכנסת — נתונים על מצב הבריאות של יוצאי אתיופיה",
+          url: "https://fs.knesset.gov.il/globaldocs/MMM/e0e08b83-2fcf-ee11-815f-005056aac6c3/2_e0e08b83-2fcf-ee11-815f-005056aac6c3_11_20620.pdf",
         },
         publishedYear: 2024,
       },
@@ -1757,10 +1787,15 @@ ERAN: 1201 | ENP BIG youth programme: 03-5368944 | Tene Briut: 03-5162060
     body: {
       he: `## התמכרות בקהילה — המצב
 
-מחקרי **JDC-Ashalim** ו**ENP** מצאים:
-- שיעורי שימוש **באלכוהול** גבוהים ב-40% בגברים 18-30 מהקהילה
-- **קנאביס**: 22% מהצעירים מהקהילה משתמשים (לעומת 14% ממוצע)
-- גורמים: טראומה, אבטלה, חוסר שייכות, כאב רגשי לא מטופל
+כאן נכתבו בעבר שני נתונים: שימוש באלכוהול גבוה ב-40% בגברים 18–30, ו-22% שימוש
+בקנאביס לעומת 14% ממוצע, ומיוחסים ל"מחקרי JDC-Ashalim ו-ENP". **שניהם הוסרו.** לא מצאנו
+את המחקרים האלה ולא את הנתונים האלה בשום פרסום של אף אחד משני הארגונים (נבדק
+15.12.2026). מה שכן קיים הוא ספרות מחקרית מגוונת ולא חד-משמעית: חלק מהמחקרים מצאו
+שיעורי שימוש גבוהים יותר, ואחרים לא מצאו הבדל מובהק. לכתוב מספר אחד כאילו הוא מוסכם
+היה מטעה.
+
+מה שלא השתנה: הגורמים שהספרות כן מצביעה עליהם, טראומה, אבטלה, חוסר שייכות, וכאב רגשי
+שלא טופל. והשירותים למטה אמיתיים ובחינם.
 
 ## הבחנה: שימוש vs התמכרות
 
@@ -1789,10 +1824,12 @@ ERAN: 1201 | ENP BIG youth programme: 03-5368944 | Tene Briut: 03-5162060
 
 71% מהגברים המתמכרים בקהילה לא פונים לטיפול מחשש לסטיגמה. **פנייה לטיפול = אומץ**, לא חולשה.
 
-📞 NATAL: 1201 | אנוש: 02-5002180`,
+📞 נט"ל: 1-800-363-363 (או 3362*) | אנוש: 02-5002180`,
       en: `## Addiction in the Community
 
-JDC-Ashalim and ENP research: alcohol use rates 40% higher in men aged 18-30. Cannabis: 22% of young community men use (vs 14% average). Causes: trauma, unemployment, lack of belonging, untreated emotional pain.
+Two figures stood here: alcohol use 40% higher among men aged 18-30, and 22% cannabis use against a 14% average, attributed to "JDC-Ashalim and ENP research". **Both have been withdrawn.** Neither the studies nor the figures appear in any publication by either organisation (checked 15.12.2026). The research literature that does exist is mixed: some studies find higher use, others find no significant difference. Publishing one number as settled was misleading.
+
+What has not changed: the drivers the literature does point to, which are trauma, unemployment, a lack of belonging, and untreated emotional pain. The services listed below are real and free.
 
 ## Free Detox Services
 
@@ -1981,13 +2018,18 @@ Cook at home at least 4 days/week. Walk 30 minutes daily (reduces diabetes risk 
 2. בקשו הפניה ל"טיפול פסיכולוגי בסל"
 3. יגדירו מטפל מתאים
 
-## טיפול פסיכולוגי באמהרית
+## איך מקבלים טיפול בשפה שלכם
 
-- **טנא בריאות**: פסיכולוג קהילתי בעברית + אמהרית — 03-5162060
-- **קופות החולים**: בקשו "מטפל דובר אמהרית"
-- **NATAL**: גם בעברית וגם בקישור לטיפול — 1201
+אין בישראל מספר אחד שמחברים אליו ומקבלים פסיכולוג דובר אמהרית. מה שכן יש:
 
-📞 ער"ן: 1201 | טנא: 03-5162060`,
+- **קופת החולים**: בקשו "מטפל דובר אמהרית". אם אין — בקשו מתורגמן לפגישה. הקופות מחויבות בהנגשה לשונית.
+- **טנא בריאות, "קול לבריאות"**: תרגום רפואי בטלפון — 04-6331877, 24 שעות ביממה כל השבוע. זה לא טיפול; זה המתורגמן שמאפשר לכם ולמטפל להבין אחד את השני. אפשר להפנות את המטפל לשירות.
+- **טנא בריאות, שירות גישור רפואי**: מגשרים דוברי אמהרית וטיגרית שמגיעים בתיאום מראש למרפאות ומחלקות פסיכיאטריות ולאשפוזיות גמילה. לתיאום — 04-6211891.
+- **NATAL**: תמיכה וקישור לטיפול — 1-800-363-363 (או 3362*).
+
+*(פירוט השירותים נבדק באתר טנא בריאות, tene-briut.org.il, בדצמבר 2026.)*
+
+📞 ער"ן: 1201 | תרגום רפואי, קול לבריאות: 04-6331877`,
       en: `## Anxiety vs Depression
 
 Anxiety: persistent fear, often without clear reason. Excessive worry, racing heart, sleep difficulties. Depression: persistent sadness, loss of interest, fatigue, hopelessness. Both are **medical conditions**, not weakness.
@@ -2002,18 +2044,29 @@ Since 2021: **18 psychotherapy sessions per year** are included in the basic hea
 
 How: ask GP for "psychological treatment in the health basket" referral.
 
-## Amharic-Language Therapy
+## Getting Treatment in Your Language
 
-Tene Briut: community psychologist in Hebrew + Amharic — 03-5162060. Health funds: request "Amharic-speaking therapist."
+No single number in Israel puts you through to an Amharic-speaking psychologist. What does exist:
 
-📞 ERAN: 1201 | Tene Briut: 03-5162060`,
+- **Your health fund**: request an "Amharic-speaking therapist". If there is none, request an interpreter for the session — health funds are obliged to provide language access.
+- **Tene Briut, "Kol LaBriut"**: telephone medical interpretation — 04-6331877, 24 hours a day, all week. Not treatment; the interpreter who lets you and your therapist understand each other. Your therapist can be referred to the service.
+- **Tene Briut, medical mediation service**: Amharic- and Tigrinya-speaking mediators who come, by prior arrangement, to psychiatric clinics and departments and to detox units. To arrange — 04-6211891.
+- **NATAL**: support and referral to treatment — 1-800-363-363 (or *3362).
+
+*(Service details checked on the Tene Briut site, tene-briut.org.il, December 2026.)*
+
+📞 ERAN: 1201 | Medical interpretation, Kol LaBriut: 04-6331877`,
       am: `## ጭንቀት vs ዲፕሬሽን
 
 ሁለቱም ሕክምና ናቸው — ድክመት አይደሉም።
 
 ከ2021: 18 ሳይኮቴራፒ ክፍለ ጊዜ/ዓመት ነፃ ናቸው።
 
-📞 ER"AN: 1201 | ቴና: 03-5162060`,
+በአማርኛ የሚናገር ሳይኮሎጂስት በቀጥታ የሚያገኙበት አንድ ቁጥር የለም። ከጤና ዕቅድዎ የአማርኛ ተናጋሪ ቴራፒስት ይጠይቁ፤ ከሌለ ለቀጠሮው አስተርጓሚ ይጠይቁ። የቴኔ ብሩት "ቃል ለጤና" የሕክምና የስልክ ትርጉም በ04-6331877 በቀን 24 ሰዓት በሳምንቱ ሁሉ ይሰራል — ይህ ሕክምና አይደለም፣ አስተርጓሚ ነው።
+
+*(አገልግሎቶቹ በታኅሣሥ 2026 በቴኔ ብሩት ጣቢያ ተረጋግጠዋል።)*
+
+📞 ER"AN: 1201 | የሕክምና ትርጉም: 04-6331877`,
     },
     figures: [
       {
@@ -2279,7 +2332,9 @@ ENP: free community nutrition counselling — 03-5368944. GP referral to dietiti
 
 ארגון מאצימות מציע תמיכה ייחודית לנשים מהקהילה: קבוצות תמיכה, ייעוץ, מנטורות.
 
-📞 maatzimot.org.il | 118 | *6724 | 072-2424622`,
+📞 maatzimot.org.il | 118 | 072-2424622
+
+פורסם כאן גם 6724*; הוא הוסר — המספר אינו מופיע באתר עמותת ל.א (no2violence.co.il, נבדק 13.12.2026), שבו מופיעים 09-9563687 ו-09-9579237.`,
       en: `## Medical Impact of Violence
 
 Domestic violence causes obvious physical harm, but long-term psychological damage is more lasting: PTSD (33% of women experiencing violence), depression (×2.5), chronic anxiety, increased substance use, harm to exposed children.
@@ -2296,7 +2351,7 @@ Shelters for women and children nationwide — addresses confidential. Police (1
 
 Protection order: obtained within 24 hours from court. Removal order: removes the abuser from the home. Free legal support: Tebeka 072-2424622.
 
-📞 118 | *6724 | 072-2424622 | maatzimot.org.il`,
+📞 118 | 072-2424622 | maatzimot.org.il — a short code, *6724, was published here and has been withdrawn: it does not appear on no2violence.co.il (checked 13.12.2026).`,
       am: `## ቤተሰብ ጥቃት ጤናን ይጎዳ
 
 33% PTSD | ×2.5 ዲፕሬሽን
@@ -3143,7 +3198,7 @@ SPF 30+ (ጥቁር ቆዳ ጭምር)። ቅባት ቀን 2 ጊዜ።
 
 רופאת נשים / גינקולוגית — בקשו "ייעוץ גיל המעבר". **הפניה חינם בקופת חולים**.
 
-📞 קופת חולים — רופאת נשים | טנא בריאות: 03-5162060`,
+📞 קופת חולים — רופאת נשים | תרגום רפואי בטלפון, "קול לבריאות" של טנא בריאות: 04-6331877 (24/7)`,
       en: `## Menopause — Transition, Not Disease
 
 Menopause begins on average at age 51. The body reduces oestrogen production, causing symptoms.
@@ -3160,14 +3215,14 @@ HRT (Hormone Replacement Therapy): most effective for hot flushes and dryness �
 
 Language barriers make it difficult to discuss private symptoms with a doctor. Stigma: menopause is rarely discussed. Under-diagnosis: symptoms often attributed only to "stress."
 
-📞 Gynaecologist referral at health fund | Tene Briut: 03-5162060`,
+📞 Gynaecologist referral at health fund | Telephone medical interpretation, Tene Briut's "Kol LaBriut": 04-6331877 (24/7)`,
       am: `## ወርሃዊ ፍሰቱ መቆም
 
 አማካኝ 51 ዕድሜ ይጀምራል። ምልክቶቸ: ሙቀት ሞገዶቸ፣ ሌሊት ላብ፣ ሥነ-ልቦና ለውጦቸ።
 
 ሕክምና: ሆርሞን ሕክምና (HRT) + ስፖርት + ቪታሚን D።
 
-📞 ቅቃ ሐቅ — ሴቶቸ ሐኪም | 03-5162060`,
+📞 ቅቃ ሐቅ — ሴቶቸ ሐኪም | የሕክምና የስልክ ትርጉም (ቃል ለጤና): 04-6331877`,
     },
     figures: [
       {
@@ -3237,7 +3292,7 @@ Language barriers make it difficult to discuss private symptoms with a doctor. S
 
 **לחץ, אשמה, בושה** — נפוצים בזוגות שמתמודדים עם אי-פוריות. **טיפול זוגי** עוזר — וכלול בסל.
 
-📞 מרפאת פוריות: שאלו ברופא המשפחה | NATAL: 1201`,
+📞 מרפאת פוריות: שאלו ברופא המשפחה | נט"ל: 1-800-363-363 (או 3362*)`,
       en: `## Fertility in Israel — World-Leading
 
 Israel has the **highest per-capita IVF rate in the world** with generous government funding. A major opportunity for community couples.
@@ -3649,7 +3704,7 @@ Levothyroxine (synthroid): one tablet daily. Cheap, effective, improves symptoms
 - **ילדים**: דרך בית ספר / תחנת אם וילד
 - **מבוגרים**: קופת חולים — בקשו "חיסון HPV"
 
-📞 קופת חולים לחיסון | שאלות: 1-700-500-400`,
+📞 קופת חולים לחיסון | תרגום לשאלות: 5144*`,
       en: `## HPV — Virus Causing 6 Cancer Types
 
 HPV is the world's most common sexually transmitted virus. Causes cervical cancer (99% of cases), oral/throat cancer, vulvar, vaginal, penile and anal cancers.
@@ -3668,7 +3723,7 @@ Ministry of Health (2023): only **48%** of Ethiopian-Israeli girls received the 
 
 Fact: HPV is transmitted by any skin-to-skin genital contact — not only full intercourse.
 
-📞 Health fund for vaccination | Questions: 1-700-500-400`,
+📞 Health fund for vaccination | Interpretation for questions: *5144`,
       am: `## HPV ክትባት
 
 HPV 6 የካንሰር ዓይነቶቸ ያስከትላል። ክትባቱ 90% ይከለክላል።

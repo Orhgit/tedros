@@ -121,6 +121,19 @@ export interface ShopListItemInput {
   area?: string;
   cityName: string;
   description?: string;
+  /**
+   * Year of the most recent source that names this shop, and how fresh that
+   * source is (TED-196).
+   *
+   * The page renders "Latest source: 2015 — verify first" next to a `dated`
+   * shop, and a whole-page notice on `partial` cities saying we could not
+   * verify against current sources. None of that reached the JSON-LD, so a
+   * shop last seen in a 2015 Walla piece shipped to Google as a plain
+   * `GroceryStore` — the same entity, with the same confidence, as a shop
+   * whose own website we opened this quarter.
+   */
+  sourceYear?: number;
+  confidence?: "current" | "dated";
 }
 
 export interface ShopItemListJsonLdInput {
@@ -151,11 +164,25 @@ export function shopItemListJsonLd(
         "@type": "GroceryStore",
         name: shop.name,
         ...(shop.description ? { description: shop.description } : {}),
+        // Carry the caveat the reader is shown. There is no schema.org
+        // property for "this source is old", so it goes where a human or a
+        // model reading the entity will see it, in the same words as the
+        // badge on the page (TED-196).
+        ...(shop.confidence === "dated" && shop.sourceYear
+          ? {
+              disambiguatingDescription: `מקור אחרון: ${shop.sourceYear} — לוודא לפני`,
+            }
+          : {}),
         address: {
           "@type": "PostalAddress",
           addressLocality: shop.cityName,
           addressCountry: "IL",
-          ...(shop.area ? { streetAddress: shop.area } : {}),
+          // `area` is sometimes the city name again, which would ship
+          // streetAddress "נתיבות" inside addressLocality "נתיבות" — a
+          // street address the source never stated (TED-196).
+          ...(shop.area && shop.area !== shop.cityName
+            ? { streetAddress: shop.area }
+            : {}),
         },
       },
     })),
