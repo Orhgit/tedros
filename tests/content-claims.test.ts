@@ -356,7 +356,14 @@ const RETIRED_CLAIMS: readonly RetiredClaim[] = [
   {
     label: "AMEN as an HIV or AIDS organisation",
     pattern:
-      /AMEN \(העמותה לעזרה לנגועי AIDS\)|Association for AIDS-Infected Persons|AMEN — HIV Trends|AMEN ድጋፍ ያቀርባል|ועדת האיידס: 03-6882666/,
+      /AMEN \(העמותה לעזרה לנגועי AIDS\)|Association for AIDS-Infected Persons|AMEN — HIV Trends|AMEN ድጋፍ ያቀርባል|03-6882666/,
+    // TED-207 narrowed the last arm. It used to read "ועדת האיידס: 03-6882666"
+    // — the organisation's old name and the number together. Somebody renamed
+    // the entry to "AIDS Task Force" and the pattern stopped matching, while
+    // the number itself stayed live in Hebrew, English and Amharic, eleven
+    // lines above a note declaring it removed. A ban tied to a name is undone
+    // by a rename, which is the exact re-translation this file's header says
+    // it exists to stop. The number alone is the claim; ban the number.
     why: "amen.org.il (checked 13.12.2026) is the Israeli multiple myeloma patients' association and publishes nothing about HIV. The HIV page both named it as a support service and cited a non-existent AMEN report as the source of a 22% figure. The organisation that does this work is the Israel AIDS Task Force, aidsisrael.org.il, 03-5613300",
   },
   {
@@ -518,8 +525,16 @@ describe("retired claims stay retired (TED-157)", () => {
 // earlier waves used. A paragraph that says an organisation does not provide
 // something is a denial of the claim, never an assertion of it, and the guard
 // has to be able to tell the difference or a correction cannot be written.
+// TED-206 widened the English arm. The correction for the Rehabilitation
+// Division number denies the claim with "that number appears in no
+// Rehabilitation Division publication" — a denial built from "appears in no"
+// rather than "does not appear". Hebrew carried "אינו מופיע" and was exempt;
+// the English mirror of the same correction was not, so restoring the retired
+// number into the note it exists to explain failed the build in English only.
+// This is the TED-204 gap in another language: the guard knew the removal
+// vocabulary of the waves that happened to be written first.
 const DEBUNK_RE =
-  /(אין להם|אין לה |אינה מרפאה|אינה נותנת|אינו נותן|מה הם לא עושים|לא מפעילים|אינם נותנים|they have no|have no |has no |do not run|does not run|what they do not do|is not a clinic|are not the|אינם המטפלים|אינם המטפל|אינה נותנת את|do not provide|does not provide|אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|withdrawn|has been withdrawn|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም|ተነስቷል|ተነስተዋል|አልተረጋገጠም|ምንጩ የለም|ምንጭ ስለሌለ)/i;
+  /(אין להם|אין לה |אינה מרפאה|אינה נותנת|אינו נותן|מה הם לא עושים|לא מפעילים|אינם נותנים|they have no|have no |has no |do not run|does not run|what they do not do|is not a clinic|are not the|אינם המטפלים|אינם המטפל|אינה נותנת את|do not provide|does not provide|אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|appears in no|appear in no|no such|not a real|no longer|was removed|were removed|withdrawn|has been withdrawn|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም|ተነስቷል|ተነስተዋል|አልተረጋገጠም|ምንጩ የለም|ምንጭ ስለሌለ)/i;
 
 // ---------------------------------------------------------------------------
 // 2. Sourced money claims — ADR-021
@@ -776,6 +791,82 @@ describe("money claims carry a source and a verification date (ADR-021)", () => 
       offenders,
       `ADR-021: every entry stating a shekel amount must print its source and ` +
         `the month it was verified.\n  ${offenders.join("\n  ")}`,
+    ).toEqual([]);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// 3. Withdrawal notes have to name the right number — TED-206
+// ---------------------------------------------------------------------------
+
+/**
+ * A withdrawal note says "here we published X, and X is wrong". TED-203
+ * replaced a retired number repo-wide with the verified one, and the
+ * replacement landed inside the notes too, so four of them came out reading
+ * "here we published <the correct number> ... the correct number is <the same
+ * number>", three lines under that very number offered as the one to dial.
+ *
+ * The retired-claims guard above could not see it. It asks whether the retired
+ * value is absent (it was) and whether a denial sits near it (one did). Nothing
+ * asked whether the denial names the value it is denying. A note that cites the
+ * number it is defending is worse than no note: it tells a reader the number
+ * beside it is both wrong and right, and that reader has no way to resolve it.
+ *
+ * So this checks the one thing the other half cannot: the value a note quotes
+ * as withdrawn is not a value the same entry publishes as correct.
+ */
+const WITHDRAWAL_CITATION =
+  /(?:כאן נכתב המספר|כאן נכתב|this page gave|was published here as)[^\n]{0,60}?(\d{2,3}-\d{3}-?\d{3,4})/gi;
+
+/** How far from a note a "📞" line still belongs to the same entry. */
+const ENTRY_WINDOW = 1500;
+
+const PHONE = /\d{2,3}-\d{3}-?\d{3,4}/g;
+
+describe("withdrawal notes cite the withdrawn value, not the correct one (TED-206)", () => {
+  const files = SCAN_DIRS.flatMap(contentFilesUnder);
+
+  it("finds the withdrawal notes it is meant to police", () => {
+    const total = files.reduce(
+      (n, f) => n + [...readFileSync(f, "utf8").matchAll(WITHDRAWAL_CITATION)].length,
+      0,
+    );
+    // Pinned, not a floor: a change to this number should be deliberate. If a
+    // rewrite drops the phrasing these notes use, the count falls and the
+    // guard stops measuring anything — which is how a floor let a mutation
+    // through in TED-202.
+    expect(total).toBe(14);
+  });
+
+  it("no note quotes a number the same entry still publishes", () => {
+    const offenders: string[] = [];
+
+    for (const file of files) {
+      const src = readFileSync(file, "utf8");
+      for (const note of src.matchAll(WITHDRAWAL_CITATION)) {
+        const quoted = note[1];
+        if (quoted === undefined) continue;
+        const from = Math.max(0, note.index - ENTRY_WINDOW);
+        const to = note.index + note[0].length + ENTRY_WINDOW;
+
+        const published = new Set<string>();
+        for (const line of src.slice(from, to).split("\n")) {
+          if (line.includes("\u{1F4DE}"))
+            for (const p of line.match(PHONE) ?? []) published.add(p);
+        }
+
+        if (published.has(quoted)) {
+          const line = src.slice(0, note.index).split("\n").length;
+          offenders.push(
+            `${file.replace(`${REPO_ROOT}/`, "")}:${line} quotes ${quoted} as withdrawn, and dials it`,
+          );
+        }
+      }
+    }
+
+    expect(
+      offenders,
+      "A withdrawal note names the number it is defending:\n  " + offenders.join("\n  "),
     ).toEqual([]);
   });
 });
