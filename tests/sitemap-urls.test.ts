@@ -48,12 +48,20 @@ const EXPECTED_URLS: Record<keyof typeof SITEMAPS, number> = {
   // above the homepage for `tedros.co.il`; a noindex page must not be submitted.
   core: 279,
   rights: 213,
-  // TED-187: 147 -> 117. The ten careers/stories detail pages are noindex
-  // (composite illustrations, zero impressions in the six weeks to 8.11.2026),
+  // 147 -> 117 (TED-187): the ten careers/stories detail pages are noindex —
+  // composite illustrations, zero impressions in the six weeks to 8.11.2026 —
   // so they are no longer submitted. /careers/stories itself stays.
-  // TED-187 phase 2: 117 -> 63. The 18 one-question /careers/faq/* pages are
-  // noindex — each is rendered in full on /careers/faq, so none held content
-  // of its own. The hub stays.
+  //
+  // 117 -> 63 (TED-187 phase 2): the 18 one-question /careers/faq/* pages are
+  // noindex too. Each is rendered in full on /careers/faq, so none held
+  // content of its own. The hub stays.
+  //
+  // Carried over from the phase-1 merge, because it is the kind of thing that
+  // gets re-derived wrongly: TED-199 also withdrew a success story, in three
+  // locales, and it changes none of these numbers. The withdrawal removed a
+  // story from the registry, and TED-187 had already removed every story URL
+  // from this sitemap. The content fix stands in careers/stories.server.ts;
+  // it is simply not counted here.
   careers: 63,
   // TED-187 phase 2: 147 -> 27. The 40 health condition pages are noindex.
   // Withdrawn on expertise, not emptiness: YMYL medical content with no

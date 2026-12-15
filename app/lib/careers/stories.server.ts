@@ -366,90 +366,25 @@ Teacher + department head at the same school. Salary ~₪16K gross (including th
 መምህር + የክፍል ኃላፊ።`,
     },
   },
-  {
-    slug: "ester-healthcare-haifa",
-    nickname: { he: "אסתר", en: "Ester", am: "ዐስቴር" },
-    trackSlug: "healthcare",
-    citySlug: "haifa",
-    startingPoint: {
-      he: "סייעת חינוכית, רצתה משהו רפואי",
-      en: "Educational aide, wanted something medical",
-      am: "የትምህርት ረዳት",
-    },
-    currentRole: {
-      he: 'מתאמת בריאות תרבותית בבית-חולים רמב"ם',
-      en: "Cultural Health Navigator at Rambam",
-      am: "የባህል ጤና አማካሪ በ ራምባም",
-    },
-    summary: {
-      he: 'מסייעת חינוכית למתאמת בריאות תרבותית בבית-חולים רמב"ם תוך 18 חודשים — דרך הכשרה פנים-ארגונית של טנא בריאות.',
-      en: "From an educational aide to a Cultural Health Navigator at Rambam within 18 months — via Tene Briut's in-house training.",
-      am: "ከትምህርት ረዳት ወደ የባህል ጤና አማካሪ።",
-    },
-    programsUsed: [],
-    publishedAt: "2026-05-01",
-    bodies: {
-      he: `## איך זה התחיל
-
-אסתר עבדה 4 שנים כסייעת חינוכית בגן ילדים. רצתה לעבור לתחום הרפואי, אבל ללא תואר ראשון בסיעוד. טנא בריאות הציעה את התפקיד שיכלה להגיש לו מועמדות.
-
-## הכשרה פנים-ארגונית
-
-3 חודשי הכשרה אינטנסיבית בטנא בריאות — תקשורת רפואית, אתיקה, מערכת הבריאות הישראלית, מאפיינים ייחודיים של אוכלוסייה אתיופית-ישראלית. שכר במהלך ההכשרה: ₪7K לחודש.
-
-## הצבה ברמב"ם
-
-אחרי ההכשרה — הצבה כמתאמת בריאות תרבותית במחלקה הפנימית. תפקיד היברידי — חצי מהזמן עם מטופלים פיזית בבית-החולים, חצי מהזמן בתיאום טיפולים-המשך עם רופאי משפחה בקהילה.
-
-## איפה היא היום
-
-עדיין ברמב"ם, עכשיו senior cultural health navigator (תפקיד בכיר בצוות של 6). שכר ~₪12.5K ברוטו. סטודנטית לתואר ראשון בסיעוד באוניברסיטה הפתוחה במקביל (במלגת ENP).
-
-## המלצה
-
-> "אם אתה רוצה לעבוד עם אנשים, ברפואה, ולא רוצה לחכות עוד 4 שנים לתואר — תפנה לטנא בריאות. הם פותחים דלת ל-תפקידים אמיתיים שאף אחד אחר לא נותן ללא תואר."
-
-## תכניות שהשתתפה
-
-- [Tene Briut — פרופיל ארגון](/he/orgs/tene-briut)
-- [Healthcare track — סקירה](/he/careers/healthcare)`,
-      en: `## How it started
-
-Ester worked 4 years as an educational aide in a kindergarten. She wanted to move into healthcare, but without a nursing degree. Tene Briut offered the role she could apply to.
-
-## In-house training
-
-3 months of intensive training at Tene Briut — medical communication, ethics, the Israeli health system, unique features of the Ethiopian-Israeli population. Salary during training: ₪7K/month.
-
-## Placement at Rambam
-
-After training — placement as cultural health navigator in the internal medicine department. A hybrid role — half-time with patients physically at the hospital, half-time coordinating follow-up care with family doctors in the community.
-
-## Where she is today
-
-Still at Rambam, now senior cultural health navigator (a senior role in a team of 6). Salary ~₪12.5K gross. Studying for a bachelor's in nursing at the Open University in parallel (on an ENP scholarship).
-
-## Recommendation
-
-> "If you want to work with people, in healthcare, and don't want to wait 4 more years for a degree — contact Tene Briut. They open a door to real roles no one else gives without a degree."
-
-## Programs used
-
-- [Tene Briut — organization profile](/en/orgs/tene-briut)
-- [Healthcare track — overview](/en/careers/healthcare)`,
-      am: `## እንዴት ጀመረ
-
-ዐስቴር 4 ዓመት የትምህርት ረዳት ሰራች።
-
-## በ Tene Briut ውስጥ ስልጠና
-
-3 ወር ኢንተንሲቭ ስልጠና።
-
-## ዛሬ የት ነች
-
-በ ራምባም ሆስፒታል ሲኒየር።`,
-    },
-  },
+  // TED-199: the `ester-healthcare-haifa` story was removed here.
+  //
+  // It described a pathway that does not exist. Tene Briut was named as
+  // running three months of paid in-house training (7,000 a month) for a
+  // "cultural health navigator" role, followed by placement at Rambam
+  // hospital into a team of six, rising to 12,500. None of that appears on
+  // tene-briut.org.il: they run no training programme, no placements and no
+  // navigator service. Rambam was named as the employer, which this file's
+  // own rules forbid without consent.
+  //
+  // The disclaimer on every story page says these are composite
+  // illustrations rather than interviews, and that is the right frame for a
+  // story assembled from real patterns. It is not a licence to invent the
+  // pattern. The story closed by telling the reader, in quotation marks,
+  // "apply to Tene Briut - they open doors to real jobs without a degree",
+  // which sends somebody to ask an organisation for a job it does not have.
+  //
+  // A replacement belongs here once a real route into medical interpreting
+  // or mediation work has been checked with the people who run it.
   {
     slug: "david-entrepreneurship-rishon-lezion",
     nickname: { he: "דוד", en: "David", am: "ዳዊት" },

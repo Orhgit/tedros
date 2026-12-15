@@ -75,7 +75,7 @@ export const meta: Route.MetaFunction = ({ data }) => {
         "@type": "Organization",
         name: entry.name,
         description,
-        foundingDate: String(entry.foundedYear),
+        ...(entry.foundedYear ? { foundingDate: String(entry.foundedYear) } : {}),
         url: entry.websiteUrl,
         sameAs: [entry.websiteUrl],
         ...(entry.contactEmail ? { email: entry.contactEmail } : {}),
@@ -155,7 +155,11 @@ export default function OrgDetail({ loaderData }: Route.ComponentProps) {
               {t(locale, `orgs_category_${entry.category}`)}
             </Link>
             <span className="text-xs text-ink-600">
-              {t(locale, "orgs_founded_label")} {entry.foundedYear} ·{" "}
+              {entry.foundedYear ? (
+                <>
+                  {t(locale, "orgs_founded_label")} {entry.foundedYear} ·{" "}
+                </>
+              ) : null}
               {t(locale, "orgs_hq_label")}: {entry.headquartersCity}
             </span>
           </div>

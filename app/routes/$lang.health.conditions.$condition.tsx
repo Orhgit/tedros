@@ -22,6 +22,7 @@ import { getEnv } from "~/lib/env.server";
 import { DEFAULT_LOCALE, isLocale, type Locale } from "~/lib/i18n/config";
 import { formatDate } from "~/lib/i18n/format";
 import { t } from "~/lib/i18n/messages";
+import { renderMarkdown } from "~/lib/utils/markdown";
 
 export async function loader({ params }: Route.LoaderArgs) {
   const locale: Locale = isLocale(params.lang) ? params.lang : DEFAULT_LOCALE;
@@ -42,7 +43,11 @@ export async function loader({ params }: Route.LoaderArgs) {
     slug: entry.slug,
     name: conditionName(entry, locale),
     shortDescription: entry.shortDescription[locale] ?? entry.shortDescription.he,
-    body: conditionBody(entry, locale),
+    // TED-202: the body is authored in markdown. It used to be split on blank
+    // lines and printed as bare <p>, so readers saw ## and ** as literal text
+    // on 26 of the 40 condition pages. Rendered here, server-side, with the
+    // project's own renderer — the same one the news route has always used.
+    bodyHtml: renderMarkdown(conditionBody(entry, locale)),
     figures: entry.figures.map((f) => ({
       id: f.id,
       heading: f.heading[locale] ?? f.heading.he,
@@ -180,11 +185,10 @@ export default function ConditionDetail({ loaderData }: Route.ComponentProps) {
           <h2 id="condition-body-heading" className="sr-only">
             {condition.name}
           </h2>
-          {condition.body.split("\n\n").map((para, i) => (
-            <p key={i} className="leading-relaxed text-ink-800">
-              {para}
-            </p>
-          ))}
+          <div
+            className="prose prose-ink max-w-none text-ink-800"
+            dangerouslySetInnerHTML={{ __html: condition.bodyHtml }}
+          />
         </section>
 
         {/* Research figures */}

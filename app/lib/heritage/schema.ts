@@ -232,6 +232,16 @@ export interface SupplierListItem {
   area?: string;
   /** The business's own public page. */
   url: string;
+  /**
+   * How fresh the evidence is (TED-196). A `dated` entry means the newest
+   * evidence found is old, or the business's page carried no recency
+   * evidence at all. The page shows the reader a "Verify" badge for exactly
+   * those entries; the structured data used to drop it and ship them as
+   * plain `LocalBusiness` entities alongside the verified ones.
+   */
+  confidence?: "current" | "dated";
+  /** ISO date the source was last checked, when recorded. */
+  checkedAt?: string;
 }
 
 export interface SupplierItemListJsonLdInput {
@@ -263,6 +273,15 @@ export function supplierItemListJsonLd(
         name: supplier.name,
         url: supplier.url,
         ...(supplier.description ? { description: supplier.description } : {}),
+        // Carry the "Verify" badge the reader is shown into the entity
+        // itself, with the date behind it (TED-196).
+        ...(supplier.confidence === "dated"
+          ? {
+              disambiguatingDescription: supplier.checkedAt
+                ? `לאימות — המקור נבדק ב-${supplier.checkedAt} ולא נמצאה עדות לפעילות עדכנית`
+                : "לאימות — לא נמצאה עדות לפעילות עדכנית",
+            }
+          : {}),
         // `address` is emitted only when the business's own page states a
         // location — never inferred (TED-143 verification policy).
         ...(supplier.cityName
@@ -271,7 +290,13 @@ export function supplierItemListJsonLd(
                 "@type": "PostalAddress",
                 addressLocality: supplier.cityName,
                 addressCountry: "IL",
-                ...(supplier.area ? { streetAddress: supplier.area } : {}),
+                // `area` is often the city name again. Emitting it as
+                // `streetAddress` claims a street the source never gave,
+                // and ships streetAddress "נתיבות" inside addressLocality
+                // "נתיבות" (TED-196).
+                ...(supplier.area && supplier.area !== supplier.cityName
+                  ? { streetAddress: supplier.area }
+                  : {}),
               },
             }
           : {}),

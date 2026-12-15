@@ -816,9 +816,9 @@ The U.S. intervened — Operation Joshua ("Sheba") airlifted an additional 800 p
     category: "organization",
     term: { he: "טנא בריאות", en: "Tene Briut", am: "ቴኔ ብሪዩት" },
     summary: {
-      he: "ארגון בריאות הקהילה היחיד בישראל המתמקד ביוצאי אתיופיה. מפעיל מתאמי בריאות, תרגום רפואי, ופרויקטי מניעה.",
-      en: "Israel's only community-health organization focused on Ethiopian-Israelis. Runs health navigators, medical translation, and prevention projects.",
-      am: "በኢትዮጵያ-እስራኤላውያን ላይ ያተኮረች በእስራኤል ብቸኛዋ የማህበረሰብ ጤና ድርጅት። የጤና አማካሪዎች፣ የህክምና ትርጉም እና የመከላከያ ፕሮጀክቶችን ያካሂዳል።",
+      he: "עמותה לקידום בריאות יוצאי אתיופיה. מפעילה תרגום רפואי בטלפון 24/7, גישור תרבותי בתוך מוסדות רפואיים, הרצאות וסדנאות. אינה נותנת טיפול.",
+      en: "An association promoting health among Israelis of Ethiopian origin. Runs 24/7 telephone medical interpretation, cultural mediation inside medical institutions, lectures and workshops. Provides no treatment.",
+      am: "የኢትዮጵያ ተወላጆችን ጤና ለማሻሻል የሚሠራ ማህበር። በስልክ የሕክምና ትርጉም፣ የባህል ሽምግልናና ወርክሾፖች። ሕክምና አይሰጥም።",
     },
     relatedRights: ["chronic-disease-prevention", "medical-translation"],
     relatedTerms: ["beta-israel"],
@@ -826,89 +826,83 @@ The U.S. intervened — Operation Joshua ("Sheba") airlifted an additional 800 p
     bodies: {
       he: `## מה זה?
 
-טנא בריאות הוא ארגון לא-ממשלתי המוקדש לבריאות יוצאי אתיופיה בישראל. המודל היחיד מסוגו — צוות מקצועי דובר אמהרית הפועל בכמעט כל קופות החולים והמרכזים בארץ.
+טנא בריאות היא עמותה לקידום בריאות יוצאי אתיופיה בישראל. **היא אינה מרפאה ואינה נותנת טיפול.** היא עובדת בתוך מערכת הבריאות הקיימת: היא מסירה את מחסום השפה, ומביאה ידע לקהילה.
 
-## תכניות
+## מה היא באמת מפעילה
 
-- **מתאמי בריאות** — מלווים מטופלים בקופות חולים, בבתי חולים, ובהליכים מורכבים
-- **שירות תרגום** — אמהרית/תיגרינית/עברית בזמן אמת בפגישות רפואיות
-- **מניעת מחלות כרוניות** — סוכרת, יתר לחץ דם — אבחון מוקדם בקהילה
-- **בריאות נפש** — ייעוץ לקהילה ומתן הכשרה למקצועות הסיוע
-- **בריאות נשים** — פוריות, הריון, מניעה
+- **"קול לבריאות"** — תרגום רפואי בטלפון, **04-6331877, 24 שעות ביממה כל השבוע**. פועל מ-2007, הראשון מסוגו בישראל. השירות מופעל דרך המטפל או המוסד, לא על ידי המטופל.
+- **שירות גישור רפואי** — מגשרים דוברי אמהרית וטיגרינית שמגיעים **בתיאום מראש** לבתי חולים פסיכיאטריים, למחלקות פסיכיאטריות בבתי חולים כלליים, לאשפוזיות גמילה ולמרכזים קהילתיים לייעוץ למשפחה. תיאום: 04-6211891.
+- **הרצאות** בקהילה ולעובדי מערכת הבריאות, **ימי בריאות אזוריים**, **סדנאות בישול ותזונה**.
+- **תוכנית רדיו** ברדיו רק"ע, בימי ראשון ב-14:30. זכתה בפרס אגודת העיתונאים ב-2009.
+- **חומרי הדרכה** ו**מחקר** — בין השאר שכיחות סוכרת וגורמי סיכון קרדיו-וסקולריים.
+
+**מה אין:** אין פסיכולוג, אין קו ייעוץ רפואי, אין בדיקות סקר, אין שירות בריאות נשים ואין מתאמי בריאות שמלווים מטופלים.
 
 ## מבנה
 
-- מטה: רחובות
-- סניפים פעילים: ירושלים, נתניה, רחובות, ראשון לציון, באר שבע, חיפה, ועוד
-- מימון: ממשלה, ביטוח לאומי, JDC, פילנתרופיה
-
-## רלוונטיות לקהילה
-
-- הכתובת המרכזית לכל נושא בריאות בקהילה — גם כשלא יודעים למי לפנות
-- שותף חיוני בכל מהלך בריאות קהילתי
+- **משרד אחד**: קומבה 10/10, ת.ד. 3058, חדרה 38130. **אין סניפים.**
+- עמותה עצמאית מ-2007. מספר עמותה 580468643.
+- 04-6211891 · tenebriut@tene-briut.org.il
 
 ## ראו גם
 
-- [Right: מניעת מחלות כרוניות](/he/rights/chronic-disease-prevention) — שתופית עם טנא בריאות
+- [Right: תרגום וגישור רפואי](/he/rights/tene-briut-mental-health)
 - [Right: שירותי תרגום רפואי](/he/rights/medical-translation)
+
+*(נבדק באתר הארגון בדצמבר 2026.)*
 `,
       en: `## What is it?
 
-Tene Briut is an NGO dedicated to the health of Ethiopian-Israelis. The model is unique — a culturally and linguistically Ethiopian-Israeli professional team operating across nearly every HMO and hospital in Israel.
+Tene Briut is an association promoting health among Israelis of Ethiopian origin. **It is not a clinic and provides no treatment.** It works inside the existing health system: it removes the language barrier, and brings knowledge to the community.
 
-## Programs
+## What it actually runs
 
-- **Health navigators** — accompany patients through HMOs, hospitals, and complex procedures
-- **Translation service** — real-time Amharic/Tigrinya/Hebrew at medical appointments
-- **Chronic disease prevention** — diabetes, hypertension — community-level early detection
-- **Mental health** — community counseling and training for helping professions
-- **Women's health** — fertility, pregnancy, prevention
+- **"Kol LaBriut"** — telephone medical interpretation, **04-6331877, 24 hours a day, all week**. Running since 2007, the first of its kind in Israel. Reached through the clinician or institution, not by the patient.
+- **Medical mediation service** — Amharic- and Tigrinya-speaking mediators who travel **by prior arrangement** to psychiatric hospitals, psychiatric departments in general hospitals, detox inpatient units, and community family-counselling centres. Coordination: 04-6211891.
+- **Lectures** in the community and for health-system staff, **regional health days**, **cooking and nutrition workshops**.
+- **A radio programme** on Radio REKA, Sundays at 14:30. Won an Israeli Journalists Association prize in 2009.
+- **Teaching materials** and **research** — including diabetes prevalence and cardiovascular risk factors.
+
+**What there is not:** no psychologist, no medical advice line, no screening tests, no women's health service, and no health navigators accompanying patients.
 
 ## Structure
 
-- HQ: Rehovot
-- Active branches: Jerusalem, Netanya, Rehovot, Rishon LeZion, Beersheba, Haifa, and more
-- Funding: government, National Insurance, JDC, philanthropic
-
-## Community relevance
-
-- The community's central address for any health matter — even when you don't know whom to ask
-- Essential partner in any community health initiative
-- The default ask for anyone who doesn't know whom to ask
+- **One office**: Komba 10/10, P.O.B. 3058, Hadera 38130. **No branches.**
+- An independent association since 2007. Association number 580468643.
+- 04-6211891 · tenebriut@tene-briut.org.il
 
 ## See also
 
-- [Right: chronic disease prevention](/en/rights/chronic-disease-prevention) — partnered with Tene Briut
+- [Right: medical interpretation and mediation](/en/rights/tene-briut-mental-health)
 - [Right: medical translation services](/en/rights/medical-translation)
+
+*(Checked on the organisation's site, December 2026.)*
 `,
       am: `## ምንድ ነው?
 
-ቴኔ ብሪዩት የኢትዮጵያ-እስራኤላውያን ጤና ላይ የሚሰራ መንግስታዊ ያልሆነ ድርጅት ነው። ሞዴሉ ልዩ ነው — በእስራኤል ውስጥ በሁሉም ኤች.ኤም.ኦ እና ሆስፒታሎች የሚሰራ የባህልና ቋንቋ የኢትዮጵያ-እስራኤላዊ ባለሙያ ቡድን አለው።
+ጤና ብርሃት የኢትዮጵያ ተወላጆችን ጤና ለማሻሻል የሚሠራ ማህበር ነው። **ክሊኒክ አይደለም ሕክምናም አይሰጥም።** በነባሩ የጤና ሥርዓት ውስጥ ይሠራል፦ የቋንቋ እንቅፋትን ያስወግዳል።
 
-## ፕሮግራሞች
+## በእርግጥ የሚያካሂደው
 
-- **የጤና አማካሪዎች** — ታካሚዎችን በኤች.ኤም.ኦ፣ በሆስፒታሎች እና በውስብስብ ሂደቶች ያጅባሉ
-- **የትርጉም አገልግሎት** — በህክምና ምክክሮች ላይ በቅጽበት አማርኛ/ትግርኛ/ዕብራይስጥ
-- **ሥር-ሰደድ በሽታ መከላከል** — ስኳር በሽታ፣ የደም ግፊት — በማህበረሰብ ደረጃ ቀደም ብሎ መለየት
-- **የአዕምሮ ጤና** — የማህበረሰብ ምክክርና ለድጋፍ ሙያዎች ሥልጠና
-- **የሴቶች ጤና** — የመውለድ፣ እርግዝና፣ መከላከል
+- **"ቆል ለብሪዩት"** — በስልክ የሕክምና ትርጉም፣ **04-6331877፣ በቀን 24 ሰዓት ሳምንቱን ሙሉ**። ከ2007 ጀምሮ። በሐኪሙ ወይም በተቋሙ በኩል ይገኛል።
+- **የሕክምና ሽምግልና አገልግሎት** — አማርኛና ትግርኛ የሚናገሩ አስታራቂዎች **በቅድሚያ በመቀናጀት** ወደ የአእምሮ ሕክምና ሆስፒታሎች፣ ወደ ሱስ ማገገሚያ ክፍሎችና ወደ ማህበረሰብ የቤተሰብ ምክር ማዕከላት ይመጣሉ። ማቀናጀት፦ 04-6211891።
+- **ንግግሮች**፣ **አካባቢያዊ የጤና ቀናት**፣ **የምግብ ማብሰያና የአመጋገብ ወርክሾፖች**።
+- በሬዲዮ ሬካ ላይ **የሬዲዮ ፕሮግራም**፣ እሁድ 14:30።
+- **የማስተማሪያ ቁሳቁሶች**ና **ምርምር**።
+
+**የሌለው:** ሳይኮሎጂስት፣ የሕክምና ምክር መስመር፣ የምርመራ ፍተሻዎች፣ የሴቶች ጤና አገልግሎት ወይም ታካሚዎችን የሚያጅቡ የጤና አማካሪዎች የሉም።
 
 ## መዋቅር
 
-- ዋና መሥሪያ ቤት፦ ሬሆቮት
-- ንቁ ቅርንጫፎች፦ ኢየሩሳሌም፣ ነታንያ፣ ሬሆቮት፣ ሪሾን ለጽዮን፣ ቤርሼባ፣ ሐይፋ እና ሌሎች
-- ድጋፍ፦ መንግስት፣ ብሔራዊ ኢንሹራንስ፣ JDC፣ በጎ አድራጎት
-
-## የማህበረሰቡ ጠቀሜታ
-
-- ለማንኛውም የጤና ጉዳይ የማህበረሰቡ ዋና አድራሻ — ማንን መጠየቅ እንዳለ ባያውቁም
-- በማንኛውም የማህበረሰብ ጤና ኢኒሽዬቲቭ ውስጥ አስፈላጊ አጋር
-- ለሚጠይቁ ወዴት እንደማይታወቅ ሰዎች ብቸኛው አማራጭ
+- **አንድ ቢሮ**: ኮምባ 10/10፣ ሐደራ 38130። **ቅርንጫፎች የሉም።**
+- ከ2007 ጀምሮ ራሱን የቻለ ማህበር። የማህበር ቁጥር 580468643።
+- 04-6211891 · tenebriut@tene-briut.org.il
 
 ## ይህንንም ይመልከቱ
 
-- [Right: ሥር-ሰደድ በሽታ መከላከል](/am/rights/chronic-disease-prevention) — ከቴኔ ብሪዩት ጋር በአጋርነት
-- [Right: የህክምና ትርጉም አገልግሎቶች](/am/rights/medical-translation)
+- [Right: የሕክምና ትርጉምና ሽምግልና](/am/rights/tene-briut-mental-health)
+
+*(በታህሳስ 2026 በድርጅቱ ድረ-ገጽ ተረጋግጧል።)*
 `,
     },
   },

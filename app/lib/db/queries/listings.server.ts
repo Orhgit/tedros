@@ -222,6 +222,14 @@ export type PublicListingDetail = PublicListingSummary & {
     name: { he: string; en?: string; am?: string };
     contactEmail: string | null;
     contactPhone: string | null;
+    /**
+     * TED-196: the public page used to declare every listing's agency as a
+     * `RealEstateAgent` in JSON-LD. `publiclyVisibleListing()` filters the
+     * listing's own status and never the agency's verification, so a
+     * pending or rejected agency would have been published to Google as a
+     * real estate agent. The schema generator now needs this to decide.
+     */
+    verificationStatus: "pending" | "verified" | "rejected" | "suspended";
   };
 };
 
@@ -256,6 +264,7 @@ export async function getPublicListingByPath(opts: {
       agencyName: agencies.name,
       agencyEmail: agencies.contactEmail,
       agencyPhone: agencies.contactPhone,
+      agencyVerification: agencies.verificationStatus,
     })
     .from(listings)
     .innerJoin(cities, eq(listings.cityId, cities.id))
@@ -323,6 +332,7 @@ export async function getPublicListingByPath(opts: {
       name: row.agencyName as PublicListingDetail["agency"]["name"],
       contactEmail: row.agencyEmail,
       contactPhone: row.agencyPhone,
+      verificationStatus: row.agencyVerification,
     },
   };
 }

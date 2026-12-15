@@ -16,6 +16,9 @@ function escapeHtml(s: string): string {
     .replace(/'/g, "&#39;");
 }
 
+/** http(s), mailto, or a relative path — anything else is not a link. */
+const SAFE_URL = /^(https?:\/\/|mailto:|\/|#|\.\/)/i;
+
 function renderInline(line: string): string {
   // Order matters: links first (they contain brackets that ** would otherwise
   // glomp), then bold, italic, code.
@@ -27,6 +30,10 @@ function renderInline(line: string): string {
   );
   // Markdown links [text](url). The renderer escapes both halves.
   s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, text: string, url: string) => {
+    // TED-202: only http(s), mailto and relative paths become links. The seed
+    // is ours, so `javascript:` was never live here — but this renderer now
+    // serves four more routes, and a scheme check costs one line.
+    if (!SAFE_URL.test(url.trim())) return escapeHtml(`[${text}](${url})`);
     const safeUrl = url.replace(/"/g, "%22");
     return `<a href="${safeUrl}" class="text-earth-700 underline hover:text-earth-900" target="_blank" rel="noopener noreferrer">${text}</a>`;
   });

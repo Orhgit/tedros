@@ -98,8 +98,11 @@ describe("the slot data still discriminates (TED-187)", () => {
     expect(LISTED).toHaveLength(5);
   });
 
-  it("ships 10 composite stories", () => {
-    expect(STORIES).toHaveLength(10);
+  // Nine, not the ten TED-187 pinned. TED-199 withdrew one — it described a
+  // Tene Briut training programme and a Rambam placement that do not exist —
+  // and the two branches only met at this merge.
+  it("ships 9 composite stories", () => {
+    expect(STORIES).toHaveLength(9);
   });
 });
 
@@ -217,7 +220,10 @@ describe("the TED-173 rule holds: a noindex page is never submitted", () => {
       ...ANON.map((s) => `/professionals/profile/${s.slug}`),
       ...STORIES.map((s) => `/careers/stories/${s.slug}`),
     ];
-    expect(withdrawn).toHaveLength(40);
+    // 30 anonymous professional slots + 9 stories. It was 40 when TED-187
+    // wrote this; TED-199 withdrew the tenth story outright, so there is one
+    // fewer path to keep out of the sitemaps.
+    expect(withdrawn).toHaveLength(39);
     const offenders = all.filter((l) =>
       withdrawn.some((p) => new URL(l).pathname.replace(/^\/(he|en|am)/, "") === p),
     );

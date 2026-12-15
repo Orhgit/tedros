@@ -121,49 +121,50 @@ Israeli tech is the country's biggest wage and mobility engine — and Ethiopian
     bodies: {
       he: `## למה זה רלוונטי לקהילה
 
-מערכת הבריאות בישראל סובלת מתת-ייצוג חמור של מתאמי-בריאות דוברי אמהרית, מה שיוצר בעיות תרגום, אבחון ומעקב כרוני. טנא-בריאות מפעילה את הצוות הגדול בארץ של Cultural Health Navigators, ויצירת תפקידי-קהילה דרכה היא נתיב כניסה ישיר.
+מערכת הבריאות בישראל סובלת מתת-ייצוג של אנשי מקצוע דוברי אמהרית, וזה יוצר פערי תקשורת, אבחון ומעקב.
 
-## מסלולי כניסה עיקריים
+## מסלולי כניסה
 
-- **מתאם-בריאות תרבותי (Tene Briut)** — קליטה במרפאות + הכשרה פנים-ארגונית, אין דרישת תואר
-- **קורס סיעוד 3 שנים** — מסלול אקדמי לאחות/אח רישום, מלגות ENP/ISEF זמינות
-- **תוכניות הכשרת עובדי-קהילה (JDC-ג'וינט)** — שילוב בריאות קהילתית עם רווחה
+- **קורס סיעוד, 3 שנים** — מסלול אקדמי לאח/ות מוסמכ/ת. מלגות ENP ו-ISEF זמינות.
+- **מקצועות הבריאות האקדמיים** — פיזיותרפיה, ריפוי בעיסוק, עבודה סוציאלית רפואית.
+- **תפקידי סיוע במוסדות בריאות** — דרך מכרזי בתי החולים, קופות החולים והרשויות.
 
 ## מה כדאי לדעת
 
-- מטרת ייצוג חציונית: 5% מתאמי-בריאות מהקהילה (2030 — תכנית משרד הבריאות)
-- שכר התחלה: ~₪9-13K לחודש (מתאם תרבותי), ₪14-17K לאחות
-- ערי-קהילה שבהן יש ביקוש גבוה: רחובות, נתניה, ירושלים, באר-שבע, חיפה`,
+- **תרגום וגישור רפואי** הוא שירות שטנא בריאות נותנת, לא מסלול תעסוקה שהיא מפרסמת. אין להם תוכנית הכשרה פתוחה ואין להם קליטה למרפאות. אם מעניין אתכם התחום — פנו אליהם ישירות, 04-6211891, ושאלו מה קיים.
+- **שכר**: בדקו בכל מכרז בנפרד. טווחי שכר שפורסמו כאן בעבר הוסרו — הם לא היו מבוססים על מקור.
+
+*(נבדק באתר טנא בריאות בדצמבר 2026.)*`,
       en: `## Why this matters for the community
 
-Israel's health system is severely under-staffed with Amharic-speaking health navigators, which causes translation, diagnosis, and chronic-care follow-up gaps. Tene Briut runs Israel's largest Cultural Health Navigator team — and creating a community-health role through them is a direct entry route.
+Israel's health system is under-staffed with Amharic-speaking professionals, which causes gaps in communication, diagnosis and follow-up.
 
-## Main entry routes
+## Entry routes
 
-- **Cultural Health Navigator (Tene Briut)** — clinic placement + in-house training, no degree required
-- **3-year nursing track** — academic path to registered nurse, ENP/ISEF scholarships available
-- **Community-worker training (JDC-Ashalim)** — community health combined with welfare
+- **3-year nursing track** — the academic path to registered nurse. ENP and ISEF scholarships are available.
+- **Academic health professions** — physiotherapy, occupational therapy, medical social work.
+- **Support roles in health institutions** — through hospital, health-fund and municipal vacancies.
 
 ## What to know
 
-- Median representation target: 5% community health navigators by 2030 (Ministry of Health plan)
-- Starting salary: ~₪9-13K/month (cultural navigator), ₪14-17K for nurse
-- Community cities with high demand: Rehovot, Netanya, Jerusalem, Beersheba, Haifa`,
+- **Medical interpretation and mediation** is a service Tene Briut provides, not an employment track it advertises. They run no open training programme and no clinic placements. If the field interests you, call them directly on 04-6211891 and ask what exists.
+- **Salary**: check each vacancy. Salary ranges published here previously were removed — no source supported them.
+
+*(Checked on the Tene Briut site, December 2026.)*`,
       am: `## ለማህበረሰቡ ለምን ጠቃሚ ነው
 
-በእስራኤል የጤና ስርዓት ውስጥ አማርኛ ተናጋሪ የጤና አማካሪዎች በጣም ጥቂት ናቸው፣ ይህም የትርጉም፣ የምርመራና የክትትል ክፍተቶችን ይፈጥራል። ቴኔ ብሪዩት የእስራኤል ትልቁን የባህል ጤና አማካሪ ቡድን ያስተናግዳል — በዚያ መንገድ ሚና መፍጠር ቀጥተኛ መግቢያ ነው።
+በእስራኤል የጤና ሥርዓት ውስጥ አማርኛ ተናጋሪ ባለሙያዎች ጥቂት ናቸው፣ ይህም የግንኙነት፣ የምርመራና የክትትል ክፍተቶችን ይፈጥራል።
 
 ## ዋና መግቢያ መንገዶች
 
-- **የባህል ጤና አማካሪ (ቴኔ ብሪዩት)** — በክሊኒክ ላይ ምደባ + የውስጥ ስልጠና፣ ዲግሪ አያስፈልግም
-- **3 ዓመት የነርሲንግ መንገድ** — ወደ ምዝግብ ነርስ የአካዳሚክ መንገድ፣ ENP/ISEF እርዳታ አለ
-- **የማህበረሰብ ሰራተኛ ስልጠና (JDC-Ashalim)** — የማህበረሰብ ጤና ከደህንነት ጋር ተጣምሮ
+- **3 ዓመት የነርሲንግ መንገድ** — ወደ ምዝግብ ነርስ የአካዳሚክ መንገድ፣ የENP/ISEF እርዳታ አለ
+- **የአካዳሚክ የጤና ሙያዎች** — ፊዚዮቴራፒ፣ ኦኩፔሽናል ቴራፒ፣ የሕክምና ማህበራዊ ሥራ
+- **በጤና ተቋማት ውስጥ የድጋፍ ሚናዎች** — በሆስፒታሎችና በጤና ፈንዶች ማስታወቂያ በኩል
 
 ## ማወቅ ያለበት
 
-- መካከለኛ ውክልና ግብ: 5% የማህበረሰብ ጤና አማካሪዎች በ2030 (የጤና ሚኒስቴር እቅድ)
-- መነሻ ደመወዝ: ~₪9-13K በወር (የባህል አማካሪ)፣ ₪14-17K ለነርስ
-- ከፍተኛ ፍላጎት ያላቸው የማህበረሰብ ከተሞች: ሬሆቮት፣ ነታንያ፣ ኢየሩሳሌም፣ ቤርሼባ፣ ሀይፋ`,
+- **የሕክምና ትርጉምና ሽምግልና** ጤና ብርሃት የሚሰጠው አገልግሎት ነው፤ የሚያስተዋውቀው የሥራ መንገድ አይደለም። ክፍት የሥልጠና ፕሮግራም የላቸውም። ፍላጎት ካለዎት በቀጥታ 04-6211891 ይደውሉ።
+- **ደመወዝ**: ለእያንዳንዱ ማስታወቂያ ለየብቻ ያረጋግጡ። ቀደም ሲል እዚህ የታተሙ የደመወዝ ክልሎች ተወግደዋል።`,
     },
   },
 

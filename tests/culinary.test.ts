@@ -295,20 +295,18 @@ describe("city shopping loader", () => {
 
 describe("sigd menu loader", () => {
   // TED-172 — the Sigd×city chips are gone with the event cells they linked to.
-  //
-  // The expected date used to be the literal "2026-11-09". That passed until
-  // Sigd 5787 actually happened: on 10.11.2026 the loader correctly rolled to
-  // the next observance and the test started failing on the calendar rather
-  // than on a code change. It is derived from the same registry the loader
-  // reads now, so it keeps asserting the real behaviour — that `next` is the
-  // first observance that has not yet passed — without re-breaking every year.
-  it("loads in every locale with the next observance that has not passed", async () => {
+  // The next observance is derived from the registry, not hard-coded. This
+  // test asserted the literal "2026-11-09" and went red the day Sigd 5787
+  // passed — the loader was right to roll forward, the test was wrong to
+  // pin a date that time moves past. Derive it, and fail loudly if the
+  // registry ever runs out of future dates.
+  it("loads in every locale with next observance", async () => {
     const today = new Date().toISOString().slice(0, 10);
     const sigd = HERITAGE_EVENTS.find((e) => e.slug === "sigd");
     const expected = sigd?.upcomingDates.find((d) => d >= today);
     expect(
       expected,
-      "no future Sigd date left in the registry — extend it",
+      "no future Sigd date left in the registry — extend upcomingDates",
     ).toBeDefined();
 
     for (const lang of LOCALES) {

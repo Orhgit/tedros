@@ -26,6 +26,7 @@ import { DEFAULT_LOCALE, isLocale, type Locale } from "~/lib/i18n/config";
 import { hreflangMeta } from "~/lib/i18n/hreflang";
 import { formatDate } from "~/lib/i18n/format";
 import { t } from "~/lib/i18n/messages";
+import { renderMarkdown } from "~/lib/utils/markdown";
 
 export async function loader({ params }: Route.LoaderArgs) {
   const locale: Locale = isLocale(params.lang) ? params.lang : DEFAULT_LOCALE;
@@ -35,6 +36,10 @@ export async function loader({ params }: Route.LoaderArgs) {
     slug: r.slug,
     title: rightTitle(r, locale),
     body: rightBody(r, locale),
+    // TED-202 — markdown, rendered server-side rather than printed raw.
+    // `body` stays as the plain source, because the FAQ JSON-LD below takes
+    // its answer from it and structured data must not carry markup.
+    bodyHtml: renderMarkdown(rightBody(r, locale)),
     legalBasis: rightLegalBasis(r, locale),
     lastReviewed: r.lastReviewed,
   }));
@@ -155,11 +160,10 @@ export default function HealthRights({ loaderData }: Route.ComponentProps) {
 
                   {/* Body — paragraphs separated by blank lines */}
                   <div className="mt-3 space-y-3">
-                    {right.body.split("\n\n").map((para, pIdx) => (
-                      <p key={pIdx} className="text-sm leading-relaxed text-ink-700">
-                        {para.trim()}
-                      </p>
-                    ))}
+                    <div
+                      className="prose prose-ink prose-sm max-w-none text-ink-700"
+                      dangerouslySetInnerHTML={{ __html: right.bodyHtml }}
+                    />
                   </div>
 
                   {/* Legal basis */}
