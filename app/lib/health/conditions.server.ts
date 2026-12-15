@@ -1645,18 +1645,15 @@ PPD ድክመት አይደለም — ሕክምና ይቻላል።
 
 כאן נכתבו בעבר שלושה נתונים: 35% חרדה בינונית-קשה, 18% מחשבות אובדניות פסיביות,
 ו-12% שימוש בסמים או אלכוהול, ומיוחסים למחקר בשם "בריאות נפש נוער 2024" של משרד
-הבריאות. הנתונים הוסרו. לא מצאנו מחקר בשם הזה, ולא מצאנו את שלושת הנתונים בשום פרסום
+הבריאות. **הנתונים הוסרו.** לא מצאנו מחקר בשם הזה, ולא מצאנו את שלושת הנתונים בשום פרסום
 של משרד הבריאות (נבדק 15.12.2026).
 
-מה שכן מתועד, ממקור שאפשר לפתוח ולקרוא, הוא מסמך מרכז המחקר והמידע של הכנסת "נתונים
-על מצב הבריאות של יוצאי אתיופיה" מ-10.7.2024, המתפרסם ב-knesset.gov.il/mmm. הקישור
-המלא אליו שמור בשדה המקור של הנתון בעמוד הזה.
+מה שכן מתועד, ממקור שאפשר לפתוח ולקרוא: [מרכז המחקר והמידע של הכנסת, "נתונים על מצב
+הבריאות של יוצאי אתיופיה", 10.7.2024](https://fs.knesset.gov.il/globaldocs/MMM/e0e08b83-2fcf-ee11-815f-005056aac6c3/2_e0e08b83-2fcf-ee11-815f-005056aac6c3_11_20620.pdf).
 
-שיעור ההתאבדות בקרב ילידי אתיופיה בני 15 ומעלה בשנים 2018–2020 עמד על 17.0 ל-100,000,
-לעומת 6.9 בקרב יהודים ואחרים ללא עולים ו-11.2 בקרב עולי ברית המועצות לשעבר. יותר
-מכפליים. הכיוון הוא ירידה: מ-32.7 ל-100,000 בשנת 2011 ל-17.0 בשנת 2019. באשפוז
-פסיכיאטרי נרשמו ב-2023 תשע מאות וארבע קבלות ליוצאי אתיופיה, 3.8% מכלל הקבלות מול כ-2%
-באוכלוסייה; גם כאן הכיוון ירידה, מ-4.4% ב-2019.
+- **שיעור ההתאבדות** בקרב ילידי אתיופיה בני 15 ומעלה, 2018–2020: **17.0 ל-100,000** — לעומת 6.9 בקרב יהודים ואחרים ללא עולים, ו-11.2 בקרב עולי ברית המועצות לשעבר. יותר מכפליים.
+- **הכיוון הוא ירידה:** מ-32.7 ל-100,000 בשנת 2011, ל-17.0 בשנת 2019.
+- **אשפוז פסיכיאטרי:** ב-2023 נרשמו 904 קבלות ליוצאי אתיופיה — 3.8% מכלל הקבלות, מול כ-2% באוכלוסייה. גם כאן ירידה, מ-4.4% ב-2019.
 
 הנתונים האלה הם על הקהילה כולה, לא על נוער בלבד. נתון ייעודי על חרדה בנוער יוצא
 אתיופיה לא מצאנו, ולכן לא כתוב כאן.
@@ -1699,11 +1696,13 @@ PPD ድክመት አይደለም — ሕክምና ይቻላል።
 📞 ער"ן: 1201 | ENP: 03-5368944`,
       en: `## Youth Mental Health in the Community
 
-Three figures stood here: 35% moderate-severe anxiety, 18% passive suicidal thoughts, and 12% substance use, attributed to a Ministry of Health study called "Youth Mental Health 2024". They have been withdrawn. No study by that name was found, and none of the three figures appears in any Ministry of Health publication (checked 15.12.2026).
+Three figures stood here: 35% moderate-severe anxiety, 18% passive suicidal thoughts, and 12% substance use, attributed to a Ministry of Health study called "Youth Mental Health 2024". **They have been withdrawn.** No study by that name was found, and none of the three figures appears in any Ministry of Health publication (checked 15.12.2026).
 
-What is documented, in a source anyone can open, is the Knesset Research and Information Center data paper "Data on the health of Ethiopian Israelis", 10 July 2024, published at knesset.gov.il/mmm. The full link is kept in this page's source field for the figure.
+What is documented, in a source anyone can open: [Knesset Research and Information Center, "Data on the health of Ethiopian Israelis", 10 July 2024](https://fs.knesset.gov.il/globaldocs/MMM/e0e08b83-2fcf-ee11-815f-005056aac6c3/2_e0e08b83-2fcf-ee11-815f-005056aac6c3_11_20620.pdf).
 
-The age-adjusted suicide rate among Ethiopian-born residents aged 15 and over was 17.0 per 100,000 in 2018-2020, against 6.9 among Jews and others excluding immigrants and 11.2 among immigrants from the former Soviet Union. More than double, though falling from 32.7 in 2011. In 2023, 904 psychiatric admissions were recorded for Ethiopian Israelis, 3.8% of all admissions against roughly 2% of the population, down from 4.4% in 2019.
+- **Suicide rate**, Ethiopian-born aged 15+, 2018–2020: **17.0 per 100,000** — against 6.9 among Jews and others excluding immigrants, and 11.2 among former-Soviet immigrants. More than double.
+- **The direction is down:** from 32.7 per 100,000 in 2011 to 17.0 in 2019.
+- **Psychiatric admissions:** 904 for Ethiopian Israelis in 2023 — 3.8% of all admissions against roughly 2% of the population, down from 4.4% in 2019.
 
 These are community-wide figures, not youth-specific. We found no youth-specific anxiety figure for this community, so none is published here.
 
@@ -1789,7 +1788,7 @@ Tene Briut runs no youth service and employs no therapists, so do not look there
       he: `## התמכרות בקהילה — המצב
 
 כאן נכתבו בעבר שני נתונים: שימוש באלכוהול גבוה ב-40% בגברים 18–30, ו-22% שימוש
-בקנאביס לעומת 14% ממוצע, ומיוחסים ל"מחקרי JDC-Ashalim ו-ENP". שניהם הוסרו. לא מצאנו
+בקנאביס לעומת 14% ממוצע, ומיוחסים ל"מחקרי JDC-Ashalim ו-ENP". **שניהם הוסרו.** לא מצאנו
 את המחקרים האלה ולא את הנתונים האלה בשום פרסום של אף אחד משני הארגונים (נבדק
 15.12.2026). מה שכן קיים הוא ספרות מחקרית מגוונת ולא חד-משמעית: חלק מהמחקרים מצאו
 שיעורי שימוש גבוהים יותר, ואחרים לא מצאו הבדל מובהק. לכתוב מספר אחד כאילו הוא מוסכם
@@ -1828,7 +1827,7 @@ Tene Briut runs no youth service and employs no therapists, so do not look there
 📞 נט"ל: 1-800-363-363 (או 3362*) | אנוש: 02-5002180`,
       en: `## Addiction in the Community
 
-Two figures stood here: alcohol use 40% higher among men aged 18-30, and 22% cannabis use against a 14% average, attributed to "JDC-Ashalim and ENP research". Both have been withdrawn. Neither the studies nor the figures appear in any publication by either organisation (checked 15.12.2026). The research literature that does exist is mixed: some studies find higher use, others find no significant difference. Publishing one number as settled was misleading.
+Two figures stood here: alcohol use 40% higher among men aged 18-30, and 22% cannabis use against a 14% average, attributed to "JDC-Ashalim and ENP research". **Both have been withdrawn.** Neither the studies nor the figures appear in any publication by either organisation (checked 15.12.2026). The research literature that does exist is mixed: some studies find higher use, others find no significant difference. Publishing one number as settled was misleading.
 
 What has not changed: the drivers the literature does point to, which are trauma, unemployment, a lack of belonging, and untreated emotional pain. The services listed below are real and free.
 

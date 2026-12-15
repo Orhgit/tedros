@@ -244,7 +244,7 @@ describe("condition detail loader", () => {
       for (const lang of ["he", "en", "am"]) {
         const data = await conditionDetailLoader(fakeArgs({ lang, condition: slug }));
         expect(data.condition.slug).toBe(slug);
-        expect(data.condition.body.length).toBeGreaterThan(80);
+        expect(data.condition.bodyHtml.length).toBeGreaterThan(80);
         // No minimum: see "at least one condition still carries a figure".
         expect(Array.isArray(data.condition.figures)).toBe(true);
         expect(data.condition.lastReviewed).toMatch(/^\d{4}-\d{2}-\d{2}$/);
