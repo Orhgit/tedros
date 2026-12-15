@@ -479,3 +479,44 @@ describe("Dataset JSON-LD distribution (TED-20)", () => {
     expect(distribution[0]?.encodingFormat).toBe("text/csv");
   });
 });
+
+// TED-190 — the CSV must not be a search result of its own.
+//
+// `/am/statistics/housing.csv` was in Google's index. A data file answers no
+// query and dilutes the statistics page it belongs to.
+//
+// The instrument matters. This route is deliberately the `distribution` of the
+// page's Dataset JSON-LD, so a robots.txt block would make it uncrawlable and
+// break that signal. `X-Robots-Tag: noindex` keeps it crawlable and citable
+// while taking it out of the results. The last test here pins both halves at
+// once, so a future "simplification" to robots.txt cannot pass.
+describe("statistics CSV is noindex but still crawlable (TED-190)", () => {
+  it.each(ALL_STAT_TOPICS)("%s sends X-Robots-Tag: noindex", async (topic) => {
+    for (const lang of ["he", "en", "am"]) {
+      const res = await topicCsvLoader(fakeArgs({ lang, topic }));
+      expect(res.headers.get("X-Robots-Tag"), `${lang}/${topic}`).toBe("noindex");
+    }
+  });
+
+  it("still serves the data — noindex must not mean empty", async () => {
+    const res = await topicCsvLoader(fakeArgs({ lang: "he", topic: "housing" }));
+    expect(res.status).toBe(200);
+    expect(res.headers.get("Content-Type")).toContain("text/csv");
+    const body = await res.text();
+    expect(body.trim().length).toBeGreaterThan(0);
+    expect(body.split("\n").length).toBeGreaterThan(1);
+  });
+
+  it("is still named as the Dataset distribution, so noindex is the right tool", () => {
+    const out = statTopicJsonLd(ctx, {
+      topicSlug: "housing",
+      name: "דיור",
+      description: "נתוני דיור...",
+      includeCsvDistribution: true,
+    });
+    const distribution = out["distribution"] as Array<Record<string, unknown>>;
+    expect(distribution[0]?.contentUrl).toBe(
+      "https://tedros.co.il/he/statistics/housing.csv",
+    );
+  });
+});
