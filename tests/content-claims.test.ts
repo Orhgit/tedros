@@ -64,7 +64,7 @@ const RETIRED_CLAIMS: readonly RetiredClaim[] = [
   {
     label: "a Sigd ceremony venue, organiser or attendance figure in a city guide",
     pattern:
-      /פארק ספיר, נתניה|גן לוסיא|גן תל יצחק|Tel Yitzhak Park|גן השלום, רמת אשכול|Gan HaShalom, Ramat Eshkol|גן הפעמון|Gan HaPa'amon|אמפיתאטרון גן החיות|Gan HaHayot|גן לאומי אשדוד-יד|Ashdod-Yad National Park|גן הלאומי חדרה|Hadera National Park|פארק ויצמן|Weizmann Park|ELEM תל-אביב|ELEM Tel Aviv|1,200 משתתפים|1,200 participants|800 משתתפים|800 participants|500 משתתפים|500 participants/,
+      /פארק ספיר, נתניה|גן לוסיא|גן תל יצחק|Tel Yitzhak Park|גן השלום, רמת אשכול|Gan HaShalom, Ramat Eshkol|גן הפעמון|Gan HaPa'amon|אמפיתאטרון גן החיות|Gan HaHayot|גן לאומי אשדוד-יד|Ashdod-Yad National Park|גן הלאומי חדרה|Hadera National Park|פארק ויצמן|Weizmann Park|פארק הירקון, תל-אביב|Yarkon Park|1,200 משתתפים|1,200 participants|800 משתתפים|800 participants|500 משתתפים|500 participants/,
     why: "twelve city guides asserted a venue, an organising body and sometimes an attendance count for a local Sigd ceremony, with no source — while this project's own Sigd events page states that as of 5.11.2026 no municipal publication for 5787 was found, and sets the rule that an event is listed only when the organiser published it. Six credited IAEJ branches that TED-201 had already shown cannot be verified. Local reporting puts the Kiryat Malachi ceremony at the Torat Or synagogue, not at the park this site named",
   },
   {
@@ -425,16 +425,40 @@ function contentFilesUnder(dir: string): string[] {
  * a programme whose registration closed in 2017 (fixed in TED-201).
  *
  * The number is the smallest window that keeps every legitimate correction in
- * this repo green — at 600 two of them break, because the correction opens a
- * long paragraph and the banned phrase appears near its end.
+ * this repo green.
  *
- * Known limit, stated rather than hidden: a fabrication inserted within 900
- * characters of a correction about the same claim still inherits the
- * exemption. A mutation proved it. Closing that would mean rewriting six older
- * corrections to put their debunking words closer to the phrases they retire,
- * which is worth doing when those files are next touched.
+ * TED-201 set it at 900 and recorded that going lower would mean rewriting
+ * "six older corrections". TED-204 measured instead of guessing, and that was
+ * wrong on both counts. At 600 exactly two things broke, and neither was an
+ * old correction worded badly:
+ *
+ *   1. This regex carried Amharic debunking words — `ተወግዷል`, `ተሰርዟል` — that
+ *      the Amharic copy does not actually use. What it writes is `ተነስቷል`,
+ *      `ተነስተዋል`, `አልተረጋገጠም`. So for Amharic the exemption had never worked
+ *      as designed: it passed when a Hebrew correction happened to sit
+ *      nearby, and failed otherwise. The forms in use are listed now.
+ *   2. One TED-203 pattern was too broad and was catching `ELEM Tel Aviv
+ *      South` in a directory listing, not a Sigd organiser claim.
+ *
+ * With those two fixed the window came down to 400 — once the retired Sigd
+ * date in `heritage/sigd.server.ts` had the words retiring it moved up beside
+ * it, which was a two-line edit, not a rewrite.
+ *
+ * Known limit, still stated rather than hidden: a fabrication inserted within
+ * 400 characters of a correction about the same claim inherits the exemption.
+ * Going to 300 breaks four corrections that would need real rewriting, in
+ * `db/seeds/rights.ts` (Tene Briut services), `voice/topics.server.ts` (the
+ * 1982 criminal-procedure law) and `careers/faqs.server.ts` (two). That is
+ * the measured list, for whoever picks this up next.
+ *
+ * One thing TED-204 could NOT show: a mutation where 400 catches a
+ * fabrication that 900 misses. Every correction in this repo sits in a
+ * cluster — the HIV entry alone carries three, one per locale — so anything
+ * inserted near one is inside somebody's window at any size. The tightening
+ * is justified by what it fixed (Amharic was unguarded) and by the Sigd
+ * mutation, not by a demonstration on the number itself.
  */
-const DEBUNK_WINDOW = 900;
+const DEBUNK_WINDOW = 400;
 
 /** The same pattern, made global so every occurrence can be located. */
 const toGlobal = (re: RegExp) =>
@@ -495,7 +519,7 @@ describe("retired claims stay retired (TED-157)", () => {
 // something is a denial of the claim, never an assertion of it, and the guard
 // has to be able to tell the difference or a correction cannot be written.
 const DEBUNK_RE =
-  /(אין להם|אין לה |אינה מרפאה|אינה נותנת|אינו נותן|מה הם לא עושים|לא מפעילים|אינם נותנים|they have no|have no |has no |do not run|does not run|what they do not do|is not a clinic|are not the|אינם המטפלים|אינם המטפל|אינה נותנת את|do not provide|does not provide|אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|withdrawn|has been withdrawn|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም)/i;
+  /(אין להם|אין לה |אינה מרפאה|אינה נותנת|אינו נותן|מה הם לא עושים|לא מפעילים|אינם נותנים|they have no|have no |has no |do not run|does not run|what they do not do|is not a clinic|are not the|אינם המטפלים|אינם המטפל|אינה נותנת את|do not provide|does not provide|אינם מופיעים|אינו מופיע|אינה מופיעה|אינה קיימת|אינו קיים|לא קיים|לא קיימת|אין דבר כזה|אין זכות כזו|אין כלל כזה|אין מענק|אין מסלול|אין הגרלה|אין תוכנית|אינה מפרסמת|אינה זכות עדתית|שום קריטריון של מוצא|קבע בעבר|הופיע כאן בעבר|נכתב כאן בעבר|נכתב בעבר|הופיע כאן|לא נמצא|לא נמצאה|הוסר|הוסרו|הוסרה|נמחק|נמחקו|שום מקור|שגוי|טעות|ההרשמה סגורה|נסגרה|do not appear|does not appear|no such|not a real|no longer|was removed|were removed|withdrawn|has been withdrawn|were deleted|no source supported|is closed|does not exist|do not exist|there is no|no evidence|no origin criterion|in error|is wrong|was wrong|publishes no|deliberately excluded|NXDOMAIN|\bremoved\b|\bretired\b|previously (said|stated|listed|described)|አይገኝም|አልተገኘም|ተወግዷል|ተሰርዟል|ስህተት ነበር|በየትኛውም ቦታ የለም|እንደዚህ ያለ ሕግ የለም|ተነስቷል|ተነስተዋል|አልተረጋገጠም|ምንጩ የለም|ምንጭ ስለሌለ)/i;
 
 // ---------------------------------------------------------------------------
 // 2. Sourced money claims — ADR-021

@@ -160,11 +160,35 @@ extracted and read 15.12.2026):
 These are community-wide, not youth-specific. No youth-specific anxiety figure
 for this community was found, and none is published.
 
+## Closed by TED-204 (15.12.2026)
+
+The "six older corrections" this page recorded was a guess, and measuring
+disproved it. At a 600-character window exactly two things broke, and neither
+was an old correction worded badly:
+
+1. **`DEBUNK_RE` listed Amharic words the Amharic copy does not use.** It
+   carried `ተወግዷል` and `ተሰርዟል`; what is written is `ተነስቷል`, `ተነስተዋል`,
+   `አልተረጋገጠም`. For Amharic the exemption had therefore never worked as
+   designed — it passed when a Hebrew correction happened to sit nearby and
+   failed otherwise. **The guard was effectively language-blind on a third of
+   the site.**
+2. **One TED-203 pattern was too broad**, catching `ELEM Tel Aviv South` in a
+   Bat Yam directory listing rather than a Sigd organiser claim.
+
+With those fixed, and the words retiring the Sigd date moved up beside it (a
+two-line edit, not a rewrite), the window came down from **900 to 400**.
+
+Going below 400 does need real rewriting, and here is the measured list rather
+than a guess: `db/seeds/rights.ts` (Tene Briut services),
+`voice/topics.server.ts` (the 1982 criminal-procedure law) and
+`careers/faqs.server.ts` (two).
+
 ## Still not checked
 
-- Six older corrections whose debunk wording sits far enough from the phrase it
-  retires that `content-claims.test.ts` needs a 900-character window to see it.
-  Moving the wording closer would let the window tighten.
+- **`ELEM Tel Aviv South`** — published with an address (Pinsker 14) and a
+  phone (03-7686666) in the Bat Yam guide. Found by a false positive in
+  TED-204, never verified against a source. A directory entry, which TED-199
+  and TED-201 both showed is the most dangerous form.
 
 ## What this suggests about the next sweep
 
