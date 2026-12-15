@@ -167,3 +167,13 @@ drizzle/
 
 # DataForSEO response cache
 data/seo-cache/
+
+# Deploy state, written by scripts/deploy.sh in the production checkout.
+# Without these the drift guard reports the deploy's own files as if someone
+# had edited production by hand, and refuses the next deploy. Found by that
+# guard on the first run it followed a real deploy.
+/CURRENT
+/PREVIOUS
+/.deploy.lock
+/deploy.log
+/backups/
