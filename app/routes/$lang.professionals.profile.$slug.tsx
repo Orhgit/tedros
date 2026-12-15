@@ -1,17 +1,27 @@
 // /:lang/professionals/profile/:slug — directory-slot detail (RIN-444 / Wave 2b).
 //
-// Most of these slots are anonymous: they describe a *type* of professional in
-// a city, not a named individual, and the page says so in a visible warning.
-// Person schema is INTENTIONALLY NOT emitted for those — a `Person` for
-// somebody who does not exist contradicts the page's own copy. A slot backed
-// by a real listed professional does get a real Person.
+// Two kinds of page render through this one template, and they are treated
+// differently on purpose (TED-187):
 //
-// TED-191: that rule was stated here from the start and the code did the
-// opposite — it emitted `Person` unconditionally and used the page title as
-// the person's name when nobody was behind the slot. 90 live URLs (30
-// anonymous slots × 3 locales) each declared a fabricated individual. The
+//   * A *listed* slot (`slot.listedProfessional` set) describes a real, named
+//     person who asked to be in the directory. It is indexed, carries
+//     hreflang, and emits a real `Person` node.
+//
+//   * An *anonymous* slot describes a *type* of professional — "what to expect
+//     from a lawyer in Maale Adumim" — and has nobody behind it until someone
+//     onboards. 30 of the 35 slots are these. They are `noindex,follow` and
+//     emit NO `Person` node.
+//
+// `follow` is deliberate: these pages link to the rights, glossary and org
+// pages we do want crawled, and noindex-nofollow would strand them.
+//
+// TED-191: that rule was stated in this header from the start and the code did
+// the opposite — it emitted `Person` unconditionally and used the page title
+// as the person's name when nobody was behind the slot. 90 live URLs (30
+// anonymous slots x 3 locales) each declared a fabricated individual. The
 // guard below is now the only path to a `Person`, and the tests pin both
-// halves: anonymous slots get none, real listings still get theirs.
+// halves: anonymous slots get none, real listings still get theirs. It is the
+// same defect TED-163 fixed for careers/stories.
 
 import { Link, data } from "react-router";
 
@@ -87,7 +97,12 @@ export const meta: Route.MetaFunction = ({ data }) => {
   return [
     { title: `${slot.title} — Tedros` },
     { name: "description", content: description },
-    ...hreflangMeta(publicUrl, locale, `/professionals/profile/${slot.slug}`),
+    // Anonymous slots are noindex, and per the convention in $lang.tsx a
+    // noindex route skips hreflang — telling Google about three language
+    // variants of a page we asked it not to index is a contradiction.
+    ...(listed
+      ? hreflangMeta(publicUrl, locale, `/professionals/profile/${slot.slug}`)
+      : [{ name: "robots", content: "noindex,follow" }]),
     { property: "og:title", content: slot.title },
     { property: "og:description", content: description },
     { property: "og:image", content: `${publicUrl}/og-default.jpg` },
