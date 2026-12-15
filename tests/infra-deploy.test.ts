@@ -75,6 +75,25 @@ describe("the deploy can be undone (TED-205)", () => {
     expect(src).toMatch(/backup FAILED[\s\S]{0,200}exit 1/);
   });
 
+  it("its own state files are ignored, so they do not read as drift", () => {
+    // deploy.sh writes CURRENT, PREVIOUS, deploy.log, .deploy.lock and
+    // backups/ into the production checkout. Untracked and unignored, the
+    // drift guard reads them as a hand-edited server and refuses the next
+    // deploy — which is exactly what happened after the first real run.
+    const ignored = read(".gitignore");
+    for (const path of [
+      "/CURRENT",
+      "/PREVIOUS",
+      "/.deploy.lock",
+      "/deploy.log",
+      "/backups/",
+    ]) {
+      expect(ignored, `${path} is written by deploy.sh but not ignored`).toMatch(
+        new RegExp(`^${path.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}$`, "m"),
+      );
+    }
+  });
+
   it("is executable, and is a valid shell script", () => {
     expect(statSync(resolve(root, "scripts/deploy.sh")).mode & 0o111).not.toBe(0);
     // `bash -n` parses without running: a broken quote in the remote heredoc
