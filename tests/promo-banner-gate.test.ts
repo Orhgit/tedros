@@ -31,6 +31,20 @@ describe("promo banner gate (TED-183)", () => {
     // Every locale, not just Hebrew.
     "/en/rights/public-housing",
     "/am/health/conditions/vitamin-d-deficiency",
+
+    // TED-192 — the two sections TED-183 missed, still serving the banner on
+    // 2026-12-09. A lawyer-for-racism page and a what-to-do-when-police-stop-
+    // you guide are the last places an investment ad belongs.
+    "/he/professionals",
+    "/he/professionals/amharic",
+    "/he/professionals/profile/lawyer-jerusalem-civil-rights",
+    "/he/professionals/lawyer/jerusalem",
+    "/he/voice",
+    "/he/voice/street-stop",
+    "/he/voice/police-conduct",
+    "/he/voice/community-action",
+    "/en/professionals/profile/lawyer-jerusalem-civil-rights",
+    "/am/voice/street-stop",
   ];
 
   it.each(MUST_BE_GATED)("hides the banner on %s", (path) => {

@@ -192,6 +192,19 @@ const RETIRED_CLAIMS: readonly RetiredClaim[] = [
     pattern: /הר גריזים|Mount Gerizim|Mt\.? Gerizim/,
     why: "community sources (the Ethiopian Jewry Heritage Center, and the Hebrew scholarly literature behind the Wikipedia entry) describe the kessim choosing a suitable high mountain near each settlement every year and verifying it is clear of graves — not one named peak. Gerizim appears in no source we opened",
   },
+
+  // ── TED-194 (Tene Briut) ───────────────────────────────────────────────
+
+  {
+    label: "untraceable phone numbers for Tene Briut",
+    pattern: /03-5162060|03-5370253/,
+    why: "the repo carried three different numbers for one organisation. Fetching tene-briut.org.il on 2026-12-09 found 04-6211891 (main office), 04-6331877 (the Kol LaBriut interpretation line, 24/7) and 04-6323544 (the Amharic support hotline, Sun-Thu 9:00-16:00). Neither of these two appears anywhere on their site, and 03-5162060 was live on eleven pages including anxiety-depression and youth-mental-health. A wrong number on a crisis page is the one error a reader cannot route around",
+  },
+  {
+    label: "Sun-Thu office hours for the Kol LaBriut interpretation line",
+    pattern: /ימים א׳–ה׳, 08:00–16:00|Sun–Thu 08:00–16:00/,
+    why: "their programme page states the interpretation service runs 24 hours a day, all week. Publishing office hours for it turns away a reader who needs an interpreter at night",
+  },
 ];
 
 function contentFilesUnder(dir: string): string[] {

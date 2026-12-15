@@ -1570,7 +1570,7 @@ Sudden blurred vision, severe eye pain, flashes of light. Rainbow halo around li
 |-------|-----|-------|
 | אחות בריאות המשפחה | קופת חולים | סניף |
 | מרכז לבריאות האם | בי"ח מקומי | שאלו |
-| טנא בריאות | 03-5162060 | עברית + אמהרית |
+| טנא בריאות | 04-6211891 | עברית + אמהרית |
 | נט"ל — תמיכה | 1-800-363-363 | 24/7 |
 
 ## תזונה לאחר לידה
@@ -1583,7 +1583,7 @@ Sudden blurred vision, severe eye pain, flashes of light. Rainbow halo around li
 
 ה**"ሁለቱ ወር"** (שני חודשי מנוחה לאחר לידה) — מסורת ביתא ישראל — מוכרת כמדע מודרני כמועילה. שוחחו עם הרופאה על שילוב המסורת עם בדיקות רפואיות שגרתיות.
 
-📞 טנא בריאות: 03-5162060 | NATAL: 1201`,
+📞 טנא בריאות: 04-6211891 | NATAL: 1201`,
       en: `## Postpartum Maternal Health
 
 Ethiopian-Israeli women show higher rates of: postpartum depression (PPD) 28% vs 15% national; postpartum anaemia; anxiety from disconnection from traditional family networks.
@@ -1594,7 +1594,7 @@ Persistent sadness, difficulty bonding with baby, "bad mother" feelings, health 
 
 ## Support Available
 
-Family health nurse (health fund). Tene Briut: 03-5162060 (Hebrew + Amharic). NATAL support: 1-800-363-363 (24/7).
+Family health nurse (health fund). Tene Briut: 04-6211891 (Hebrew + Amharic). NATAL support: 1-800-363-363 (24/7).
 
 ## Nutrition After Birth
 
@@ -1604,14 +1604,14 @@ Iron: chicken liver, lentils, spinach. Calcium: yoghurt, cheese, sesame. Vitamin
 
 The "two months' rest" tradition (Beta Israel) is now validated by modern science. Discuss combining tradition with routine check-ups.
 
-📞 Tene Briut: 03-5162060 | NATAL: 1201`,
+📞 Tene Briut: 04-6211891 | NATAL: 1201`,
       am: `## ከወሊድ ያለ ጤና
 
 28% PPD ምጣኔ ከ15% ብሔራዊ ጋር ሲነፃፀር።
 
 PPD ድክመት አይደለም — ሕክምና ይቻላል።
 
-📞 03-5162060 | 1201`,
+📞 04-6211891 | 1201`,
     },
     figures: [
       {
@@ -1686,7 +1686,7 @@ PPD ድክመት አይደለም — ሕክምና ይቻላል።
 | **ERAN** | נוער | 1201 |
 | **ילדים בסכנה** | הורים | 118 |
 | **ENP ביג'** | נוער 10-18 | 03-5368944 |
-| **טנא בריאות** | נוער | 03-5162060 |
+| **טנא בריאות** | נוער | 04-6211891 |
 
 📞 ער"ן: 1201 | ENP: 03-5368944`,
       en: `## Youth Mental Health in the Community
@@ -1707,7 +1707,7 @@ Sport (football, running). Mentoring from community adult. Peer support groups (
 
 ## Services
 
-ERAN: 1201 | ENP BIG youth programme: 03-5368944 | Tene Briut: 03-5162060
+ERAN: 1201 | ENP BIG youth programme: 03-5368944 | Tene Briut: 04-6211891
 
 📞 1201 | 03-5368944`,
       am: `## የወጣቶቸ አዕምሮ ጤና
@@ -1983,11 +1983,11 @@ Cook at home at least 4 days/week. Walk 30 minutes daily (reduces diabetes risk 
 
 ## טיפול פסיכולוגי באמהרית
 
-- **טנא בריאות**: פסיכולוג קהילתי בעברית + אמהרית — 03-5162060
+- **טנא בריאות**: פסיכולוג קהילתי בעברית + אמהרית — 04-6211891
 - **קופות החולים**: בקשו "מטפל דובר אמהרית"
 - **NATAL**: גם בעברית וגם בקישור לטיפול — 1201
 
-📞 ער"ן: 1201 | טנא: 03-5162060`,
+📞 ער"ן: 1201 | טנא: 04-6211891`,
       en: `## Anxiety vs Depression
 
 Anxiety: persistent fear, often without clear reason. Excessive worry, racing heart, sleep difficulties. Depression: persistent sadness, loss of interest, fatigue, hopelessness. Both are **medical conditions**, not weakness.
@@ -2004,16 +2004,16 @@ How: ask GP for "psychological treatment in the health basket" referral.
 
 ## Amharic-Language Therapy
 
-Tene Briut: community psychologist in Hebrew + Amharic — 03-5162060. Health funds: request "Amharic-speaking therapist."
+Tene Briut: community psychologist in Hebrew + Amharic — 04-6211891. Health funds: request "Amharic-speaking therapist."
 
-📞 ERAN: 1201 | Tene Briut: 03-5162060`,
+📞 ERAN: 1201 | Tene Briut: 04-6211891`,
       am: `## ጭንቀት vs ዲፕሬሽን
 
 ሁለቱም ሕክምና ናቸው — ድክመት አይደሉም።
 
 ከ2021: 18 ሳይኮቴራፒ ክፍለ ጊዜ/ዓመት ነፃ ናቸው።
 
-📞 ER"AN: 1201 | ቴና: 03-5162060`,
+📞 ER"AN: 1201 | ቴና: 04-6211891`,
     },
     figures: [
       {
@@ -3143,7 +3143,7 @@ SPF 30+ (ጥቁር ቆዳ ጭምር)። ቅባት ቀን 2 ጊዜ።
 
 רופאת נשים / גינקולוגית — בקשו "ייעוץ גיל המעבר". **הפניה חינם בקופת חולים**.
 
-📞 קופת חולים — רופאת נשים | טנא בריאות: 03-5162060`,
+📞 קופת חולים — רופאת נשים | טנא בריאות: 04-6211891`,
       en: `## Menopause — Transition, Not Disease
 
 Menopause begins on average at age 51. The body reduces oestrogen production, causing symptoms.
@@ -3160,14 +3160,14 @@ HRT (Hormone Replacement Therapy): most effective for hot flushes and dryness �
 
 Language barriers make it difficult to discuss private symptoms with a doctor. Stigma: menopause is rarely discussed. Under-diagnosis: symptoms often attributed only to "stress."
 
-📞 Gynaecologist referral at health fund | Tene Briut: 03-5162060`,
+📞 Gynaecologist referral at health fund | Tene Briut: 04-6211891`,
       am: `## ወርሃዊ ፍሰቱ መቆም
 
 አማካኝ 51 ዕድሜ ይጀምራል። ምልክቶቸ: ሙቀት ሞገዶቸ፣ ሌሊት ላብ፣ ሥነ-ልቦና ለውጦቸ።
 
 ሕክምና: ሆርሞን ሕክምና (HRT) + ስፖርት + ቪታሚን D።
 
-📞 ቅቃ ሐቅ — ሴቶቸ ሐኪም | 03-5162060`,
+📞 ቅቃ ሐቅ — ሴቶቸ ሐኪም | 04-6211891`,
     },
     figures: [
       {
