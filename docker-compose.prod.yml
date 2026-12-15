@@ -1,8 +1,8 @@
 name: tedros
 
 # Production stack — postgres + redis + tedros (Node SSR).
-# App port bound to 127.0.0.1:3001 (3000 taken by merkaz-haneshasim on same host).
-# Reached via Nginx reverse proxy on 135.181.148.75.
+# App port bound to 127.0.0.1:3001 (3000 is taken by another project on the
+# same host). Reached from outside through an Nginx reverse proxy.
 
 services:
   postgres:
@@ -37,7 +37,11 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: tedros:latest
+    # Tagged per commit by scripts/deploy.sh, which sets APP_TAG=<sha12> so the
+    # previous image stays on disk and `deploy.sh --rollback` needs no rebuild.
+    # Unset — which is how the CI workflow and local use run — this is
+    # tedros:latest exactly as before.
+    image: tedros:${APP_TAG:-latest}
     restart: unless-stopped
     depends_on:
       postgres:
