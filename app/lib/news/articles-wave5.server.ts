@@ -1597,7 +1597,7 @@ Asking for help is an act of courage. Asking someone directly about suicidal tho
 ## בדיקה חינמית ואנונימית
 
 - **קופות חולים**: בדיקת HIV בחינם — ביקשו "בדיקת HIV אנונימית"
-- **AIDS Task Force**: 03-6882666 — קו אנונימי, עברית + אמהרית
+- **הוועד למלחמה באיידס**: 03-5613300 — אנונימי ([aidsisrael.org.il](https://www.aidsisrael.org.il), נבדק 15.12.2026)
 - **מרפאת STD, איכילוב**: 03-6974646 — אנונימי, ללא ת"ז
 
 ## זכויות נשאי HIV
@@ -1623,14 +1623,18 @@ A person on ARV therapy reaching undetectable status lives completely normally, 
 
 ## Free Anonymous Testing
 
-HMOs offer free HIV testing — ask for "anonymous HIV test". AIDS Task Force: 03-6882666 (anonymous, Hebrew + Amharic).
+HMOs offer free HIV testing — ask for "anonymous HIV test". The Israel AIDS Task Force: 03-5613300 (anonymous).
 
-📞 AIDS Task Force: 03-6882666 | Telephone medical interpretation, "Kol LaBriut": 04-6331877 (24/7)`,
+📞 **The Israel AIDS Task Force** — [aidsisrael.org.il](https://www.aidsisrael.org.il), 03-5613300 (checked 15.12.2026) | Telephone medical interpretation, "Kol LaBriut": 04-6331877 (24/7)
+
+This page gave 03-6882666 as an anonymous HIV testing line, in Hebrew and Amharic as well as here. That number appears in no publication of the organisation: its own site gives 03-5613300 (checked 15.12.2026). The page also promised a dedicated Amharic service, which the Task Force does not publish. Both claims are withdrawn. TED-201 removed the Hebrew dial line and wrote this correction for Hebrew only; the number survived here and in Amharic because the ban was written as the organisation's old name and the number together, so renaming it was enough to bring it back.`,
       am: `## HIV ያለ ሕክምና vs ያለ ሕክምና
 
 ሕክምና ወስዶ ያለ ምልክት (U=U) ሰው ሌሎቸን አያስርም።
 
-ነፃ ሙሉ ሚስጥር ምርምር: 03-6882666`,
+ነፃ ሙሉ ሚስጥር ምርምር: 03-5613300 ([aidsisrael.org.il](https://www.aidsisrael.org.il), 15.12.2026 ተረጋግጧል)
+
+እዚህ 03-6882666 ተጽፎ ነበር። ተነስቷል — ያ ቁጥር በድርጅቱ ምንም ህትመት ላይ አይገኝም። በአማርኛ ልዩ አገልግሎት እንዳለም ተጽፎ ነበር፤ ያም ተነስቷል፣ ምክንያቱም ድርጅቱ እንዲህ ያለ አገልግሎት አያሳውቅም።`,
     },
   },
   {

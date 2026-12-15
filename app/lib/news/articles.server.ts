@@ -5476,7 +5476,7 @@ Grants of up to 50,000 ILS for tech businesses owned by founders from diverse co
 
 📞 אגף שיקום (משרד הביטחון): 03-7776777 | Yalad: 08-6709709
 
-> **תיקון:** כאן נכתב המספר 03-7776777, ומיוחס גם ל"אגף שיקום" וגם ל"ותיקי צה"ל" — שני גופים שונים, מספר אחד. המספר הזה אינו מופיע בשום פרסום של אגף שיקום. מוקד השירות של האגף הוא **03-7776777**, כפי שהוא מופיע בחוברת [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) של האגף עצמו (נבדק 15.12.2026). כל-זכות מפרסמת גם את הקיצור 8150*. ל"ותיקי צה"ל" לא מצאנו מספר, ולכן לא מפורסם כאן מספר בשמו.`,
+> **תיקון:** כאן נכתב המספר 03-7381111, ומיוחס גם ל"אגף שיקום" וגם ל"ותיקי צה"ל" — שני גופים שונים, מספר אחד. המספר הזה אינו מופיע בשום פרסום של אגף שיקום. מוקד השירות של האגף הוא **03-7776777**, כפי שהוא מופיע בחוברת [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) של האגף עצמו (נבדק 15.12.2026). כל-זכות מפרסמת גם את הקיצור 8150*. ל"ותיקי צה"ל" לא מצאנו מספר, ולכן לא מפורסם כאן מספר בשמו.`,
       en: `## The Data People Don't Know
 
 - **78%** of Ethiopian-Israeli IDF soldiers serve in combat roles (vs. 46% average)
@@ -5505,7 +5505,7 @@ Grants of up to 50,000 ILS for tech businesses owned by founders from diverse co
 
 📞 Rehabilitation Division: 03-7776777
 
-> **Correction:** this page gave 03-7776777, and attributed it both to the Rehabilitation Division and to "IDF Veterans" — two different bodies, one number. That number appears in no Rehabilitation Division publication. The division's service centre is **03-7776777**, as printed in its own booklet [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) (checked 15.12.2026). Kol Zchut also publishes the short code *8150. We found no number for "IDF Veterans", so none is published here under that name.`,
+> **Correction:** this page gave 03-7381111, and attributed it both to the Rehabilitation Division and to "IDF Veterans" — two different bodies, one number. That number appears in no Rehabilitation Division publication. The division's service centre is **03-7776777**, as printed in its own booklet [injuredsoldierheb.pdf](https://shikum-umb.mod.gov.il/media/qsun2gu2/injuredsoldierheb.pdf) (checked 15.12.2026). Kol Zchut also publishes the short code *8150. We found no number for "IDF Veterans", so none is published here under that name.`,
       am: `## ምን ይፈቀዳል?
 
 - **ቅናሽ ድጎማ**: 70,000–120,000 ሺ"ል (ከ90 ቀን ውስጥ ማመልከት)
