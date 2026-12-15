@@ -25,6 +25,19 @@ export interface HealthServiceEntry {
   url?: string;
   openHours?: Translatable;
   isFree: boolean;
+  /**
+   * Where the contact details came from, and when they were last checked
+   * against it. ADR-021 requires provenance for a sourced claim, and a phone
+   * number on a health page is the claim a reader acts on first.
+   *
+   * TED-194: this registry had no provenance field at all, and the one entry
+   * whose number nobody could trace — `tene-briut` — carried a 03- number
+   * that appears nowhere on the organisation's site. It shipped as the
+   * `telephone` of the page's JSON-LD. The well-known national lines below
+   * (1201, 101, 1-800-363-363) are left without a source; the rest should
+   * acquire one as they are next reviewed.
+   */
+  phoneSource?: { url: string; checkedAt: string };
 }
 
 export const HEALTH_SERVICES: HealthServiceEntry[] = [
@@ -42,14 +55,23 @@ export const HEALTH_SERVICES: HealthServiceEntry[] = [
       am: "በአማርኛ፣ ትግርኛ እና ዕብራይስጥ ሕክምናዊ የስልክ ትርጉም አገልግሎት። በ2007 የተቋቋመ፣ ለዶክተር ጉብኝቶች፣ ሆስፒታል ምትክ፣ የማህበረሰብ የጤና ቀናት፣ ስለ ጤና ሬዲዮ ስርጭቶች እና ባህላዊ ሽምግልና ትርጉም ይሰጣል። ቢያንስ 30 አጋር ክሊኒኮች አሉ። አገልግሎቱ ነጻ ነው።",
     },
     category: "translation",
-    phone: "03-5370253",
+    // The interpretation line itself, which is what this entry describes.
+    // Their own programme page: "שירות המתורגמנות זמין בטלפון 04-6331877,
+    // והוא פועל 24 שעות ביממה כל השבוע." The organisation's main office line
+    // is 04-6211891. Neither matches the 03- number this entry used to carry,
+    // which is on the TED-194 ban-list in tests/content-claims.test.ts.
+    phone: "04-6331877",
     url: "https://tene-briut.org.il",
     openHours: {
-      he: "ימים א׳–ה׳, 08:00–16:00",
-      en: "Sun–Thu 08:00–16:00",
-      am: "እሁድ–ሐሙስ 08:00–16:00",
+      he: "24 שעות ביממה, כל השבוע",
+      en: "24 hours a day, all week",
+      am: "በቀን 24 ሰዓት፣ በሳምንቱ ሁሉ",
     },
     isFree: true,
+    phoneSource: {
+      url: "https://tene-briut.org.il/תוכניות/kol",
+      checkedAt: "2026-12-09",
+    },
   },
 
   // ── 2. אלם — נוער בסיכון ──────────────────────────────────────────────────
