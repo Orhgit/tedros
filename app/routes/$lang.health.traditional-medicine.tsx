@@ -28,6 +28,7 @@ import { DEFAULT_LOCALE, isLocale, type Locale } from "~/lib/i18n/config";
 import { hreflangMeta } from "~/lib/i18n/hreflang";
 import { formatDate } from "~/lib/i18n/format";
 import { t } from "~/lib/i18n/messages";
+import { renderMarkdown } from "~/lib/utils/markdown";
 
 // ── Safety badge helpers ─────────────────────────────────────────────────────
 
@@ -119,7 +120,8 @@ export async function loader({ params }: Route.LoaderArgs) {
     slug: p.slug,
     name: practiceName(p, locale),
     description: practiceDescription(p, locale),
-    body: practiceBody(p, locale),
+    // TED-202 — markdown, rendered server-side rather than printed raw.
+    bodyHtml: renderMarkdown(practiceBody(p, locale)),
     safetyLevel: p.safetyLevel,
     lastReviewed: p.lastReviewed,
   }));
@@ -284,11 +286,10 @@ export default function TraditionalMedicineHub({ loaderData }: Route.ComponentPr
                 </p>
 
                 <div className="space-y-3">
-                  {practice.body.split("\n\n").map((para, idx) => (
-                    <p key={idx} className="text-sm leading-relaxed text-ink-700">
-                      {para.trim()}
-                    </p>
-                  ))}
+                  <div
+                    className="prose prose-ink prose-sm max-w-none text-ink-700"
+                    dangerouslySetInnerHTML={{ __html: practice.bodyHtml }}
+                  />
                 </div>
 
                 <p className="mt-4 text-xs text-ink-500">

@@ -24,6 +24,7 @@ import {
   formatRooms,
   isSyndicated,
 } from "~/lib/listings/display";
+import { buildRealEstateJsonLd } from "~/lib/listings/schema";
 import { DEFAULT_LOCALE, isLocale, type Locale } from "~/lib/i18n/config";
 import { hreflangMeta } from "~/lib/i18n/hreflang";
 import { t } from "~/lib/i18n/messages";
@@ -450,72 +451,4 @@ function LeadForm({
       </div>
     </Form>
   );
-}
-
-function buildRealEstateJsonLd({
-  listing,
-  locale,
-  publicUrl,
-}: {
-  listing: PublicListingDetail;
-  locale: Locale;
-  publicUrl: string;
-}) {
-  const title = cleanListingTitle(pickLocale(listing.title, locale));
-  const cityName = pickLocale(listing.city.name, locale);
-  const slug = pickLocale(listing.slug, locale) || listing.slug.he;
-  const url = `${publicUrl}/${locale}/listings/${listing.city.slugHe}/${listing.type}/${slug}`;
-  const a = listing.attributes as {
-    currency?: string;
-    address?: string;
-    areaM2?: number;
-    rooms?: number;
-    bedrooms?: number;
-  };
-  const body = listing.body[locale] ?? listing.body.he ?? "";
-
-  // schema.org `RealEstateListing` per Google's structured data guidance.
-  return {
-    "@context": "https://schema.org",
-    "@type": "RealEstateListing",
-    name: title,
-    url,
-    description: body || title,
-    inLanguage: locale,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: cityName,
-      addressCountry: "IL",
-      streetAddress: a.address,
-    },
-    ...(listing.price !== null
-      ? {
-          offers: {
-            "@type": "Offer",
-            price: listing.price,
-            priceCurrency: a.currency ?? "ILS",
-            availability: "https://schema.org/InStock",
-          },
-        }
-      : {}),
-    ...(typeof a.areaM2 === "number"
-      ? {
-          floorSize: {
-            "@type": "QuantitativeValue",
-            value: a.areaM2,
-            unitCode: "MTK",
-          },
-        }
-      : {}),
-    ...(typeof a.bedrooms === "number" && a.bedrooms > 0
-      ? { numberOfBedrooms: a.bedrooms }
-      : {}),
-    ...(typeof a.rooms === "number" && a.rooms > 0 ? { numberOfRooms: a.rooms } : {}),
-    provider: {
-      "@type": "RealEstateAgent",
-      name: pickLocale(listing.agency.name, locale),
-      ...(listing.agency.contactEmail ? { email: listing.agency.contactEmail } : {}),
-      ...(listing.agency.contactPhone ? { telephone: listing.agency.contactPhone } : {}),
-    },
-  };
 }

@@ -1,4 +1,18 @@
-import { describe, expect, it } from "vitest";
+import { beforeAll, describe, expect, it } from "vitest";
+
+// The profile loader calls getEnv(), which validates the whole server env.
+// Same bootstrap the other loader-integration suites use.
+beforeAll(() => {
+  process.env.NODE_ENV = "test";
+  process.env.PORT = process.env.PORT ?? "3000";
+  process.env.PUBLIC_URL = process.env.PUBLIC_URL ?? "https://tedros.co.il";
+  process.env.DATABASE_URL =
+    process.env.DATABASE_URL ??
+    "postgres://tedros:tedros_test@localhost:5432/tedros_test";
+  process.env.AUTH_SECRET = process.env.AUTH_SECRET ?? "x".repeat(32);
+  process.env.AUTH_TRUST_HOST = process.env.AUTH_TRUST_HOST ?? "true";
+  process.env.EMAIL_FROM = process.env.EMAIL_FROM ?? "no-reply@tedros.local";
+});
 
 import {
   allProfessionalSlugs,
@@ -11,6 +25,10 @@ import {
 import { ALL_PROFESSIONS, isProfession } from "../app/lib/professionals/categories";
 import { PROFESSIONALS } from "../app/lib/professionals/professionals.server";
 import { CITIES } from "../app/lib/cities/registry";
+import {
+  loader as profileLoader,
+  meta as profileMeta,
+} from "../app/routes/$lang.professionals.profile.$slug";
 
 describe("professionals seed integrity", () => {
   it("has at least 25 directory slots", () => {
@@ -143,5 +161,69 @@ describe("professionalCityPairs", () => {
 describe("allProfessionalSlugs", () => {
   it("matches the seed length", () => {
     expect(allProfessionalSlugs().length).toBe(PROFESSIONALS.length);
+  });
+});
+
+// TED-191 — a `Person` only where there is a person.
+//
+// The profile route's own file header has always said Person schema is not
+// emitted for anonymous slots. The code emitted it unconditionally and used
+// the page title as the person's name, so 90 live URLs (30 anonymous slots ×
+// 3 locales) each declared a fabricated individual — while the same pages
+// carried a visible warning that they list no people.
+//
+// Both halves are pinned here. A test that only checks "no Person on
+// anonymous slots" would pass just as well if the block vanished for real
+// listings too, which would silently delete the directory's only genuine
+// structured data.
+describe("profile JSON-LD claims a Person only when one exists (TED-191)", () => {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  type AnyArgs = any;
+
+  async function schemaFor(lang: string, slug: string): Promise<string> {
+    const loaded = await profileLoader({ params: { lang, slug } } as AnyArgs);
+    return JSON.stringify(profileMeta({ data: loaded } as AnyArgs));
+  }
+
+  const ANONYMOUS = PROFESSIONALS.filter((e) => !e.listedProfessional).map((e) => e.slug);
+  const LISTED = PROFESSIONALS.filter((e) => e.listedProfessional);
+
+  it("has both kinds of slot, so the two suites below mean something", () => {
+    expect(ANONYMOUS.length).toBeGreaterThan(0);
+    expect(LISTED.length).toBeGreaterThan(0);
+  });
+
+  it.each(ANONYMOUS)("%s emits no Person in any locale", async (slug) => {
+    for (const lang of ["he", "en", "am"]) {
+      const json = await schemaFor(lang, slug);
+      expect(json, `${lang}/${slug}`).not.toContain('"Person"');
+      expect(json, `${lang}/${slug}`).not.toContain("ld+json");
+    }
+  });
+
+  it.each(LISTED.map((e) => e.slug))("%s still emits its real Person", async (slug) => {
+    const entry = PROFESSIONALS.find((e) => e.slug === slug);
+    const listed = entry?.listedProfessional;
+    expect(listed).toBeDefined();
+
+    for (const lang of ["he", "en", "am"]) {
+      const json = await schemaFor(lang, slug);
+      expect(json, `${lang}/${slug}`).toContain('"Person"');
+      expect(json, `${lang}/${slug}`).toContain(listed!.name);
+      expect(json, `${lang}/${slug}`).toContain(listed!.phone);
+      // The page title must never stand in for a person's name again.
+      expect(json).not.toContain(`"name":"${entry!.title[lang as "he"]}"`);
+    }
+  });
+
+  it("gives a listed Person a city name, not a URL slug", async () => {
+    const entry = LISTED[0];
+    expect(entry).toBeDefined();
+    const city = CITIES.find((c) => c.slug === entry!.citySlug);
+    expect(city, `no CITIES entry for ${entry!.citySlug}`).toBeDefined();
+
+    const json = await schemaFor("he", entry!.slug);
+    expect(json).toContain(city!.names.he);
+    expect(json).not.toContain(`"addressLocality":"${entry!.citySlug}"`);
   });
 });

@@ -40,6 +40,9 @@ const sampleActiveJob: JobPostingEntry = {
     en: "Mentor a Tel Aviv bootcamp cohort, weekly meetings, system-design Q&A.",
   },
   employerOrgSlug: "enp",
+  // Required since TED-196 — a posting names an employer, so it carries
+  // the URL where that employer published the vacancy.
+  sourceUrl: "https://example.test/vacancy/test-mentor",
   citySlug: "tel-aviv",
   region: "Center",
   employmentType: "PART_TIME",

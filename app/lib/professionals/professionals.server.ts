@@ -486,7 +486,9 @@ export const PROFESSIONALS: ProfessionalSlot[] = [
       am: "የአካል ጉዳት ጥያቄ መከልከል፣ የአካል ጉዳት መቶኛ ይግባኝ፣ የረዥም ጊዜ እንክብካቤ ወይም የገቢ ድጎማ መከልከል። በውስብስብ ሁኔታ የሕክምና ኮሚቴ — የጠበቃ አጃቢነት የስኬት እድልን ሊያሳድግ ይችላል።",
     },
     whatToCheck: {
-      he: "- ניסיון מתועד בערעורים בביטוח-לאומי\n- שיעור-זכייה (ניתן לבקש בנימוס)\n- היכרות עם סוגיות בריאות-ייחודיות לקהילה (סוכרת, יתר-לחץ-דם)\n- שותפות עם טנא בריאות לליווי-תיקים",
+      // "a Tene Briut partnership for case accompaniment" removed: they run
+      // no case work and no legal service (TED-199).
+      he: "- ניסיון מתועד בערעורים בביטוח-לאומי\n- שיעור-זכייה (ניתן לבקש בנימוס)\n- היכרות עם סוגיות בריאות-ייחודיות לקהילה (סוכרת, יתר-לחץ-דם)\n- נכונות לעבוד עם מתורגמן אם צריך",
       en: "- Documented appeal experience\n- Win rate (politely request)\n- Familiarity with community-specific health issues (diabetes, hypertension)\n- Partnership with Tene Briut for case accompaniment",
       am: "- የተመዘገበ የይግባኝ ልምድ\n- የስኬት መጠን (ጨዋነት ጠይቁ)\n- ከማህበረሰብ-ልዩ የጤና ጉዳዮች ጋር መተዋወቅ\n- ከቴኔ ብሪዩት ጋር ሽርክና",
     },
@@ -521,7 +523,8 @@ export const PROFESSIONALS: ProfessionalSlot[] = [
       am: "ከኢትዮጵያ ጉዞ የተነሳ የPTSD ምልክቶች (ሱዳን፣ የስደት ካምፖች)፣ ያልተመዘገበ የቤተሰብ ኪሳራ፣ በስደተኛ ወላጆችና 2ኛ ትውልድ መካከል ውጥረት።",
     },
     whatToCheck: {
-      he: '- רישוי משרד-הבריאות (פסיכולוג קליני)\n- הכשרה בטיפול בטראומה (EMDR, CBT-Trauma)\n- ניסיון תרבותי עם הקהילה (≥ 5 שנים)\n- הפניה דרך טנא בריאות / קופ"ח',
+      // Tene Briut issues no referrals to therapists (TED-199).
+      he: "- רישוי משרד-הבריאות (פסיכולוג קליני)\n- הכשרה בטיפול בטראומה (EMDR, CBT-Trauma)\n- ניסיון תרבותי עם הקהילה (≥ 5 שנים)\n- הפניה דרך קופת החולים",
       en: "- Ministry of Health licensing (clinical psychologist)\n- Trauma-therapy training (EMDR, CBT-Trauma)\n- Cultural experience with the community (5+ years)\n- Referral via Tene Briut / HMO",
       am: "- የጤና ሚኒስቴር ፈቃድ\n- የትራውማ ሕክምና ስልጠና (EMDR፣ CBT-Trauma)\n- የማህበረሰብ ባህላዊ ልምድ (5+ ዓመታት)",
     },
@@ -687,9 +690,12 @@ export const PROFESSIONALS: ProfessionalSlot[] = [
       am: "ቀዳሚ እንክብካቤ፣ የሥር-ሰደድ በሽታ ክትትል፣ የባህል-ጤና ድልድይ።",
     },
     whenSeek: {
-      he: 'כשאתם זקוקים לרופא/ת משפחה קבועה. רחובות מארחת את מטה טנא בריאות — שיתוף-פעולה הדוק בין רפואה ראשונית לתיווך-תרבותי. סוכרת/יל"ד שכיחים בקהילה.',
-      en: "When you need a regular family physician. Rehovot hosts Tene Briut's HQ — close cooperation between primary care and cultural mediation. Diabetes/hypertension common in community.",
-      am: "ቋሚ የቤተሰብ ሐኪም ሲፈልጉ። ሬሆቮት የቴኔ ብሪዩት ዋና መሥሪያ ቤት ነው።",
+      // The claim "Rehovot hosts Tene Briut's HQ" was removed: the office
+      // is in Hadera, and no branch list exists anywhere on their site
+      // (TED-199, checked against tene-briut.org.il).
+      he: 'כשאתם זקוקים לרופא/ת משפחה קבועה. סוכרת ויתר לחץ דם שכיחים בקהילה, ולכן רופא/ת משפחה קבוע/ה שמכיר/ה אתכם שווה יותר מתור חד-פעמי. אם השפה מקשה — אפשר לבקש שהמרפאה תתקשר ל"קול לבריאות", 04-6331877.',
+      en: "When you need a regular family physician. Diabetes and hypertension are common in the community, so a regular doctor who knows you is worth more than a one-off appointment. If language is the obstacle, the clinic can call Kol LaBriut on 04-6331877.",
+      am: "ቋሚ የቤተሰብ ሐኪም ሲፈልጉ። ቋንቋ እንቅፋት ከሆነ ክሊኒኩ 04-6331877 መደወል ይችላል።",
     },
     whatToCheck: {
       he: "- רופא/ת משפחה מומחה/ית\n- היכרות עם פרוטוקולים של טנא-בריאות\n- כיסוי בקופת-החולים שלך",
@@ -1270,8 +1276,9 @@ export const PROFESSIONALS: ProfessionalSlot[] = [
       am: "በሬሆቮት ቤተሰቦችን ማጀብ።",
     },
     whenSeek: {
-      he: "משפחה ש-עברה לרחובות בעקבות תעסוקת-מכון-ויצמן או טנא בריאות. רוצה דירה בקרבת בתי-ספר ומועדוני-קהילה. ניתן גם להתחיל עם שכירות.",
-      en: "Family relocated to Rehovot for Weizmann Institute or Tene Briut employment. Wants apartment near schools and community clubs. Can also start with renting.",
+      // Tene Briut employs in Hadera, not Rehovot (TED-199).
+      he: "משפחה שעברה לרחובות בעקבות עבודה — למשל במכון ויצמן. רוצה דירה בקרבת בתי ספר ומועדוני קהילה. אפשר גם להתחיל עם שכירות.",
+      en: "Family relocated to Rehovot for work — the Weizmann Institute, for instance. Wants an apartment near schools and community clubs. Can also start by renting.",
       am: "ወደ ሬሆቮት የተዛወረ ቤተሰብ።",
     },
     whatToCheck: {

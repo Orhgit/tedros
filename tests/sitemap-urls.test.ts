@@ -48,7 +48,10 @@ const EXPECTED_URLS: Record<keyof typeof SITEMAPS, number> = {
   // above the homepage for `tedros.co.il`; a noindex page must not be submitted.
   core: 279,
   rights: 213,
-  careers: 147,
+  // 144 since TED-199 withdrew one success story (one URL x three locales):
+  // it described a Tene Briut training programme and a Rambam placement
+  // that do not exist.
+  careers: 144,
   health: 147,
   // TED-169 took this to 687 (+9: the three Sigd season routes, 3 locales each).
   // TED-168: -18 (six scholarships retired, 3 locales each)

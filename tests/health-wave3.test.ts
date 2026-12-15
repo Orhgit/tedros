@@ -218,7 +218,7 @@ describe("traditional medicine loader", () => {
     for (const p of data.practices) {
       expect(p.name.length).toBeGreaterThan(2);
       expect(p.description.length).toBeGreaterThan(10);
-      expect(p.body.length).toBeGreaterThan(100);
+      expect(p.bodyHtml.length).toBeGreaterThan(100);
       expect(["complementary", "consult-doctor", "caution"]).toContain(p.safetyLevel);
     }
   });
@@ -264,7 +264,7 @@ describe("nutrition loader", () => {
     for (const group of data.tipsByCategory) {
       for (const tip of group.tips) {
         expect(tip.title.length).toBeGreaterThan(2);
-        expect(tip.body.length).toBeGreaterThan(100);
+        expect(tip.bodyHtml.length).toBeGreaterThan(100);
         expect(tip.lastReviewed).toBe("2026-05-11");
       }
     }

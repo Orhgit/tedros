@@ -27,7 +27,6 @@ import {
   statTopicDescription,
   statTopicName,
   statTopicNarrative,
-  topicTemporalCoverage,
 } from "../app/lib/statistics/topics.server";
 import { breadcrumbJsonLd, statTopicJsonLd } from "../app/lib/statistics/schema";
 import { topicToCsv } from "../app/lib/statistics/csv.server";
@@ -422,14 +421,65 @@ describe("verified data — civic-participation (TED-99)", () => {
   });
 });
 
-describe("topicTemporalCoverage", () => {
-  it("returns a single year when all figures share one", () => {
-    expect(topicTemporalCoverage(findStatTopic("demographics")!)).toBe("2024");
+// TED-195 — the Dataset says who produced each figure, and claims nothing
+// it cannot back.
+//
+// Three assertions used to ship on all 24 Dataset URLs: `creator: Tedros`
+// over government statistics, a CC-BY-SA 4.0 `license` we have no standing
+// to grant over them, and a `temporalCoverage` built from publication years
+// rather than the period the data describes (`immigration` claimed
+// "1985/2025"). `topicTemporalCoverage` is gone with the last of those.
+//
+// These tests pin the absences as hard as the presences, because a missing
+// property is exactly the kind of thing a later refactor restores "for
+// completeness".
+describe("Dataset provenance (TED-195)", () => {
+  const sampled = statTopicJsonLd(ctx, {
+    topicSlug: "housing",
+    name: "דיור",
+    description: "נתוני דיור...",
+    citations: [
+      { name: 'הלמ"ס, סקר הוצאות משק הבית', url: "https://cbs.gov.il/x", year: 2016 },
+      { name: "משרד הבינוי והשיכון", url: "https://gov.il/y", year: 2025 },
+    ],
   });
 
-  it("returns a min/max range when figures span multiple years", () => {
-    const coverage = topicTemporalCoverage(findStatTopic("education")!);
-    expect(coverage).toBe("2024/2025");
+  it("never names Tedros as the creator of the figures", () => {
+    expect(sampled["creator"]).toBeUndefined();
+  });
+
+  it("names Tedros as the publisher, which is what it is", () => {
+    const publisher = sampled["publisher"] as Record<string, unknown>;
+    expect(publisher?.name).toBe("Tedros");
+    expect(publisher?.["@type"]).toBe("Organization");
+  });
+
+  it("grants no licence over material it does not own", () => {
+    expect(sampled["license"]).toBeUndefined();
+    expect(JSON.stringify(sampled)).not.toContain("creativecommons.org");
+  });
+
+  it("cites each source with the year it was published", () => {
+    const citation = sampled["citation"] as Array<Record<string, unknown>>;
+    expect(citation).toHaveLength(2);
+    expect(citation[0]?.["@type"]).toBe("CreativeWork");
+    expect(citation[0]?.datePublished).toBe("2016");
+    expect(citation[1]?.name).toBe("משרד הבינוי והשיכון");
+  });
+
+  it("claims no temporal coverage when none is supplied", () => {
+    expect(sampled["temporalCoverage"]).toBeUndefined();
+  });
+
+  it("every topic the route renders supplies real citations", () => {
+    for (const topic of STAT_TOPICS) {
+      const urls = new Set(topic.figures.map((f) => f.source.url));
+      expect(urls.size, `${topic.slug} has no distinct sources`).toBeGreaterThan(0);
+      for (const f of topic.figures) {
+        expect(f.source.name, `${topic.slug}/${f.id}`).toBeTruthy();
+        expect(f.publishedYear, `${topic.slug}/${f.id}`).toBeGreaterThan(1900);
+      }
+    }
   });
 });
 
@@ -477,5 +527,46 @@ describe("Dataset JSON-LD distribution (TED-20)", () => {
       "https://tedros.co.il/he/statistics/demographics.csv",
     );
     expect(distribution[0]?.encodingFormat).toBe("text/csv");
+  });
+});
+
+// TED-190 — the CSV must not be a search result of its own.
+//
+// `/am/statistics/housing.csv` was in Google's index. A data file answers no
+// query and dilutes the statistics page it belongs to.
+//
+// The instrument matters. This route is deliberately the `distribution` of the
+// page's Dataset JSON-LD, so a robots.txt block would make it uncrawlable and
+// break that signal. `X-Robots-Tag: noindex` keeps it crawlable and citable
+// while taking it out of the results. The last test here pins both halves at
+// once, so a future "simplification" to robots.txt cannot pass.
+describe("statistics CSV is noindex but still crawlable (TED-190)", () => {
+  it.each(ALL_STAT_TOPICS)("%s sends X-Robots-Tag: noindex", async (topic) => {
+    for (const lang of ["he", "en", "am"]) {
+      const res = await topicCsvLoader(fakeArgs({ lang, topic }));
+      expect(res.headers.get("X-Robots-Tag"), `${lang}/${topic}`).toBe("noindex");
+    }
+  });
+
+  it("still serves the data — noindex must not mean empty", async () => {
+    const res = await topicCsvLoader(fakeArgs({ lang: "he", topic: "housing" }));
+    expect(res.status).toBe(200);
+    expect(res.headers.get("Content-Type")).toContain("text/csv");
+    const body = await res.text();
+    expect(body.trim().length).toBeGreaterThan(0);
+    expect(body.split("\n").length).toBeGreaterThan(1);
+  });
+
+  it("is still named as the Dataset distribution, so noindex is the right tool", () => {
+    const out = statTopicJsonLd(ctx, {
+      topicSlug: "housing",
+      name: "דיור",
+      description: "נתוני דיור...",
+      includeCsvDistribution: true,
+    });
+    const distribution = out["distribution"] as Array<Record<string, unknown>>;
+    expect(distribution[0]?.contentUrl).toBe(
+      "https://tedros.co.il/he/statistics/housing.csv",
+    );
   });
 });

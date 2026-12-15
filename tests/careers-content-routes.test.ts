@@ -135,8 +135,11 @@ describe("FAQ detail route", () => {
 // ── Stories ────────────────────────────────────────────────────────────────
 
 describe("Stories seed integrity + PII compliance", () => {
-  it("contains 10 entries", () => {
-    expect(STORIES).toHaveLength(10);
+  // 9 since TED-199, which removed `ester-healthcare-haifa`: it described
+  // three months of paid training at Tene Briut and a placement at Rambam,
+  // neither of which exists, and told the reader to go and apply.
+  it("contains 9 entries", () => {
+    expect(STORIES).toHaveLength(9);
   });
 
   it("slugs are unique", () => {
@@ -165,10 +168,10 @@ describe("Stories seed integrity + PII compliance", () => {
 });
 
 describe("Stories landing route", () => {
-  it("loads 10 stories in HE/EN/AM", async () => {
+  it("loads 9 stories in HE/EN/AM", async () => {
     for (const lang of ["he", "en", "am"]) {
       const data = await storiesLandingLoader(fakeArgs({ lang }));
-      expect(data.stories).toHaveLength(10);
+      expect(data.stories).toHaveLength(9);
     }
   });
 });
